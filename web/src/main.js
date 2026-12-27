@@ -203,9 +203,9 @@ function createLunarGround() {
   }
   const tex = new THREE.CanvasTexture(cv);
   tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
-  tex.repeat.set(8, 8);
+  tex.repeat.set(10, 10);
   tex.colorSpace = THREE.SRGBColorSpace;
-  const mat = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.96, metalness: 0.02 });
+  const mat = new THREE.MeshStandardMaterial({ map: tex, color: 0x626770, roughness: 0.98, metalness: 0.0 });
   const mesh = new THREE.Mesh(new THREE.CircleGeometry(18, 64), mat);
   mesh.rotation.x = -Math.PI / 2;
   mesh.position.y = GROUND_Y;
@@ -215,16 +215,36 @@ function createLunarGround() {
 
 function createEnginePlumes() {
   const grp = new THREE.Group();
-  const nozzles = [[0.58, 2.52, 0], [-0.58, 2.52, 0], [0, 2.52, 0.58], [0, 2.52, -0.58]];
-  const mat = new THREE.MeshBasicMaterial({
-    color: 0x7dd3fc, transparent: true, opacity: 0.58, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide
+  // Exact 4 × 800 N bell exit plane in Y-up meters (right at nozzle rim!)
+  const nozzles = [[0.58, 2.48, 0], [-0.58, 2.48, 0], [0, 2.48, 0.58], [0, 2.48, -0.58]];
+  const pc = document.createElement('canvas');
+  pc.width = 64; pc.height = 128;
+  const pctx = pc.getContext('2d');
+  const gr = pctx.createLinearGradient(0, 0, 0, 128);
+  gr.addColorStop(0.0, 'rgba(255,248,220,0.95)');
+  gr.addColorStop(0.18, 'rgba(186,230,253,0.72)');
+  gr.addColorStop(0.55, 'rgba(56,189,248,0.28)');
+  gr.addColorStop(1.0, 'rgba(14,165,233,0.0)');
+  pctx.fillStyle = gr; pctx.fillRect(0, 0, 64, 128);
+  const ptex = new THREE.CanvasTexture(pc);
+  // Shift geometry so y=0 is the NOZZLE EXIT and plume extends downward (-Y), scaling never detaches!
+  const outerGeo = new THREE.CylinderGeometry(0.085, 0.24, 1.05, 24, 1, true);
+  outerGeo.translate(0, -0.525, 0);
+  const innerGeo = new THREE.CylinderGeometry(0.048, 0.11, 0.58, 20, 1, true);
+  innerGeo.translate(0, -0.29, 0);
+  const outerMat = new THREE.MeshBasicMaterial({
+    map: ptex, transparent: true, opacity: 0.72, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide
+  });
+  const innerMat = new THREE.MeshBasicMaterial({
+    map: ptex, color: 0xfff7ed, transparent: true, opacity: 0.85, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide
   });
   nozzles.forEach(([x, y, z], i) => {
-    const cone = new THREE.Mesh(new THREE.ConeGeometry(0.18, 1.45, 20, 1, true), mat.clone());
-    cone.position.set(x, y - 0.72, z);
-    cone.rotation.x = Math.PI;
-    cone.name = `plume_${i}`;
-    grp.add(cone);
+    const holder = new THREE.Group();
+    holder.position.set(x, y, z);
+    holder.name = `plume_${i}`;
+    holder.add(new THREE.Mesh(outerGeo, outerMat));
+    holder.add(new THREE.Mesh(innerGeo, innerMat));
+    grp.add(holder);
   });
   return grp;
 }
@@ -244,7 +264,8 @@ window.addEventListener('resize', onResize);
 // ── Load Manifest & GLB ───────────────────────────────────────────────────────
 async function loadAssembly() {
   try {
-    const mResp = await fetch('./data/parts_manifest.json');
+    const ASSET_VER = '1.1.1';
+    const mResp = await fetch(`./data/parts_manifest.json?v=${ASSET_VER}`, { cache: 'no-store' });
     manifest = await mResp.json();
     manifest.parts.forEach((p) => partById.set(p.id, p));
 
@@ -254,7 +275,7 @@ async function loadAssembly() {
     const glbLabel = manifest.web_opt_glb_mb || manifest.web_glb_mb || '?';
     $('loadingText').textContent = `Loading FreeCAD 26.3 PBR GLB (${glbLabel} MB · ${manifest.total_parts} parts)…`;
     const gltf = await new Promise((resolve, reject) => {
-      loader.load('./models/chandrayaan3_final_pbr.glb', resolve, (ev) => {
+      loader.load(`./models/chandrayaan3_final_pbr.glb?v=${ASSET_VER}`, resolve, (ev) => {
         if (ev.total) {
           const pct = Math.round((ev.loaded / ev.total) * 100);
           $('loadingText').textContent = `Loading 3D Spacecraft Model… ${pct}%`;
@@ -1023,13 +1044,13 @@ function switchTab(tabName) {
     $('btnAnimPlay').classList.add('active');
     $('animCaption').textContent = UI_STRINGS[state.lang].animCaptions[state.animClip];
     if (state.animClip === 'deploy') {
-      camera.position.set(4.1, 3.3, 5.2); controls.target.set(0, 2.7, 1.35); controls.update();
+      camera.position.set(4.1, 3.3, 5.2); controls.target.set(-0.55, 2.75, 1.25); controls.update();
     } else if (state.animClip === 'descent') {
-      camera.position.set(6.0, 4.0, 6.6); controls.target.set(0, 3.15, 0); controls.update();
+      camera.position.set(5.6, 3.9, 6.2); controls.target.set(-0.65, 3.1, 0); controls.update();
     } else if (state.animClip === 'separate') {
-      camera.position.set(6.4, 3.9, 7.6); controls.target.set(0, 2.45, 0); controls.update();
+      camera.position.set(6.4, 3.9, 7.6); controls.target.set(-0.7, 2.45, 0); controls.update();
     } else {
-      setCameraPreset('iso');
+      camera.position.set(4.8, 3.6, 5.8); controls.target.set(-0.7, 2.3, 0); controls.update();
     }
     updateMissionAnimation(0, true);
   } else if (tabName === 'sim') {
@@ -1151,13 +1172,13 @@ document.querySelectorAll('#animPanel [data-anim]').forEach((b) => {
     document.querySelectorAll('#animPanel [data-anim]').forEach((x) => x.classList.toggle('active', x === b));
     $('animCaption').textContent = UI_STRINGS[state.lang].animCaptions[state.animClip];
     if (state.animClip === 'deploy') {
-      camera.position.set(4.1, 3.3, 5.2); controls.target.set(0, 2.7, 1.35); controls.update();
+      camera.position.set(4.1, 3.3, 5.2); controls.target.set(-0.55, 2.75, 1.25); controls.update();
     } else if (state.animClip === 'descent') {
-      camera.position.set(6.0, 4.0, 6.6); controls.target.set(0, 3.15, 0); controls.update();
+      camera.position.set(5.6, 3.9, 6.2); controls.target.set(-0.65, 3.1, 0); controls.update();
     } else if (state.animClip === 'separate') {
-      camera.position.set(6.4, 3.9, 7.6); controls.target.set(0, 2.45, 0); controls.update();
+      camera.position.set(6.4, 3.9, 7.6); controls.target.set(-0.7, 2.45, 0); controls.update();
     } else {
-      setCameraPreset('iso');
+      camera.position.set(4.8, 3.6, 5.8); controls.target.set(-0.7, 2.3, 0); controls.update();
     }
     updateMissionAnimation(0, true);
     requestRender(4, true);
