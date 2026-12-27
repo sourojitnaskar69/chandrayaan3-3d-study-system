@@ -1,7 +1,7 @@
 # Chandrayaan-3 Complete Engineering & Educational Information Guide
 
 > **Live 3D Cloud Simulator:** [https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/](https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/)  
-> **Download All 134 STLs + FCStd + STEP + GLB:** [GitHub Release v1.0.0](https://github.com/sourojitnaskar69/chandrayaan3-3d-study-system/releases/tag/v1.0.0)  
+> **Download All 134 STLs + FCStd + STEP + GLB:** [GitHub Release v1.0.0](https://github.com/sourojitnaskar69/chandrayaan3-3d-study-system/releases/tag/v1.1.0)  
 > **Machine-Readable Data:** [chandrayaan3_complete_database.json](chandrayaan3_complete_database.json) · [chandrayaan3_parts_catalog.csv](chandrayaan3_parts_catalog.csv)  
 > **Visual Photo Gallery (all 25 ISRO photos & diagrams + 3D renders):** [docs/GALLERY.md](../docs/GALLERY.md)
 
@@ -94,7 +94,7 @@
 
 ---
 
-## 6. Complete 134-Part FreeCAD 26.3 B-Rep Catalog
+## 6. Complete 135-Part FreeCAD 26.3 B-Rep Catalog
 
 | # | Part ID | Label | Group | Mode | Accuracy | Vol (L) | Tris |
 |---:|---|---|---|---|---|---:|---:|
@@ -136,7 +136,7 @@
 | 36 | `PM_20b_LiIon_Battery` | PM Li-ion Battery Bank | `02_Propulsion_Module` | `study` | ESTIMATED | 8.976 | 12 |
 | 37 | `PM_21_OSR_Radiator` | PM L-Shaped Silver OSR Thermal Radiator | `02_Propulsion_Module` | `general` | CONFIRMED (Visual im_clean_02) / ESTIMATED (Dims) | 6.486 | 32 |
 | 38 | `PM_22a_Power_Harness_Red` | PM Red Power Bus Wiring Harness | `02_Propulsion_Module` | `engineering` | ESTIMATED | 0.297 | 6928 |
-| 39 | `PM_22b_Data_Harness_Blue` | PM Blue Telemetry/Data Bus Harness | `02_Propulsion_Module` | `engineering` | ESTIMATED | 0.43 | 6560 |
+| 39 | `PM_22b_Data_Harness_Blue` | PM Blue Telemetry/Data Bus Harness | `02_Propulsion_Module` | `engineering` | ESTIMATED | 0.486 | 6560 |
 | 40 | `PM_22c_Pyro_Harness_Orange` | PM Orange Separation/Pyro Harness | `02_Propulsion_Module` | `engineering` | ESTIMATED | 0.231 | 5228 |
 | 41 | `IMAC_01_Lower_Cylinder` | IMAC Gold-MLI Structural Cylinder | `03_IMAC_Interstage` | `general` | ESTIMATED | 75.323 | 1008 |
 | 42 | `IMAC_02_Upper_Cone` | IMAC Tapered Upper Adapter Cone | `03_IMAC_Interstage` | `general` | ESTIMATED | 27.178 | 1764 |
@@ -183,37 +183,37 @@
 | 83 | `VIK_20b_Harness_Data_Blue` | Vikram Blue Data/MIL-STD Bus Harness | `06_Vikram_Power_Avionics` | `engineering` | ESTIMATED | 0.29 | 6560 |
 | 84 | `VIK_20c_Harness_Sensor_Yellow` | Vikram Yellow Sensor/RF Coax Harness | `06_Vikram_Power_Avionics` | `engineering` | ESTIMATED | 0.191 | 3066 |
 | 85 | `LEG_FL_01_Upper_Strut` | Landing Leg FL — Primary Strut & Boot | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (4 legs) / ESTIMATED (Dims) | 5.594 | 516 |
-| 86 | `LEG_FL_02_Damper_Hydraulic` | Landing Leg FL — Hydraulic Damper Barrel | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 1.557 | 1004 |
-| 87 | `LEG_FL_02b_Chrome_Piston` | Landing Leg FL — Chrome Hydraulic Piston Shaft | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 0.669 | 772 |
-| 88 | `LEG_FL_03_Coil_Spring` | Landing Leg FL — Helical Shock Spring & Retainer Seats | `07_Vikram_Landing_Gear` | `engineering` | ESTIMATED (Engineering Detail) | 0.483 | 10828 |
+| 86 | `LEG_FL_02_Damper_Hydraulic` | Landing Leg FL — Damper Collar & Absorber Housing | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 1.6 | 1508 |
+| 87 | `LEG_FL_02b_Chrome_Piston` | Landing Leg FL — Telescoping Piston Shaft | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 0.636 | 756 |
+| 88 | `LEG_FL_03_Coil_Spring` | Landing Leg FL — Honeycomb Cartridge & Retainer Rings | `07_Vikram_Landing_Gear` | `engineering` | CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims) | 0.56 | 2000 |
 | 89 | `LEG_FL_04_VBraces` | Landing Leg FL — White V-Brace Struts | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (Visual) / ESTIMATED (Dims) | 3.497 | 1392 |
 | 90 | `LEG_FL_05_Clevis_Fasteners` | Landing Leg FL — Clevis Pins & Hex Bolts | `07_Vikram_Landing_Gear` | `engineering` | ESTIMATED (Engineering Detail) | 0.433 | 32328 |
-| 91 | `FP_FL_01_Drum` | Footpad FL — Crushable Honeycomb Drum | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (Visual) / ESTIMATED (Ø330 mm) | 9.703 | 2012 |
-| 92 | `FP_FL_02_Spider_Cap` | Footpad FL — Steel Spider-Rib Cap & Swivel | `07_Vikram_Landing_Gear` | `engineering` | ESTIMATED | 0.827 | 6226 |
+| 91 | `FP_FL_01_Drum` | Footpad FL — Crushable Honeycomb Drum | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (Visual) / ESTIMATED (Ø330×140 mm) | 11.933 | 752 |
+| 92 | `FP_FL_02_Spider_Cap` | Footpad FL — Machined Top Cap & Ball-Joint Swivel | `07_Vikram_Landing_Gear` | `study` | CONFIRMED (Visual) / ESTIMATED (Dims) | 1.268 | 7072 |
 | 93 | `LEG_FR_01_Upper_Strut` | Landing Leg FR — Primary Strut & Boot | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (4 legs) / ESTIMATED (Dims) | 5.594 | 516 |
-| 94 | `LEG_FR_02_Damper_Hydraulic` | Landing Leg FR — Hydraulic Damper Barrel | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 1.557 | 1004 |
-| 95 | `LEG_FR_02b_Chrome_Piston` | Landing Leg FR — Chrome Hydraulic Piston Shaft | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 0.669 | 772 |
-| 96 | `LEG_FR_03_Coil_Spring` | Landing Leg FR — Helical Shock Spring & Retainer Seats | `07_Vikram_Landing_Gear` | `engineering` | ESTIMATED (Engineering Detail) | 0.483 | 10828 |
+| 94 | `LEG_FR_02_Damper_Hydraulic` | Landing Leg FR — Damper Collar & Absorber Housing | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 1.6 | 1508 |
+| 95 | `LEG_FR_02b_Chrome_Piston` | Landing Leg FR — Telescoping Piston Shaft | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 0.636 | 756 |
+| 96 | `LEG_FR_03_Coil_Spring` | Landing Leg FR — Honeycomb Cartridge & Retainer Rings | `07_Vikram_Landing_Gear` | `engineering` | CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims) | 0.56 | 2000 |
 | 97 | `LEG_FR_04_VBraces` | Landing Leg FR — White V-Brace Struts | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (Visual) / ESTIMATED (Dims) | 3.344 | 1392 |
 | 98 | `LEG_FR_05_Clevis_Fasteners` | Landing Leg FR — Clevis Pins & Hex Bolts | `07_Vikram_Landing_Gear` | `engineering` | ESTIMATED (Engineering Detail) | 0.433 | 32328 |
-| 99 | `FP_FR_01_Drum` | Footpad FR — Crushable Honeycomb Drum | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (Visual) / ESTIMATED (Ø330 mm) | 9.703 | 2012 |
-| 100 | `FP_FR_02_Spider_Cap` | Footpad FR — Steel Spider-Rib Cap & Swivel | `07_Vikram_Landing_Gear` | `engineering` | ESTIMATED | 0.827 | 6226 |
+| 99 | `FP_FR_01_Drum` | Footpad FR — Crushable Honeycomb Drum | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (Visual) / ESTIMATED (Ø330×140 mm) | 11.933 | 752 |
+| 100 | `FP_FR_02_Spider_Cap` | Footpad FR — Machined Top Cap & Ball-Joint Swivel | `07_Vikram_Landing_Gear` | `study` | CONFIRMED (Visual) / ESTIMATED (Dims) | 1.268 | 7072 |
 | 101 | `LEG_RL_01_Upper_Strut` | Landing Leg RL — Primary Strut & Boot | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (4 legs) / ESTIMATED (Dims) | 5.594 | 516 |
-| 102 | `LEG_RL_02_Damper_Hydraulic` | Landing Leg RL — Hydraulic Damper Barrel | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 1.557 | 1004 |
-| 103 | `LEG_RL_02b_Chrome_Piston` | Landing Leg RL — Chrome Hydraulic Piston Shaft | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 0.669 | 772 |
-| 104 | `LEG_RL_03_Coil_Spring` | Landing Leg RL — Helical Shock Spring & Retainer Seats | `07_Vikram_Landing_Gear` | `engineering` | ESTIMATED (Engineering Detail) | 0.483 | 10828 |
+| 102 | `LEG_RL_02_Damper_Hydraulic` | Landing Leg RL — Damper Collar & Absorber Housing | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 1.6 | 1508 |
+| 103 | `LEG_RL_02b_Chrome_Piston` | Landing Leg RL — Telescoping Piston Shaft | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 0.636 | 756 |
+| 104 | `LEG_RL_03_Coil_Spring` | Landing Leg RL — Honeycomb Cartridge & Retainer Rings | `07_Vikram_Landing_Gear` | `engineering` | CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims) | 0.56 | 2000 |
 | 105 | `LEG_RL_04_VBraces` | Landing Leg RL — White V-Brace Struts | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (Visual) / ESTIMATED (Dims) | 3.344 | 1392 |
 | 106 | `LEG_RL_05_Clevis_Fasteners` | Landing Leg RL — Clevis Pins & Hex Bolts | `07_Vikram_Landing_Gear` | `engineering` | ESTIMATED (Engineering Detail) | 0.433 | 32328 |
-| 107 | `FP_RL_01_Drum` | Footpad RL — Crushable Honeycomb Drum | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (Visual) / ESTIMATED (Ø330 mm) | 9.703 | 2012 |
-| 108 | `FP_RL_02_Spider_Cap` | Footpad RL — Steel Spider-Rib Cap & Swivel | `07_Vikram_Landing_Gear` | `engineering` | ESTIMATED | 0.827 | 6226 |
+| 107 | `FP_RL_01_Drum` | Footpad RL — Crushable Honeycomb Drum | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (Visual) / ESTIMATED (Ø330×140 mm) | 11.933 | 752 |
+| 108 | `FP_RL_02_Spider_Cap` | Footpad RL — Machined Top Cap & Ball-Joint Swivel | `07_Vikram_Landing_Gear` | `study` | CONFIRMED (Visual) / ESTIMATED (Dims) | 1.268 | 7072 |
 | 109 | `LEG_RR_01_Upper_Strut` | Landing Leg RR — Primary Strut & Boot | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (4 legs) / ESTIMATED (Dims) | 5.594 | 518 |
-| 110 | `LEG_RR_02_Damper_Hydraulic` | Landing Leg RR — Hydraulic Damper Barrel | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 1.557 | 1004 |
-| 111 | `LEG_RR_02b_Chrome_Piston` | Landing Leg RR — Chrome Hydraulic Piston Shaft | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 0.669 | 772 |
-| 112 | `LEG_RR_03_Coil_Spring` | Landing Leg RR — Helical Shock Spring & Retainer Seats | `07_Vikram_Landing_Gear` | `engineering` | ESTIMATED (Engineering Detail) | 0.483 | 10828 |
+| 110 | `LEG_RR_02_Damper_Hydraulic` | Landing Leg RR — Damper Collar & Absorber Housing | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 1.6 | 1508 |
+| 111 | `LEG_RR_02b_Chrome_Piston` | Landing Leg RR — Telescoping Piston Shaft | `07_Vikram_Landing_Gear` | `study` | ESTIMATED | 0.636 | 756 |
+| 112 | `LEG_RR_03_Coil_Spring` | Landing Leg RR — Honeycomb Cartridge & Retainer Rings | `07_Vikram_Landing_Gear` | `engineering` | CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims) | 0.56 | 2000 |
 | 113 | `LEG_RR_04_VBraces` | Landing Leg RR — White V-Brace Struts | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (Visual) / ESTIMATED (Dims) | 3.497 | 1392 |
 | 114 | `LEG_RR_05_Clevis_Fasteners` | Landing Leg RR — Clevis Pins & Hex Bolts | `07_Vikram_Landing_Gear` | `engineering` | ESTIMATED (Engineering Detail) | 0.433 | 32328 |
-| 115 | `FP_RR_01_Drum` | Footpad RR — Crushable Honeycomb Drum | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (Visual) / ESTIMATED (Ø330 mm) | 9.703 | 2012 |
-| 116 | `FP_RR_02_Spider_Cap` | Footpad RR — Steel Spider-Rib Cap & Swivel | `07_Vikram_Landing_Gear` | `engineering` | ESTIMATED | 0.827 | 6226 |
+| 115 | `FP_RR_01_Drum` | Footpad RR — Crushable Honeycomb Drum | `07_Vikram_Landing_Gear` | `general` | CONFIRMED (Visual) / ESTIMATED (Ø330×140 mm) | 11.933 | 752 |
+| 116 | `FP_RR_02_Spider_Cap` | Footpad RR — Machined Top Cap & Ball-Joint Swivel | `07_Vikram_Landing_Gear` | `study` | CONFIRMED (Visual) / ESTIMATED (Dims) | 1.268 | 7072 |
 | 117 | `SENS_01_Tripod_Mast` | Top Tripod Mast & Elevated RF Platform | `08_Vikram_Sensors_Payloads` | `general` | CONFIRMED (Visual) / ESTIMATED (Dims) | 2.24 | 880 |
 | 118 | `SENS_02_Omni_Antennas_3x` | 3× White Cylindrical S-Band/TTC Radomes | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (Visual lm_clean_01) / ESTIMATED (Dims) | 0.95 | 1284 |
 | 119 | `SENS_03_MGA_Dishes_3x` | X/S-Band Medium-Gain Dish Antennas (×3) | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (Visual) / ESTIMATED (Dims) | 1.324 | 24834 |
@@ -225,13 +225,14 @@
 | 125 | `PAY_01_RAMBHA_LP` | RAMBHA-LP Langmuir Probe & 1 m Boom | `08_Vikram_Sensors_Payloads` | `general` | CONFIRMED (Ø50 mm, 1 m boom, SPL/ISRO) | 1.135 | 8150 |
 | 126 | `PAY_02_ChaSTE` | ChaSTE Thermal Conductivity Probe | `08_Vikram_Sensors_Payloads` | `general` | CONFIRMED (10 RTDs, ~10 cm depth, ISRO) | 6.226 | 2256 |
 | 127 | `PAY_03_ILSA` | ILSA Lunar MEMS Seismometer | `08_Vikram_Sensors_Payloads` | `general` | CONFIRMED (3-axis MEMS, LEOS/ISRO) / ESTIMATED (Dims) | 7.06 | 1020 |
-| 128 | `PAY_04_NASA_LRA` | NASA Laser Retroreflector Array (LRA) | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (51.1×16.5 mm, 8 corner-cubes, NASA GSFC) | 0.037 | 4228 |
-| 129 | `RAMP_01_Seg1_Inner` | Rover Ramp Segment 1 (Cutout Bridge Deck) | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (Visual rover_views.jpg) / ESTIMATED (mm) | 16.834 | 100 |
-| 130 | `RAMP_02_Seg2_Outer_Door` | Rover Ramp Segment 2 (Outer India/ISRO Door) | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (Visual lm_clean_01.jpg) / ESTIMATED (mm) | 25.438 | 80 |
-| 131 | `PRAG_01_Chassis_Payloads` | Pragyan Rover Chassis, NavCams, APXS & LIBS | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (917×750×397 mm, 26 kg, ISRO) | 90.393 | 566 |
-| 132 | `PRAG_02_Solar_Panel_50W` | Pragyan 50 W Deployable Solar Panel | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (50 W, ISRO) | 5.909 | 12 |
-| 133 | `PRAG_03_Rocker_Bogie` | Pragyan Rocker-Bogie Suspension Linkage | `09_Ramp_Pragyan_Rover` | `study` | CONFIRMED (Type, ISRO) / ESTIMATED (Dims) | 0.966 | 33452 |
-| 134 | `PRAG_04_Wheels_6x` | Pragyan 6× Spoked Gold Titanium Wheels | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (6 wheels, ISRO) / ESTIMATED (Ø180 mm) | 3.542 | 12504 |
+| 128 | `PAY_04_NASA_LRA` | NASA Laser Retroreflector Array (LRA Base Dome) | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (51.1×16.5 mm, top deck, NASA GSFC) / ESTIMATED (Corner XY) | 0.022 | 3958 |
+| 129 | `PAY_04b_LRA_Prisms_8x` | NASA LRA — 8× Quartz Corner-Cube Prisms | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (8 × Ø12.7 mm quartz prisms, NASA GSFC) | 0.004 | 896 |
+| 130 | `RAMP_01_Seg1_Inner` | Rover Ramp Segment 1 (Cutout Bridge Deck) | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (Visual rover_views.jpg) / ESTIMATED (mm) | 16.834 | 100 |
+| 131 | `RAMP_02_Seg2_Outer_Door` | Rover Ramp Segment 2 (Outer India/ISRO Door) | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (Visual lm_clean_01.jpg) / ESTIMATED (mm) | 25.438 | 80 |
+| 132 | `PRAG_01_Chassis_Payloads` | Pragyan Rover Chassis, NavCams, APXS & LIBS | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (917×750×397 mm, 26 kg, ISRO) | 90.393 | 566 |
+| 133 | `PRAG_02_Solar_Panel_50W` | Pragyan 50 W Deployable Solar Panel | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (50 W, ISRO) | 5.909 | 12 |
+| 134 | `PRAG_03_Rocker_Bogie` | Pragyan Rocker-Bogie Suspension Linkage | `09_Ramp_Pragyan_Rover` | `study` | CONFIRMED (Type, ISRO) / ESTIMATED (Dims) | 0.966 | 33452 |
+| 135 | `PRAG_04_Wheels_6x` | Pragyan 6× Spoked Gold Titanium Wheels | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (6 wheels, ISRO) / ESTIMATED (Ø180 mm) | 3.542 | 12504 |
 
 ---
 

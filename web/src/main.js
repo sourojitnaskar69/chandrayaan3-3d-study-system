@@ -53,9 +53,10 @@ const drawMat = new THREE.MeshBasicMaterial({ color: 0x0b3a66, transparent: true
 const edgeLineById = new Map();   // id -> THREE.LineSegments
 const stlEdgeMat = new THREE.LineBasicMaterial({ color: 0x1e293b, transparent: true, opacity: 0.55 });
 const drawEdgeMat = new THREE.LineBasicMaterial({ color: 0x67e8f9, transparent: true, opacity: 0.88 });
-const basePos = new Map();        // id -> THREE.Vector3 (local 0)
+const basePos = new Map();        // id -> THREE.Vector3 (GLB local pos)
+const baseScale = new Map();      // id -> THREE.Vector3 (MUST preserve quantized node scale!)
 const animPos = new Map();        // id -> THREE.Vector3 (offset from animation)
-const animRot = new Map();        // id -> THREE.Quaternion or Euler
+const animRot = new Map();        // id -> THREE.Quaternion (GLB base orientation)
 
 // ── DOM Helper ────────────────────────────────────────────────────────────────
 const $ = (id) => document.getElementById(id);
@@ -65,7 +66,7 @@ const canvas = $('canvas3d');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'default' });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.08;
+renderer.toneMappingExposure = 1.12;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.autoUpdate = false; // Static shadow caching: update ONLY when geometry moves!
@@ -85,7 +86,7 @@ scene.background = new THREE.Color(0x0b1322);
 const pmrem = new THREE.PMREMGenerator(renderer);
 const envTex = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
 scene.environment = envTex;
-scene.environmentIntensity = 0.82;
+scene.environmentIntensity = 1.15;
 
 const camera = new THREE.PerspectiveCamera(40, 1, 0.05, 120);
 camera.position.set(4.8, 3.6, 5.4);
@@ -99,28 +100,28 @@ controls.target.set(0, 2.25, 0);
 controls.addEventListener('change', () => requestRender(6, false));
 controls.update();
 
-// Lighting rig (balanced cleanroom / orbital solar key + cool fill + rim)
-const hemiLight = new THREE.HemisphereLight(0xdbeafe, 0x334155, 0.95);
+// Lighting rig (balanced cleanroom / orbital solar key + cool fill + warm rim)
+const hemiLight = new THREE.HemisphereLight(0xf0f6ff, 0x3b4454, 1.05);
 scene.add(hemiLight);
 
-const keyLight = new THREE.DirectionalLight(0xfff7e8, 2.25);
-keyLight.position.set(5.5, 9.0, 6.5);
+const keyLight = new THREE.DirectionalLight(0xfff8e7, 2.55);
+keyLight.position.set(5.5, 9.2, 6.8);
 keyLight.castShadow = true;
-keyLight.shadow.mapSize.set(1024, 1024);
+keyLight.shadow.mapSize.set(2048, 2048);
 keyLight.shadow.camera.near = 1;
-keyLight.shadow.camera.far = 25;
-const sd = 4.2;
+keyLight.shadow.camera.far = 26;
+const sd = 4.4;
 keyLight.shadow.camera.left = -sd; keyLight.shadow.camera.right = sd;
 keyLight.shadow.camera.top = sd; keyLight.shadow.camera.bottom = -sd;
-keyLight.shadow.bias = -0.0005;
+keyLight.shadow.bias = -0.0004;
 scene.add(keyLight);
 
-const fillLight = new THREE.DirectionalLight(0x93c5fd, 0.95);
-fillLight.position.set(-6.0, 3.0, -4.5);
+const fillLight = new THREE.DirectionalLight(0xb8d4ff, 1.15);
+fillLight.position.set(-6.0, 3.2, -4.5);
 scene.add(fillLight);
 
-const rimLight = new THREE.DirectionalLight(0xfef08a, 0.65);
-rimLight.position.set(0, 5.0, -7.0);
+const rimLight = new THREE.DirectionalLight(0xffefc2, 0.85);
+rimLight.position.set(0.5, 5.2, -7.2);
 scene.add(rimLight);
 
 // Subtle starfield (visible in orbital / descent / real modes)
@@ -152,6 +153,16 @@ scene.add(lunarGround);
 const plumeGroup = createEnginePlumes();
 plumeGroup.visible = false;
 scene.add(plumeGroup);
+
+// Subtle lunar touchdown dust ring for powered descent animation
+const dustRing = new THREE.Mesh(
+  new THREE.RingGeometry(0.9, 1.8, 48),
+  new THREE.MeshBasicMaterial({ color: 0xcbd5e1, transparent: true, opacity: 0.0, side: THREE.DoubleSide, depthWrite: false })
+);
+dustRing.rotation.x = -Math.PI / 2;
+dustRing.position.y = GROUND_Y + 0.025;
+dustRing.visible = false;
+scene.add(dustRing);
 
 // Root container for all 134 CAD parts
 const rootGroup = new THREE.Group();
@@ -259,32 +270,66 @@ async function loadAssembly() {
         obj.castShadow = !MICRO_RE.test(pd.id);
         obj.receiveShadow = true;
 
-        // Share PBR materials across parts w/ identical finish (~18 materials instead of 134!)
+        // Share realistic MeshPhysicalMaterial PBR finishes across parts (~20 materials instead of 135!)
         const isChrome = pd.color_key === 'alu_silver' && pd.id.includes('Chrome_Piston');
         const origKey = `${pd.color_key}|${pd.tex_role}|${isChrome ? 'chr' : ''}`;
         let m = sharedOrigCache.get(origKey);
         if (!m) {
-          m = obj.material.clone();
-          if (pd.tex_role === 'gold_mli') {
-            m.metalness = 0.92; m.roughness = 0.23; m.envMapIntensity = 1.45;
-            if (m.normalMap) m.normalScale.set(1.35, 1.35);
-          } else if (pd.tex_role === 'osr_mirror') {
-            m.metalness = 0.88; m.roughness = 0.14; m.envMapIntensity = 1.5;
+          const src = obj.material;
+          m = new THREE.MeshPhysicalMaterial({
+            color: src.color ? src.color.clone() : new THREE.Color(pd.color_hex),
+            map: src.map || null,
+            normalMap: src.normalMap || null,
+            metalness: src.metalness ?? 0.35,
+            roughness: src.roughness ?? 0.45,
+            side: THREE.FrontSide,
+          });
+          if (pd.tex_role === 'gold_mli' || pd.color_key === 'gold_mli') {
+            m.metalness = 0.96; m.roughness = 0.21; m.clearcoat = 0.38; m.clearcoatRoughness = 0.16;
+            m.envMapIntensity = 1.55;
+            if (m.normalMap) m.normalScale.set(1.6, 1.6);
+          } else if (pd.tex_role === 'osr_mirror' || pd.color_key === 'white_osr') {
+            m.metalness = 0.94; m.roughness = 0.08; m.clearcoat = 0.92; m.clearcoatRoughness = 0.04;
+            m.envMapIntensity = 1.65;
           } else if (pd.tex_role === 'solar_gaas' || pd.tex_role === 'solar_pm') {
-            m.metalness = 0.45; m.roughness = 0.18; m.envMapIntensity = 1.25;
-          } else if (isChrome) {
-            m.metalness = 0.98; m.roughness = 0.10; m.envMapIntensity = 1.65;
+            m.metalness = 0.34; m.roughness = 0.14; m.clearcoat = 1.0; m.clearcoatRoughness = 0.05;
+            m.reflectivity = 0.95; m.envMapIntensity = 1.48;
+          } else if (pd.tex_role === 'copper_footpad' || pd.color_key === 'copper_footpad') {
+            m.metalness = 0.80; m.roughness = 0.26; m.clearcoat = 0.55; m.clearcoatRoughness = 0.20;
+            m.envMapIntensity = 1.38;
+          } else if (pd.tex_role === 'ramp_door') {
+            m.metalness = 0.20; m.roughness = 0.44; m.clearcoat = 0.16; m.clearcoatRoughness = 0.38;
+            m.envMapIntensity = 0.88;
+          } else if (pd.color_key === 'lra_mirror' || pd.color_key === 'lens_glass') {
+            m.color.setHex(0xd8ecff);
+            m.metalness = 0.94; m.roughness = 0.04; m.clearcoat = 1.0; m.clearcoatRoughness = 0.02;
+            m.envMapIntensity = 2.0;
+          } else if (isChrome || pd.color_key === 'steel_dark') {
+            m.color.setHex(isChrome ? 0xd9dee6 : 0x333a44);
+            m.metalness = 0.92; m.roughness = isChrome ? 0.10 : 0.22; m.envMapIntensity = 1.50;
           } else if (pd.color_key === 'titanium') {
-            m.metalness = 0.85; m.roughness = 0.28; m.envMapIntensity = 1.2;
-          } else if (pd.color_key === 'copper_footpad') {
-            m.metalness = 0.65; m.roughness = 0.36; m.envMapIntensity = 1.1;
-          } else if (pd.color_key === 'spring_steel' || pd.color_key === 'steel_bolt') {
-            m.metalness = 0.88; m.roughness = 0.24; m.envMapIntensity = 1.2;
-          } else if (pd.color_key === 'ramp_black' && pd.tex_role === 'ramp_door') {
-            m.metalness = 0.18; m.roughness = 0.45; m.envMapIntensity = 0.7;
+            m.metalness = 0.90; m.roughness = 0.24; m.envMapIntensity = 1.35;
+          } else if (pd.color_key === 'copper_lva' || pd.color_key === 'copper_antenna') {
+            m.color.setHex(pd.color_key === 'copper_lva' ? 0xb86124 : 0xc67c3b);
+            m.metalness = 0.88; m.roughness = 0.26; m.envMapIntensity = 1.32;
+          } else if (pd.color_key === 'nozzle_carbon') {
+            m.color.setHex(0x1f242c);
+            m.metalness = 0.56; m.roughness = 0.44; m.envMapIntensity = 0.95;
+          } else if (pd.color_key === 'olive_damper') {
+            m.color.setHex(0x363e34);
+            m.metalness = 0.72; m.roughness = 0.34; m.envMapIntensity = 1.15;
+          } else if (pd.color_key === 'shape_green') {
+            m.color.setHex(0x1d7044);
+            m.metalness = 0.62; m.roughness = 0.30; m.envMapIntensity = 1.2;
+          } else if (pd.color_key === 'white_ring' || pd.color_key === 'white_strut' || pd.color_key === 'ceramic_white') {
+            m.color.setHex(0xdde2e8);
+            m.metalness = 0.06; m.roughness = 0.52; m.envMapIntensity = 0.72;
+          } else if (pd.color_key === 'spring_steel' || pd.color_key === 'steel_bolt' || pd.color_key === 'alu_silver') {
+            m.metalness = 0.90; m.roughness = 0.23; m.envMapIntensity = 1.32;
+          } else if (pd.color_key === 'gold_bright' || pd.color_key === 'wheel_gold') {
+            m.color.setHex(pd.color_key === 'gold_bright' ? 0xe5b726 : 0xd5a128);
+            m.metalness = 0.94; m.roughness = 0.20; m.clearcoat = 0.32; m.envMapIntensity = 1.48;
           }
-          // All 134 FreeCAD B-Rep solids verified positive signed volume -> FrontSide cuts shading in HALF!
-          m.side = THREE.FrontSide;
           sharedOrigCache.set(origKey, m);
         }
         origMats.set(pd.id, m);
@@ -308,6 +353,7 @@ async function loadAssembly() {
         obj.userData.partId = pd.id;
         meshById.set(pd.id, obj);
         basePos.set(pd.id, obj.position.clone());
+        baseScale.set(pd.id, obj.scale.clone());
         animPos.set(pd.id, new THREE.Vector3());
         animRot.set(pd.id, obj.quaternion.clone());
       }
@@ -368,9 +414,9 @@ function applyViewStyle() {
     starField.visible = false;
   } else {
     // Real Explainer!
-    scene.background.setHex(0x090f1d);
-    scene.environmentIntensity = 0.90;
-    hemiLight.intensity = 0.95; keyLight.intensity = 2.25; fillLight.intensity = 0.95; rimLight.intensity = 0.72;
+    scene.background.setHex(0x0c1322);
+    scene.environmentIntensity = 1.15;
+    hemiLight.intensity = 1.05; keyLight.intensity = 2.55; fillLight.intensity = 1.15; rimLight.intensity = 0.85;
     starField.visible = true;
   }
 
@@ -442,8 +488,9 @@ function applyVisibilityAndTransforms() {
     mesh.visible = vis;
     if (vis) shownCount++;
 
-    // Keep part scale strictly fixed at 1,1,1!
-    mesh.scale.set(1, 1, 1);
+    // Strictly preserve original GLB node scale (NEVER overwrite gltfpack/quantized scale with 1,1,1!)
+    const bs = baseScale.get(pd.id);
+    if (bs) mesh.scale.copy(bs);
 
     // Compute position = basePos + radial explode + pulledOffset + animation offset
     const bp = basePos.get(pd.id);
@@ -673,7 +720,8 @@ const CAM_PRESETS = {
   right:  { pos: [6.2, 2.35, 0],   tgt: [0, 2.25, 0] },
   top:    { pos: [0.05, 8.6, 0.2], tgt: [0, 2.2, 0] },
   bottom: { pos: [0.05, -2.5, 1.2],tgt: [0, 2.2, 0] },
-  leg:    { pos: [-2.05, 2.42, 2.05], tgt: [-1.05, 2.48, 1.05] },
+  leg:    { pos: [-2.05, 2.38, 2.05], tgt: [-1.22, 2.36, 1.22] },
+  lra:    { pos: [0.76, 4.30, 0.78],   tgt: [0.52, 4.095, 0.52] },
   iso:    { pos: [4.6, 3.6, 5.2],  tgt: [0, 2.25, 0] },
 };
 function setCameraPreset(name) {
@@ -786,13 +834,18 @@ function handleCaliperPoint(pt) {
 // ── Mission Sequence Animations ───────────────────────────────────────────────
 function resetAnimPose() {
   manifest.parts.forEach((pd) => {
-    animPos.get(pd.id).set(0, 0, 0);
+    const ap = animPos.get(pd.id);
+    if (ap) ap.set(0, 0, 0);
     const mesh = meshById.get(pd.id);
-    if (mesh) mesh.quaternion.copy(animRot.get(pd.id));
+    if (mesh) {
+      mesh.quaternion.copy(animRot.get(pd.id));
+      mesh.scale.copy(baseScale.get(pd.id));
+    }
   });
   rootGroup.position.set(0, 0, 0);
   rootGroup.rotation.set(0, 0, 0);
   plumeGroup.visible = false;
+  dustRing.visible = false;
 }
 
 function rotateMeshAroundPivot(mesh, basePosition, pivotWorld, axis, angleRad) {
@@ -807,57 +860,69 @@ function smoothstep(a, b, x) {
   return t * t * (3 - 2 * t);
 }
 
-function updateMissionAnimation(dt) {
+const CLIP_DUR = { launch: 12.0, separate: 10.5, descent: 9.5, deploy: 14.0 };
+
+function updateMissionAnimation(dt, forceTime = false) {
   if (state.tab !== 'animate' || !manifest) return;
-  if (state.animPlaying) state.animTime += dt;
+  if (state.animPlaying && !forceTime) state.animTime += dt;
 
   resetAnimPose();
   const clip = state.animClip;
-  const t = state.animTime;
+  const dur = CLIP_DUR[clip] || 10.0;
+  const cyc = ((state.animTime % dur) + dur) % dur;
+  const pct = Math.round((cyc / dur) * 100);
+  if ($('animScrub') && !window.__scrubActive) $('animScrub').value = String(pct);
+  if ($('animPct')) $('animPct').textContent = `${pct}%`;
 
   if (clip === 'launch') {
-    // Gentle orbital turntable showcase
-    rootGroup.rotation.y = t * 0.25;
+    // Full 360° smooth orbital showcase turntable
+    rootGroup.rotation.y = (cyc / dur) * Math.PI * 2;
+    applyVisibilityAndTransforms();
+    return;
   } else if (clip === 'separate') {
-    // 10-second loop: 0..1.5 hold, 1.5..4.5 LVA drops, 4.5..8.5 PM separates downward from Vikram
-    const cyc = t % 10.5;
-    const pLva = smoothstep(1.2, 4.2, cyc);
-    const pPm = smoothstep(4.2, 8.2, cyc);
+    // 10.5s loop: hold -> LVA drops -> PM+SHAPE+IMAC separate downward from Vikram's white ring
+    const pLva = smoothstep(1.0, 4.0, cyc);
+    const pPm = smoothstep(4.0, 8.2, cyc);
     manifest.parts.forEach((pd) => {
-      const mesh = meshById.get(pd.id);
-      if (!mesh) return;
-      if (pd.group === '01_LVA_Adapter') animPos.get(pd.id).y = -pLva * 2.2;
+      const ap = animPos.get(pd.id);
+      if (!ap) return;
+      if (pd.group === '01_LVA_Adapter') ap.y = -pLva * 2.1;
       else if (pd.group === '02_Propulsion_Module' || pd.id === 'IMAC_01_Lower_Cylinder' || pd.id === 'IMAC_02_Upper_Cone' || pd.id === 'IMAC_03_Clampband' || pd.id === 'IMAC_04_Lower_Bolts_24x') {
-        animPos.get(pd.id).y = -pPm * 1.45 - pLva * 0.05;
+        ap.y = -pPm * 1.35 - pLva * 0.04;
       } else {
-        animPos.get(pd.id).y = pPm * 0.95;
+        ap.y = pPm * 0.85;
       }
     });
     applyVisibilityAndTransforms();
     return;
   } else if (clip === 'descent') {
-    // 9-second powered descent loop onto lunar regolith (Y = 2.070 m)
-    const cyc = t % 9.5;
-    const frac = smoothstep(0.0, 6.8, cyc);
-    const alt = (1 - frac) * 3.8;
-    const tilt = (1 - smoothstep(1.5, 5.5, cyc)) * 0.28;
+    // 9.5s powered descent loop onto lunar regolith (Y = 2.070 m), stays framed in camera!
+    const frac = smoothstep(0.0, 6.6, cyc);
+    const alt = (1 - frac) * 2.6;
+    const tilt = (1 - smoothstep(1.4, 5.2, cyc)) * 0.22;
     rootGroup.position.set(0, alt, 0);
     rootGroup.rotation.z = tilt;
-    plumeGroup.visible = cyc < 6.85;
+    plumeGroup.visible = cyc < 6.65;
     plumeGroup.position.copy(rootGroup.position);
     plumeGroup.rotation.copy(rootGroup.rotation);
-    const flick = 0.85 + Math.sin(t * 48) * 0.16;
-    const throttle = (1 - 0.45 * frac) * flick;
+    const flick = 0.86 + Math.sin(state.animTime * 48) * 0.14;
+    const throttle = (1 - 0.42 * frac) * flick;
     plumeGroup.children.forEach((c) => { c.scale.set(1, throttle, 1); });
+    // Soft expanding lunar dust ring right after touchdown
+    if (cyc >= 6.4 && cyc < 9.0) {
+      const df = (cyc - 6.4) / 2.6;
+      dustRing.visible = true;
+      dustRing.scale.setScalar(0.8 + df * 2.4);
+      dustRing.material.opacity = (1 - df) * 0.42;
+    }
     applyVisibilityAndTransforms();
     return;
   } else if (clip === 'deploy') {
-    // 14-second deployment loop on lunar surface!
-    const cyc = t % 14.0;
+    // 14s deployment loop on lunar surface!
     const pRamp1 = smoothstep(0.8, 3.4, cyc);   // Inner ramp tips to 26.4°
     const pRamp2 = smoothstep(1.8, 5.2, cyc);   // Outer door flips open collinearly to touch dust!
-    const pRoll  = smoothstep(5.0, 10.5, cyc);  // Pragyan rolls down ramp onto lunar surface!
-    const pPanel = smoothstep(9.2, 11.4, cyc);  // 50W solar panel lifts up toward Sun!
+    const pRoll  = smoothstep(5.0, 10.6, cyc);  // Pragyan rolls down ramp onto lunar surface!
+    const pPanel = smoothstep(9.2, 11.6, cyc);  // 50W solar panel lifts up toward Sun!
     const pPay   = smoothstep(6.0, 10.2, cyc);  // ILSA, ChaSTE & RAMBHA-LP deploy!
 
     applyVisibilityAndTransforms();
@@ -865,25 +930,20 @@ function updateMissionAnimation(dt) {
     const r1 = meshById.get('RAMP_01_Seg1_Inner');
     const r2 = meshById.get('RAMP_02_Seg2_Outer_Door');
     if (r1) {
-      // Slide out slightly & tilt down 26.4° toward +Z from bay lip!
       const p = PIVOT_RAMP_INNER.clone();
       const bp = basePos.get('RAMP_01_Seg1_Inner').clone().add(new THREE.Vector3(0, 0, pRamp1 * 0.72));
       rotateMeshAroundPivot(r1, bp, p, new THREE.Vector3(1, 0, 0), pRamp1 * RAMP_SLOPE_RAD);
     }
     if (r2) {
-      // Unfold outward from vertical (+Y) around hinge H=(0, 2.965, 0.900) through 90° + 26.4° = 116.4°,
-      // then extend linearly down the collinear 26.4° ramp past RAMP_01 to touch Y=2.070!
       const hinge = new THREE.Vector3(0, 2.965, 0.900);
       const bp = basePos.get('RAMP_02_Seg2_Outer_Door').clone();
       const rotAng = pRamp2 * (Math.PI / 2 + RAMP_SLOPE_RAD);
       rotateMeshAroundPivot(r2, bp, hinge, new THREE.Vector3(1, 0, 0), rotAng);
-      // Translate along the deployed ramp direction (+Z*cos, -Y*sin) so inner edge meets RAMP_01's tip!
       const ext = pRamp2 * 0.86;
       r2.position.z += Math.cos(RAMP_SLOPE_RAD) * ext;
       r2.position.y -= Math.sin(RAMP_SLOPE_RAD) * ext;
     }
 
-    // Pragyan rolls down ramp (0..0.72 -> ramp exit; 0.72..1.0 -> flat lunar dust!)
     const pragIds = ['PRAG_01_Chassis_Payloads', 'PRAG_02_Solar_Panel_50W', 'PRAG_03_Rocker_Bogie', 'PRAG_04_Wheels_6x'];
     const dz = pRoll <= 0.72 ? (pRoll / 0.72) * 2.18 : 2.18 + ((pRoll - 0.72) / 0.28) * 1.15;
     const dy = pRoll <= 0.72 ? -dz * Math.tan(RAMP_SLOPE_RAD) * 0.83 : -0.89;
@@ -896,7 +956,6 @@ function updateMissionAnimation(dt) {
       m.position.set(bp.x, bp.y + dy + (pRoll > 0.08 ? 0.02 : 0), bp.z + dz);
       m.rotation.set(pitch, 0, 0);
       if (id === 'PRAG_02_Solar_Panel_50W' && pPanel > 0) {
-        // Flip hinged 50 W solar panel up ~78° around its -X edge toward sunlight!
         const pivotX = -0.2525;
         const pW = new THREE.Vector3(pivotX, 3.34 + dy, 0.35 + dz);
         const rel = m.position.clone().sub(pW);
@@ -908,17 +967,10 @@ function updateMissionAnimation(dt) {
       }
     });
 
-    // ILSA lowers onto lunar regolith (-Y)
     const ilsa = meshById.get('PAY_03_ILSA');
-    if (ilsa) {
-      ilsa.position.y = basePos.get('PAY_03_ILSA').y - pPay * 1.39;
-    }
-    // ChaSTE thermal probe extends down into the lunar soil!
+    if (ilsa) ilsa.position.y = basePos.get('PAY_03_ILSA').y - pPay * 1.39;
     const chaste = meshById.get('PAY_02_ChaSTE');
-    if (chaste) {
-      chaste.position.y = basePos.get('PAY_02_ChaSTE').y - pPay * 0.90;
-    }
-    // RAMBHA-LP Langmuir boom swings outward!
+    if (chaste) chaste.position.y = basePos.get('PAY_02_ChaSTE').y - pPay * 0.90;
     const rambha = meshById.get('PAY_01_RAMBHA_LP');
     if (rambha) {
       rotateMeshAroundPivot(rambha, basePos.get('PAY_01_RAMBHA_LP'), new THREE.Vector3(-0.77, 4.04, 0.60), new THREE.Vector3(1, 0, 0), -pPay * 1.15);
@@ -967,10 +1019,19 @@ function switchTab(tabName) {
   if (tabName === 'animate') {
     state.animTime = 0;
     state.animPlaying = true;
+    $('btnAnimPlay').textContent = '⏸ Pause';
+    $('btnAnimPlay').classList.add('active');
     $('animCaption').textContent = UI_STRINGS[state.lang].animCaptions[state.animClip];
     if (state.animClip === 'deploy') {
-      camera.position.set(3.8, 3.3, 4.9); controls.target.set(0, 2.7, 1.3); controls.update();
+      camera.position.set(4.1, 3.3, 5.2); controls.target.set(0, 2.7, 1.35); controls.update();
+    } else if (state.animClip === 'descent') {
+      camera.position.set(6.0, 4.0, 6.6); controls.target.set(0, 3.15, 0); controls.update();
+    } else if (state.animClip === 'separate') {
+      camera.position.set(6.4, 3.9, 7.6); controls.target.set(0, 2.45, 0); controls.update();
+    } else {
+      setCameraPreset('iso');
     }
+    updateMissionAnimation(0, true);
   } else if (tabName === 'sim') {
     camera.position.set(0.2, 4.8, 9.5); controls.target.set(-1.5, 3.4, 0); controls.update();
     sim.reset();
@@ -1085,20 +1146,50 @@ document.querySelectorAll('#animPanel [data-anim]').forEach((b) => {
     state.animClip = b.dataset.anim;
     state.animTime = 0;
     state.animPlaying = true;
+    $('btnAnimPlay').textContent = '⏸ Pause';
+    $('btnAnimPlay').classList.add('active');
     document.querySelectorAll('#animPanel [data-anim]').forEach((x) => x.classList.toggle('active', x === b));
     $('animCaption').textContent = UI_STRINGS[state.lang].animCaptions[state.animClip];
     if (state.animClip === 'deploy') {
-      camera.position.set(3.8, 3.3, 4.9); controls.target.set(0, 2.7, 1.3); controls.update();
+      camera.position.set(4.1, 3.3, 5.2); controls.target.set(0, 2.7, 1.35); controls.update();
     } else if (state.animClip === 'descent') {
-      camera.position.set(5.2, 4.1, 6.2); controls.target.set(0, 3.1, 0); controls.update();
+      camera.position.set(6.0, 4.0, 6.6); controls.target.set(0, 3.15, 0); controls.update();
+    } else if (state.animClip === 'separate') {
+      camera.position.set(6.4, 3.9, 7.6); controls.target.set(0, 2.45, 0); controls.update();
     } else {
       setCameraPreset('iso');
     }
-    applyVisibilityAndTransforms();
+    updateMissionAnimation(0, true);
+    requestRender(4, true);
   });
 });
-$('btnAnimPlay').addEventListener('click', () => { state.animPlaying = !state.animPlaying; });
-$('btnAnimReset').addEventListener('click', () => { state.animTime = 0; state.animPlaying = true; });
+$('btnAnimPlay').addEventListener('click', () => {
+  state.animPlaying = !state.animPlaying;
+  $('btnAnimPlay').textContent = state.animPlaying ? '⏸ Pause' : '▶ Play';
+  $('btnAnimPlay').classList.toggle('active', state.animPlaying);
+  requestRender(2, false);
+});
+$('btnAnimReset').addEventListener('click', () => {
+  state.animTime = 0;
+  state.animPlaying = true;
+  $('btnAnimPlay').textContent = '⏸ Pause';
+  $('btnAnimPlay').classList.add('active');
+  updateMissionAnimation(0, true);
+  requestRender(4, true);
+});
+if ($('animScrub')) {
+  $('animScrub').addEventListener('pointerdown', () => { window.__scrubActive = true; });
+  window.addEventListener('pointerup', () => { window.__scrubActive = false; });
+  $('animScrub').addEventListener('input', (e) => {
+    const dur = CLIP_DUR[state.animClip] || 10.0;
+    state.animTime = (Number(e.target.value) / 100) * dur;
+    state.animPlaying = false;
+    $('btnAnimPlay').textContent = '▶ Play';
+    $('btnAnimPlay').classList.remove('active');
+    updateMissionAnimation(0, true);
+    requestRender(4, true);
+  });
+}
 
 // Language Switch (EN / हिन्दी / বাংলা)
 document.querySelectorAll('#langSwitch button').forEach((b) => {
@@ -1144,7 +1235,7 @@ function updateLanguage() {
     animBtns[2].textContent = S.animDescent;
     animBtns[3].textContent = S.animDeploy;
   }
-  $('btnAnimPlay').textContent = `▶ ${S.animPlay}`;
+  $('btnAnimPlay').textContent = state.animPlaying ? `⏸ ${S.animPlay}` : `▶ ${S.animPlay}`;
   $('btnAnimReset').textContent = `↺ ${S.animReset}`;
   $('animCaption').textContent = S.animCaptions[state.animClip];
   $('simTitle').textContent = S.simTitle;

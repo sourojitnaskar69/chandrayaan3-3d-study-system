@@ -219,7 +219,7 @@ for p in final_manifest["parts"]:
 
 REPO_URL = "https://github.com/sourojitnaskar69/chandrayaan3-3d-study-system"
 PAGES_URL = "https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/"
-RELEASE_URL = f"{REPO_URL}/releases/tag/v1.0.0"
+RELEASE_URL = f"{REPO_URL}/releases/tag/v1.1.0"
 
 complete_db = {
     "schema_version": "1.0.0",
@@ -314,7 +314,7 @@ complete_db = {
             "freecad_native": "cad/freecad/Chandrayaan3_Final.FCStd",
             "step_solid": "cad/step/Chandrayaan3_Final.step",
             "web_pbr_glb": "web/public/models/chandrayaan3_final_pbr.glb",
-            "individual_134_stls_zip_release": f"{RELEASE_URL} (asset: Chandrayaan3_134_Individual_STLs.zip)",
+            "individual_135_stls_zip_release": f"{RELEASE_URL} (asset: Chandrayaan3_135_Individual_STLs.zip)",
         },
     },
     "sources": [
@@ -329,7 +329,7 @@ complete_db = {
     "reference_photos": photos,
     "official_diagrams": diagrams,
     "comparison_renders": comparisons,
-    "parts_134": parts_enriched,
+    "parts_135": parts_enriched,
 }
 
 db_path = os.path.join(DATA_DIR, "chandrayaan3_complete_database.json")
@@ -543,7 +543,7 @@ guide = [
     "",
     "---",
     "",
-    "## 6. Complete 134-Part FreeCAD 26.3 B-Rep Catalog",
+    "## 6. Complete 135-Part FreeCAD 26.3 B-Rep Catalog",
     "",
     "| # | Part ID | Label | Group | Mode | Accuracy | Vol (L) | Tris |",
     "|---:|---|---|---|---|---|---:|---:|",

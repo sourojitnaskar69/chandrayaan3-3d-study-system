@@ -12,7 +12,7 @@
         <span class="badge">ISRO · CHANDRAYAAN-3</span>
         <div class="titles">
           <h1 id="t-title">Vikram, Pragyan &amp; Propulsion Module — 3D Study System</h1>
-          <span class="sub" id="t-subtitle">FreeCAD 26.3 B-Rep · 134 Separated Parts · Open Source</span>
+          <span class="sub" id="t-subtitle">FreeCAD 26.3 B-Rep · 135 Separated Parts · Open Source</span>
         </div>
       </div>
       <div class="topbar-controls">
@@ -79,7 +79,7 @@
         <!-- Loading overlay -->
         <div class="loading" id="loadingOverlay">
           <div class="spinner"></div>
-          <div id="loadingText">Loading FreeCAD 26.3 PBR Model (134 parts)…</div>
+          <div id="loadingText">Loading FreeCAD 26.3 PBR Model (135 parts)…</div>
         </div>
 
         <!-- Floating HUD -->
@@ -100,8 +100,12 @@
             <button data-anim="deploy">4. Ramp Unfold + Pragyan + Payloads</button>
           </div>
           <div class="anim-caption" id="animCaption"></div>
-          <div class="row-actions" style="margin-top:8px;">
-            <button id="btnAnimPlay" class="sm active">▶ Play / Pause</button>
+          <div style="margin-top:8px;">
+            <label for="animScrub" style="font-size:11px;color:#cbd5e1;display:flex;justify-content:space-between;"><span>Timeline</span><span id="animPct">0%</span></label>
+            <input id="animScrub" type="range" min="0" max="100" value="0" style="width:100%;accent-color:#f59e0b;cursor:pointer;" />
+          </div>
+          <div class="row-actions" style="margin-top:6px;">
+            <button id="btnAnimPlay" class="sm active">⏸ Pause</button>
             <button id="btnAnimReset" class="sm">↺ Reset</button>
           </div>
         </div>
@@ -167,6 +171,7 @@
           <button data-cam="top">Top (+Z)</button>
           <button data-cam="bottom">Bottom (-Z)</button>
           <button data-cam="leg">Suspension</button>
+          <button data-cam="lra">NASA LRA</button>
           <button data-cam="iso" class="active">Iso</button>
         </div>
       </main>

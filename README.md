@@ -1,17 +1,17 @@
 # Chandrayaan-3 Interactive 3D Study System (Vikram, Pragyan & Propulsion Module)
 
-A free, open-source, trilingual (**English, हिन्दी, বাংলা**) interactive 3D engineering study system for students and educators exploring **ISRO's Chandrayaan-3** integrated spacecraft stack — built from **134 separated FreeCAD 26.3 B-Rep solids** and a responsive **Three.js + Vite** web application.
+A free, open-source, trilingual (**English, हिन्दी, বাংলা**) interactive 3D engineering study system for students and educators exploring **ISRO's Chandrayaan-3** integrated spacecraft stack — built from **135 separated FreeCAD 26.3 B-Rep solids** and a responsive **Three.js + Vite** web application.
 
 ## Live Cloud Links & Downloads
 
 | Resource | Cloud Link |
 |---|---|
 | **Live 3D Cloud App (Phones, Tablets & PCs)** | **https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/** |
-| **All CAD Downloads (134 STLs ZIP + FCStd + STEP + GLB)** | [GitHub Release v1.0.0](https://github.com/sourojitnaskar69/chandrayaan3-3d-study-system/releases/tag/v1.0.0) |
+| **All CAD Downloads (135 STLs ZIP + FCStd + STEP + GLB)** | [GitHub Release v1.1.0](https://github.com/sourojitnaskar69/chandrayaan3-3d-study-system/releases/tag/v1.1.0) |
 | **Complete Information Guide (Encyclopedia + Pics)** | [data/COMPLETE_INFORMATION_GUIDE.md](data/COMPLETE_INFORMATION_GUIDE.md) |
 | **Photo, Official Diagram & 3D Render Gallery (All Pics)** | [docs/GALLERY.md](docs/GALLERY.md) |
-| **Master Database (JSON — All Specs, Pics & 134 Parts)** | [data/chandrayaan3_complete_database.json](data/chandrayaan3_complete_database.json) · [Live JSON](https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/data/chandrayaan3_complete_database.json) |
-| **134-Part Catalog Spreadsheet (CSV / Excel)** | [data/chandrayaan3_parts_catalog.csv](data/chandrayaan3_parts_catalog.csv) · [Live CSV](https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/data/chandrayaan3_parts_catalog.csv) |
+| **Master Database (JSON — All Specs, Pics & 135 Parts)** | [data/chandrayaan3_complete_database.json](data/chandrayaan3_complete_database.json) · [Live JSON](https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/data/chandrayaan3_complete_database.json) |
+| **135-Part Catalog Spreadsheet (CSV / Excel)** | [data/chandrayaan3_parts_catalog.csv](data/chandrayaan3_parts_catalog.csv) · [Live CSV](https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/data/chandrayaan3_parts_catalog.csv) |
 | **Verified Research & Honesty Ledger** | [research/STAGE1_SPEC_LEDGER.md](research/STAGE1_SPEC_LEDGER.md) |
 | **Direct STEP CAD File (`7.07 MB`)** | [Chandrayaan3_Final.step](https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/cad/step/Chandrayaan3_Final.step) |
 | **Direct Web PBR GLB (`6.06 MB`, meshopt)** | [chandrayaan3_final_pbr.glb](https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/models/chandrayaan3_final_pbr.glb) |
@@ -30,8 +30,8 @@ A free, open-source, trilingual (**English, हिन्दी, বাংলা*
 
 - **3 Complexity Modes** (controls visible parts, radial separation, and explanation depth):
   - **General (49 parts):** Clean outer spacecraft silhouette and Simple Mode explanations (Classes 6–12).
-  - **Study (94 parts):** Adds internal titanium propellant tanks (`2×780 L` PM + `2×470 L` Vikram), avionics, batteries, sensors, hydraulic dampers, chrome pistons, and rocker-bogie.
-  - **Engineering (134 parts):** Adds all hex bolt rings, washers, lock nuts, helical coil springs with retainer seats, clevis yokes/pins, valves, tank saddles, hinges, and **all multi-color orthogonal 90° electronics wiring looms** (`Red`=power, `Blue`=data, `Orange`=pyro, `Yellow`=sensors).
+  - **Study (99 parts):** Adds internal titanium propellant tanks (`2×780 L` PM + `2×470 L` Vikram), top-deck NASA LRA + 8 quartz corner-cube prisms, closed footpad caps & ball-joint swivels, avionics, batteries, sensors, damper barrels, chrome pistons, and rocker-bogie.
+  - **Engineering (135 parts):** Adds all hex bolt rings, washers, lock nuts, honeycomb cartridge cutaway collars, clevis yokes/pins, valves, tank saddles, hinges, and **all multi-color orthogonal 90° electronics wiring looms** (`Red`=power, `Blue`=data, `Orange`=pyro, `Yellow`=sensors).
 - **4 Visual Style Modes** nested beneath Complexity:
   - **Drawing:** Cyan-on-navy blueprint shading with crisp edges and an interactive **2-point `mm` caliper measurement tool**.
   - **3D / STL:** Monochrome CAD/slicer shading with sharp crease lines.

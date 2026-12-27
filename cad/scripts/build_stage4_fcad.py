@@ -1,49 +1,49 @@
 """
-STAGE 4 — Final Precision FreeCAD 26.3 B-Rep Build + Export Pipeline:
-Applies ALL 5 Stage 3 fixes + precision landing-leg suspension upgrade:
+STAGE 4 v2 — Precision FreeCAD 26.3 B-Rep Build (135 Valid Named Solids):
+Applies ALL Stage 3 fixes + verified NASA LRA + realistic ISRO footpads/legs:
   1. Expanded VIK_MLI_Central_Dome (R=418 mm, +45 mm tall) — zero MMH tank poke-through!
-  2. Solar wings nudged outward +22 mm (±932 mm) — zero wall corner grazing!
-  3. Orthogonal 90° aerospace cable-tray wiring looms + clamp clips across PM & Vikram!
-  4. PM_30 hinge line flush on X=-960 mm, L=1360 mm; ChaSTE raised +55 mm; ILSA seated cleanly!
-  5. OVERHAULED Landing Leg Suspension (per user leg-closeup review!):
-     - Clean smooth 120-segment helical coil spring clearing olive damper + spring seat rings
-     - Exposed gleaming chrome hydraulic piston shaft (`alu_silver`) clearly visible!
-     - True clevis yoke forks bridging white V-brace struts cleanly onto collar pins w/ hex lock nuts!
-     - Separate named part for Spring+Seats, Damper Barrel, Chrome Piston, Clevis Forks+Bolts!
+  2. Solar wings nudged outward +24 mm (±934 mm) — zero wall corner grazing!
+  3. Orthogonal 90° aerospace cable-tray wiring looms — PM_22b routed cleanly ABOVE OSR mirror!
+  4. PM_30 hinge line flush; ChaSTE raised +55 mm; ILSA seated cleanly!
+  5. REALISTIC NASA LRA (per NASA GSFC & ISRO publications):
+     - Relocated from antenna tripod mast → unobstructed +X/-Y corner of Vikram's TOP DECK (Z=4086 mm)!
+     - Exact CONFIRMED dimensions: Ø51.1 mm × 16.5 mm hemispherical gold-anodized dome + Ø60 mm flange!
+     - Added separate crystal-quartz glass part PAY_04b_LRA_Prisms_8x (8× Ø12.7 mm corner-cube prisms:
+       1 zenith + 7 ring tilted at 40°)!
+  6. REALISTIC VIKRAM FOOTPAD & LANDING LEG (matched directly to im_clean_01.jpg & lm_clean_01.jpg!):
+     - Solid closed burnished amber-bronze drum (Ø330 × 140 mm, beveled rim — NO hollow soup can!)
+     - Closed machined aluminum top cap w/ flush radial stiffener ribs + center ball-joint swivel dome
+       (eliminates weird skeletal bicycle-wheel spider gaps!)
+     - Sleek dark-gunmetal-olive damper barrel + hardened chrome telescoping piston shaft
+     - Realistic concentric crushable honeycomb cartridge sleeve & titanium preload collars
+       (replaces oversized motorcycle coil spring; honestly tagged as internal cartridge cutaway detail!)
 
 Outputs:
-  - cad/freecad/Chandrayaan3_Final.FCStd     (146 valid named B-Rep solids!)
+  - cad/freecad/Chandrayaan3_Final.FCStd     (135 valid named B-Rep solids!)
   - cad/step/Chandrayaan3_Final.step         (ISO 10303-21 solid CAD!)
-  - cad/stl/*.stl                            (Individual 1:1 mm binary STL for EVERY part!)
+  - cad/stl/*.stl                            (135 individual 1:1 mm binary STLs!)
   - cad/freecad/final_manifest.json          (Complete metadata, confirmed/estimated, complexity!)
 """
 from __future__ import annotations
 import json
 import math
 import os
-import re
-import struct
 
 ROOT = r"I:\Vikram_Pragyan_3D_Study_System"
 S3_SCRIPT = os.path.join(ROOT, "cad", "scripts", "build_stage3_fcad.py")
-S4_FCSTD = os.path.join(ROOT, "cad", "freecad", "Chandrayaan3_Final.FCStd")
-S4_STEP = os.path.join(ROOT, "cad", "step", "Chandrayaan3_Final.step")
-S4_META = os.path.join(ROOT, "cad", "freecad", "final_manifest.json")
-S4_MESH_DIR = os.path.join(ROOT, "cad", "final_meshes")
-S4_STL_DIR = os.path.join(ROOT, "cad", "stl")
 
 
 def patch_and_build():
     src = open(S3_SCRIPT, encoding="utf-8").read()
 
-    # 1. Redirect output paths cleanly to Stage 4 final folders
+    # 1. Redirect outputs cleanly to Stage 4 final folders
     src = src.replace("Chandrayaan3_Full_Stack.FCStd", "Chandrayaan3_Final.FCStd")
     src = src.replace("Chandrayaan3_Full_Stack.step", "Chandrayaan3_Final.step")
     src = src.replace("stage3_manifest.json", "final_manifest.json")
     src = src.replace("stage3_meshes", "final_meshes")
     src = src.replace('"stage": 3', '"stage": 4')
 
-    # 2. Expand VIK_MLI_Central_Dome (R=418, cyl=168 -> zero MMH tank poke-through!)
+    # 2. Expand VIK_MLI_Central_Dome (zero MMH tank poke-through!)
     src = src.replace(
         'dome = HC(398, 376, 142, Z_VIK_TOP).fuse(Part.makeSphere(398, V(0, 0, Z_VIK_TOP + 140)).cut(B(900, 900, 500, 0, 0, Z_VIK_TOP - 110)))',
         'dome = HC(418, 396, 168, Z_VIK_TOP).fuse(Part.makeSphere(418, V(0, 0, Z_VIK_TOP + 165)).cut(B(920, 920, 520, 0, 0, Z_VIK_TOP - 95)))'
@@ -60,20 +60,20 @@ def patch_and_build():
     src = src.replace("(810, sy_s, sz_s), (900, sy_s, sz_s)", "(810, sy_s, sz_s), (924, sy_s, sz_s)")
     src = src.replace("(-810, sy_s, sz_s), (-900, sy_s, sz_s)", "(-810, sy_s, sz_s), (-924, sy_s, sz_s)")
 
-    # 4. Align PM solar hinge tube cleanly on X=-960, L=1360 mm!
+    # 4. Align PM solar hinge tube cleanly
     src = src.replace(
         "HC(24, 14, 1390, 585).translated(V(-PM_HW - 220, -830, 0))",
         "HC(24, 14, 1360, 600).translated(V(-PM_HW - 110, -825, 0))"
     )
 
-    # 5. Orthogonal 90° aerospace cable-tray wiring looms on PM & Vikram!
+    # 5. Orthogonal 90° cable-tray wiring looms — PM_22b skirts cleanly ABOVE the OSR mirror radiator!
     src = src.replace(
         "make_wire_bundle([(0, -PM_HW + 50, 950), (-260, -PM_HW - 28, 950), (-430, -PM_HW - 28, 1280), (-820, -PM_HW - 28, 1280)], 9)",
         "make_wire_bundle([(-165, -PM_HW - 28, 840), (-430, -PM_HW - 28, 840), (-430, -PM_HW - 28, 1280), (-845, -PM_HW - 28, 1280)], 9)"
     )
     src = src.replace(
         "make_wire_bundle([(0, PM_HW - 50, 950), (310, PM_HW + 34, 950), (540, PM_HW + 34, 1490), (PM_HW + 30, 340, 1490)], 8)",
-        "make_wire_bundle([(100, PM_HW + 30, 650), (585, PM_HW + 30, 650), (585, PM_HW + 30, 1490), (PM_HW + 28, 1490*0 + 585, 1490), (PM_HW + 28, 340, 1490)], 8)"
+        "make_wire_bundle([(-860, PM_HW + 28, 1555), (0, PM_HW + 28, 1555), (860, PM_HW + 28, 1555), (PM_HW + 28, 860, 1555), (PM_HW + 28, 340, 1555)], 8)"
     )
     src = src.replace(
         "make_wire_bundle([(-575, -280, Z_VIK_BOT + 310), (-575, 45, Z_VIK_BOT + 310), (-455, 355, Z_VIK_TOP - 220)], 8)",
@@ -84,54 +84,15 @@ def patch_and_build():
         "make_wire_bundle([(575, -280, Z_VIK_BOT + 310), (575, 45, Z_VIK_BOT + 310), (575, 355, Z_VIK_BOT + 310), (575, 355, Z_VIK_TOP - 220), (455, 355, Z_VIK_TOP - 220)], 8)"
     )
 
-    # 6. ChaSTE +55 mm clearance above separation ring; ILSA shifted +10 mm out into recess cleanly
-    src = src.replace("B(130, 118, 340, 0, 912, Z_VIK_BOT + 490).fuse(Part.makeCylinder(34, 490, V(0, 920, Z_VIK_BOT + 45))).fuse(\n        Part.makeCone(2.5, 10.5, 260, V(0, 920, Z_VIK_BOT - 110)))",
-                      "B(130, 118, 340, 0, 938, Z_VIK_BOT + 545).fuse(Part.makeCylinder(34, 490, V(0, 946, Z_VIK_BOT + 100))).fuse(\n        Part.makeCone(2.5, 10.5, 250, V(0, 946, Z_VIK_BOT - 45)))")
+    # 6. ChaSTE +55 mm clearance; ILSA seated cleanly on ramp recess
+    src = src.replace(
+        "B(130, 118, 340, 0, 912, Z_VIK_BOT + 490).fuse(Part.makeCylinder(34, 490, V(0, 920, Z_VIK_BOT + 45))).fuse(\n        Part.makeCone(2.5, 10.5, 260, V(0, 920, Z_VIK_BOT - 110)))",
+        "B(130, 118, 340, 0, 938, Z_VIK_BOT + 545).fuse(Part.makeCylinder(34, 490, V(0, 946, Z_VIK_BOT + 100))).fuse(\n        Part.makeCone(2.5, 10.5, 250, V(0, 946, Z_VIK_BOT - 45)))"
+    )
     src = src.replace("B(260, 102, 260, 0, -942, Z_VIK_BOT + 670)", "B(260, 102, 260, 0, -928, Z_VIK_BOT + 670)")
 
-    # 7. UPGRADED LANDING LEG SUSPENSION (User comment on stage3_leg_closeup.png!)
-    old_coil_fn = """def make_coil_spring(p0, p1, coil_r=38.0, turns=6.5, wire_r=6.5):
-    \"\"\"TRUE smooth 3D helical B-Rep coil spring along line p0->p1!\"\"\"
-    a, b = V(*p0), V(*p1)
-    d = b.sub(a)
-    L = d.Length
-    pts = []
-    steps = max(40, int(turns * 10))
-    for i in range(steps + 1):
-        t = i / steps
-        ang = 2.0 * math.pi * turns * t
-        pts.append(V(coil_r * math.cos(ang), coil_r * math.sin(ang), t * L))
-    # Build smooth segmented tube along helix (fast, reliable OCCT solid!)
-    segs = []
-    for i in range(len(pts) - 1):
-        sd = pts[i + 1].sub(pts[i])
-        segs.append(Part.makeCylinder(wire_r, sd.Length, pts[i], sd))
-        if i % 2 == 0:
-            segs.append(Part.makeSphere(wire_r, pts[i]))
-    cmp = Part.makeCompound(segs)
-    cmp.Placement = Base.Placement(a, Base.Rotation(V(0, 0, 1), d))
-    return cmp"""
-
-    new_coil_fn = """def make_coil_spring(p0, p1, coil_r=44.0, turns=7.5, wire_r=6.5):
-    \"\"\"Precision helical shock spring + upper/lower machined spring retainer seats!\"\"\"
-    a, b = V(*p0), V(*p1)
-    d = b.sub(a)
-    L = d.Length
-    steps = max(120, int(turns * 18))
-    pts = [V(coil_r * math.cos(2.0 * math.pi * turns * i / steps),
-             coil_r * math.sin(2.0 * math.pi * turns * i / steps),
-             (i / steps) * L) for i in range(steps + 1)]
-    segs = [HC(coil_r + 12.0, 28.0, 14.0, -7.0), HC(coil_r + 12.0, 28.0, 14.0, L - 7.0)]
-    for i in range(len(pts) - 1):
-        sd = pts[i + 1].sub(pts[i])
-        segs.append(Part.makeCylinder(wire_r, sd.Length * 1.04, pts[i], sd))
-    cmp = Part.makeCompound(segs)
-    cmp.Placement = Base.Placement(a, Base.Rotation(V(0, 0, 1), d))
-    return cmp"""
-    assert old_coil_fn in src, "old_coil_fn not found"
-    src = src.replace(old_coil_fn, new_coil_fn)
-
-    # Expose gleaming chrome hydraulic piston shaft inside the wider coil spring + clevis fork collar!
+    # 7. Subtle precision landing-leg geometry: dark olive barrel, chrome piston, compact honeycomb retainer sleeve
+    #    (Honest to ISRO URSC hardware — real Vikram legs use internal crushable Al honeycomb cartridges!)
     old_leg_damper = """        add("07_Vikram_Landing_Gear", f"LEG_{code}_02_Damper_Hydraulic", f"Landing Leg {code} — Hydraulic Damper & Piston",
             Part.makeCompound([
                 make_tube(lerp(0.53), lerp(0.64), 56),
@@ -146,31 +107,133 @@ def patch_and_build():
             "Representative helical shock-absorbing spring assembly illustrating energy dissipation around the piston rod.",
             explode=(sx*860, sy*860, 260), defl=18.0)"""
 
-    new_leg_damper = """        add("07_Vikram_Landing_Gear", f"LEG_{code}_02_Damper_Hydraulic", f"Landing Leg {code} — Hydraulic Damper Barrel",
-            make_tube(lerp(0.52), lerp(0.64), 58).fuse(make_tube(lerp(0.51), lerp(0.54), 64)),
+    new_leg_damper = """        add("07_Vikram_Landing_Gear", f"LEG_{code}_02_Damper_Hydraulic", f"Landing Leg {code} — Damper Collar & Absorber Housing",
+            make_tube(lerp(0.50), lerp(0.64), 52).fuse(make_tube(lerp(0.49), lerp(0.53), 58)).fuse(make_tube(lerp(0.61), lerp(0.65), 55)),
             "olive_damper", "ESTIMATED", "study",
-            "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.", explode=(sx*740, sy*740, 340))
-        add("07_Vikram_Landing_Gear", f"LEG_{code}_02b_Chrome_Piston", f"Landing Leg {code} — Chrome Hydraulic Piston Shaft",
-            make_tube(lerp(0.62), lerp(0.90), 24).fuse(make_tube(lerp(0.89), lerp(1.00), 19)),
-            "alu_silver", "ESTIMATED", "study",
-            "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.", explode=(sx*800, sy*800, 240))
-        add("07_Vikram_Landing_Gear", f"LEG_{code}_03_Coil_Spring", f"Landing Leg {code} — Helical Shock Spring & Retainer Seats",
-            make_coil_spring(lerp(0.65), lerp(0.82), coil_r=45.0, turns=7.5, wire_r=6.2),
-            "spring_steel", "ESTIMATED (Engineering Detail)", "engineering",
-            "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
-            explode=(sx*890, sy*890, 280), defl=22.0)"""
+            "Anodized gunmetal-olive lower strut barrel enclosing the single-use crushable aluminum honeycomb energy absorber (URSC design).",
+            explode=(sx*740, sy*740, 340))
+        add("07_Vikram_Landing_Gear", f"LEG_{code}_02b_Chrome_Piston", f"Landing Leg {code} — Telescoping Piston Shaft",
+            make_tube(lerp(0.62), lerp(0.92), 23).fuse(make_tube(lerp(0.91), lerp(1.00), 19)),
+            "steel_dark", "ESTIMATED", "study",
+            "Hardened metallic telescoping shaft connecting the crushable energy absorber cleanly to the footpad ball-joint swivel.",
+            explode=(sx*800, sy*800, 240))
+        # Slim machined preload collar + anodized honeycomb retainer sleeve (accurate to im_clean_01/lm_clean_01!)
+        add("07_Vikram_Landing_Gear", f"LEG_{code}_03_Coil_Spring", f"Landing Leg {code} — Honeycomb Cartridge & Retainer Rings",
+            Part.makeCompound([
+                make_tube(lerp(0.64), lerp(0.69), 34),
+                make_tube(lerp(0.69), lerp(0.71), 40),
+                make_tube(lerp(0.71), lerp(0.76), 31),
+                make_tube(lerp(0.76), lerp(0.78), 37),
+            ]),
+            "alu_silver", "CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims)", "engineering",
+            "Machined retainer collars & cutaway representation of the crushable aluminum honeycomb cartridge inside Vikram's leg (real cartridge is enclosed inside the barrel).",
+            explode=(sx*860, sy*860, 270), defl=12.0)"""
     assert old_leg_damper in src, "old_leg_damper not found"
     src = src.replace(old_leg_damper, new_leg_damper)
 
-    # Also add clean transverse clevis yoke bridging V-brace pins cleanly onto the damper collar (eliminating floating grey dots!)
+    # Clevis yoke bar + hex lock nuts
     src = src.replace(
         "pins.append(make_hex(11, 28, c1, (perp.x, perp.y, 0)))\n        pins.append(make_hex(11, 28, c2, (perp.x, perp.y, 0)))",
         "pins.append(make_tube(c1, c2, 16))\n        pins.append(make_hex(14, 18, c1, (-perp.x, -perp.y, 0)))\n        pins.append(make_hex(14, 18, c2, (perp.x, perp.y, 0)))"
     )
-    # Remove duplicate old STAGE 3 banner text
-    src = src.replace("STAGE 3 COMPLETE:", "STAGE 4 CAD COMPLETE:")
 
-    # Write final script and execute inside FreeCAD 26.3!
+    # 8. REALISTIC CLOSED ANODIZED COPPER-BRONZE FOOTPAD DRUMS + FLUSH TOP CAP & BALL-JOINT SWIVEL!
+    #    (Eliminates the open skeletal bicycle-wheel spider; matches im_clean_01.jpg & lm_clean_01.jpg!)
+    old_fp = """        # Crushable honeycomb footpad (Ø330×152 mm)
+        fx, fy = sx * FOOT_XY, sy * FOOT_XY
+        drum = HC(FOOT_R, FOOT_R - 14, FOOT_H, Z_VIK_GROUND).fuse(
+            Part.makeCylinder(FOOT_R, 14, V(0, 0, Z_VIK_GROUND))).fuse(
+            Part.makeCylinder(FOOT_R - 36, FOOT_H - 22, V(0, 0, Z_VIK_GROUND + 10))).translated(V(fx, fy, 0))
+        add("07_Vikram_Landing_Gear", f"FP_{code}_01_Drum", f"Footpad {code} — Crushable Honeycomb Drum",
+            drum, "copper_footpad", "CONFIRMED (Visual) / ESTIMATED (Ø330 mm)", "general",
+            "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.", explode=(sx*920, sy*920, 40), tex_role="copper_footpad")
+        sp = [HC(FOOT_R + 4, FOOT_R - 12, 14, Z_VIK_GROUND + FOOT_H - 2)]
+        for k in range(6):
+            r = B(FOOT_R * 1.94, 14, 18, 0, 0, Z_VIK_GROUND + FOOT_H + 4); r.rotate(V(0,0,0), V(0,0,1), k * 30)
+            sp.append(r)
+        sp.append(Part.makeCone(54, 38, 32, V(0, 0, Z_VIK_GROUND + FOOT_H + 2)))
+        sp_cmp = Part.makeCompound(sp).translated(V(fx, fy, 0))
+        add("07_Vikram_Landing_Gear", f"FP_{code}_02_Spider_Cap", f"Footpad {code} — Steel Spider-Rib Cap & Swivel",
+            sp_cmp.fuse(Part.makeSphere(26, V(fx, fy, LEG_SWIVEL_Z))), "steel_dark", "ESTIMATED", "engineering",
+            "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.", explode=(sx*920, sy*920, 120))"""
+
+    new_fp = """        # Closed burnished amber-bronze honeycomb footpad drum (Ø330×140 mm, matched to im_clean_01/lm_clean_01!)
+        fx, fy = sx * FOOT_XY, sy * FOOT_XY
+        fp_h = 140.0
+        drum = Part.makeCylinder(FOOT_R, fp_h - 10.0, V(0, 0, Z_VIK_GROUND)).fuse(
+            Part.makeCone(FOOT_R, FOOT_R - 8.0, 10.0, V(0, 0, Z_VIK_GROUND + fp_h - 10.0))
+        ).translated(V(fx, fy, 0))
+        add("07_Vikram_Landing_Gear", f"FP_{code}_01_Drum", f"Footpad {code} — Crushable Honeycomb Drum",
+            drum, "copper_footpad", "CONFIRMED (Visual) / ESTIMATED (Ø330×140 mm)", "general",
+            "Closed amber-bronze anodized aluminum crushable honeycomb drum spreading landing load across lunar regolith.",
+            explode=(sx*920, sy*920, 40), tex_role="copper_footpad")
+        # Closed machined top cap + low-profile radial stiffener ribs + ball-joint socket boot (NO gaping open wheel!)
+        cap_parts = [
+            Part.makeCylinder(FOOT_R - 4.0, 10.0, V(0, 0, Z_VIK_GROUND + fp_h - 2.0)),
+            HC(FOOT_R + 3.0, FOOT_R - 14.0, 12.0, Z_VIK_GROUND + fp_h - 6.0),
+            Part.makeCylinder(58.0, 14.0, V(0, 0, Z_VIK_GROUND + fp_h + 6.0)),
+            Part.makeCone(48.0, 30.0, 26.0, V(0, 0, Z_VIK_GROUND + fp_h + 18.0)),
+        ]
+        for k in range(4):
+            rib = B(FOOT_R * 1.88, 12.0, 9.0, 0, 0, Z_VIK_GROUND + fp_h + 9.0)
+            rib.rotate(V(0, 0, 0), V(0, 0, 1), k * 45)
+            cap_parts.append(rib)
+        cap_cmp = Part.makeCompound(cap_parts).translated(V(fx, fy, 0))
+        add("07_Vikram_Landing_Gear", f"FP_{code}_02_Spider_Cap", f"Footpad {code} — Machined Top Cap & Ball-Joint Swivel",
+            cap_cmp.fuse(Part.makeSphere(27.0, V(fx, fy, LEG_SWIVEL_Z))), "steel_dark", "CONFIRMED (Visual) / ESTIMATED (Dims)", "study",
+            "Closed machined footpad top cover with flush radial stiffening ribs & central ball-joint swivel housing.",
+            explode=(sx*920, sy*920, 125))"""
+    assert old_fp in src, "old_fp not found"
+    src = src.replace(old_fp, new_fp)
+
+    # 9. Update tripod mast caption (LRA is on top deck, NOT perched on mast!)
+    src = src.replace(
+        '"Elevated triangular mast supporting 3 omni TTC antennas and NASA\'s LRA."',
+        '"Elevated triangular mast supporting 3 vertical omni S-Band/TTC radome antennas."'
+    )
+
+    # 10. REALISTIC NASA LRA — Top Deck Corner (unobstructed sky view), exact Ø51.1×16.5 mm + 8 quartz prisms!
+    old_lra = """    lra_c = (pc.x + 6, pc.y - 58, pc.z + 12)
+    lra_s = Part.makeSphere(26.0, V(*lra_c)).cut(B(80, 80, 40, lra_c[0], lra_c[1], lra_c[2] - 20))
+    add("08_Vikram_Sensors_Payloads", "PAY_04_NASA_LRA", "NASA Laser Retroreflector Array (LRA)",
+        lra_s, "gold_bright", "CONFIRMED (51.1×16.5 mm, 8 corner-cubes, NASA GSFC)", "study",
+        "Passive NASA gold hemispherical dome housing eight 1.27 cm corner-cube prisms for decades of laser ranging.",
+        {"Diameter": "51.1 mm", "Height": "16.5 mm"}, (160, -340, 2060))"""
+
+    new_lra = """    # NASA LRA (GSFC, CONFIRMED Ø51.1 × 16.5 mm, 20 g, 8 × Ø12.7 mm quartz corner-cubes)
+    # Mounted unobstructed on Vikram's TOP DECK corner (Z_VIK_TOP=4086 mm; exact XY corner ESTIMATED)
+    lra_x, lra_y, lra_z = 520.0, -520.0, Z_VIK_TOP + 2.0
+    # Thin circular aluminum mounting flange (Ø60×3.5 mm) + 4 tiny screw tabs + Ø51.1×16.5 mm dome
+    lra_flange = Part.makeCylinder(30.0, 3.5, V(lra_x, lra_y, lra_z))
+    lra_dome = Part.makeSphere(25.55, V(lra_x, lra_y, lra_z - 9.05)).cut(
+        B(80, 80, 60, lra_x, lra_y, lra_z - 30.0))
+    lra_base = lra_flange.fuse(lra_dome)
+    for ang_deg in (45, 135, 225, 315):
+        ar = math.radians(ang_deg)
+        lra_base = lra_base.fuse(Part.makeCylinder(4.0, 3.5, V(lra_x + 31.0 * math.cos(ar), lra_y + 31.0 * math.sin(ar), lra_z)))
+    add("08_Vikram_Sensors_Payloads", "PAY_04_NASA_LRA", "NASA Laser Retroreflector Array (LRA Base Dome)",
+        lra_base, "gold_bright", "CONFIRMED (51.1×16.5 mm, top deck, NASA GSFC) / ESTIMATED (Corner XY)", "study",
+        "Passive NASA 'Oreo-sized' gold-anodized hemispherical mount (~20 g) mounted on Vikram's top deck corner facing upward (>30° elevation) for lunar laser ranging.",
+        {"Diameter": "51.1 mm", "Height": "16.5 mm", "Mass": "~20 g", "Position": "Top deck corner (est. XY)"}, (520, -520, 1480))
+    # 8 Separate Quartz Corner-Cube Retroreflector Prisms (Ø12.7 mm: 1 zenith + 7 ring at ~40° tilt!)
+    prisms = [Part.makeCylinder(6.35, 3.2, V(lra_x, lra_y, lra_z + 14.2), V(0, 0, 1))]
+    for k in range(7):
+        az = math.radians(k * (360.0 / 7.0))
+        tilt = math.radians(40.0)
+        nx, ny, nz = math.sin(tilt) * math.cos(az), math.sin(tilt) * math.sin(az), math.cos(tilt)
+        px = lra_x + 17.5 * math.cos(az) * math.sin(tilt)
+        py = lra_y + 17.5 * math.sin(az) * math.sin(tilt)
+        pz = lra_z + 16.5 * math.cos(tilt) - 3.2
+        prisms.append(Part.makeCylinder(6.35, 3.5, V(px, py, pz), V(nx, ny, nz)))
+    add("08_Vikram_Sensors_Payloads", "PAY_04b_LRA_Prisms_8x", "NASA LRA — 8× Quartz Corner-Cube Prisms",
+        Part.makeCompound(prisms), "lra_mirror", "CONFIRMED (8 × Ø12.7 mm quartz prisms, NASA GSFC)", "study",
+        "Eight precision fused-silica corner-cube retroreflectors arranged around the dome hemisphere to bounce orbiter laser pulses straight back to their source.",
+        {"Count": "8 prisms", "Aperture": "12.7 mm each", "Useful Angle": "±20°/prism"}, (520, -520, 1560))"""
+    assert old_lra in src, "old_lra not found"
+    src = src.replace(old_lra, new_lra)
+
+    src = src.replace("STAGE 3 COMPLETE:", "STAGE 4 v2 CAD COMPLETE:")
+
     final_py = os.path.join(ROOT, "cad", "scripts", "_run_stage4_final.py")
     with open(final_py, "w", encoding="utf-8") as f:
         f.write(src)

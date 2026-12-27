@@ -11,7 +11,7 @@
   "cloud_links": {
     "live_3d_app_github_pages": "https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/",
     "github_repository": "https://github.com/sourojitnaskar69/chandrayaan3-3d-study-system",
-    "github_release_cad_downloads": "https://github.com/sourojitnaskar69/chandrayaan3-3d-study-system/releases/tag/v1.0.0",
+    "github_release_cad_downloads": "https://github.com/sourojitnaskar69/chandrayaan3-3d-study-system/releases/tag/v1.1.0",
     "web_glb_direct": "https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/models/chandrayaan3_final_pbr.glb",
     "step_cad_direct": "https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/cad/step/Chandrayaan3_Final.step",
     "parts_manifest_direct": "https://sourojitnaskar69.github.io/chandrayaan3-3d-study-system/data/parts_manifest.json",
@@ -216,12 +216,12 @@
   },
   "cad_summary": {
     "cad_software": "FreeCAD 26.3.0 (OCCT B-Rep solids, 1:1 mm)",
-    "total_parts": 134,
+    "total_parts": 135,
     "all_valid_brep": true,
     "complexity_counts": {
       "general": 49,
-      "engineering": 40,
-      "study": 45
+      "engineering": 36,
+      "study": 50
     },
     "group_counts": {
       "01_LVA_Adapter": 7,
@@ -231,17 +231,17 @@
       "05_Vikram_Propulsion": 15,
       "06_Vikram_Power_Avionics": 11,
       "07_Vikram_Landing_Gear": 32,
-      "08_Vikram_Sensors_Payloads": 12,
+      "08_Vikram_Sensors_Payloads": 13,
       "09_Ramp_Pragyan_Rover": 6
     },
-    "brep_stl_triangles": 741642,
-    "web_glb_triangles": 345626,
-    "web_glb_mb": 6.06,
+    "brep_stl_triangles": 707252,
+    "web_glb_triangles": 122112,
+    "web_glb_mb": 6.79,
     "files": {
       "freecad_native": "cad/freecad/Chandrayaan3_Final.FCStd",
       "step_solid": "cad/step/Chandrayaan3_Final.step",
       "web_pbr_glb": "web/public/models/chandrayaan3_final_pbr.glb",
-      "individual_134_stls_zip_release": "https://github.com/sourojitnaskar69/chandrayaan3-3d-study-system/releases/tag/v1.0.0 (asset: Chandrayaan3_134_Individual_STLs.zip)"
+      "individual_135_stls_zip_release": "https://github.com/sourojitnaskar69/chandrayaan3-3d-study-system/releases/tag/v1.1.0 (asset: Chandrayaan3_135_Individual_STLs.zip)"
     }
   },
   "sources": [
@@ -744,7 +744,7 @@
       "size_kb": 102.3
     }
   ],
-  "parts_134": [
+  "parts_135": [
     {
       "id": "LVA_01_Lower_White_Ring",
       "label": "LVA Lower White Test Flange Ring",
@@ -2232,19 +2232,19 @@
       },
       "specs": {},
       "bbox_mm": [
-        92.0,
+        -868.0,
         332.0,
-        642.0,
+        1547.0,
         956.0,
-        958.0,
-        1498.0
+        956.0,
+        1563.0
       ],
       "dims_mm": [
-        864.0,
-        626.0,
-        856.0
+        1824.0,
+        624.0,
+        16.0
       ],
-      "volume_litres": 0.43,
+      "volume_litres": 0.486,
       "triangles_brep_stl": 6560,
       "triangles_web_glb": null,
       "color_hex": "#266bd1",
@@ -4043,13 +4043,13 @@
     },
     {
       "id": "LEG_FL_02_Damper_Hydraulic",
-      "label": "Landing Leg FL — Hydraulic Damper Barrel",
+      "label": "Landing Leg FL — Damper Collar & Absorber Housing",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "study",
       "accuracy_status": "ESTIMATED",
       "is_confirmed_fact": false,
       "has_estimated_dims": true,
-      "description_en": "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.",
+      "description_en": "Anodized gunmetal-olive lower strut barrel enclosing the single-use crushable aluminum honeycomb energy absorber (URSC design).",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4057,20 +4057,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -1141.7,
-        -1141.7,
-        2494.0,
-        -966.8,
-        -966.9,
-        2679.7
+        -1144.3,
+        -1144.3,
+        2488.2,
+        -961.6,
+        -961.6,
+        2691.2
       ],
       "dims_mm": [
-        174.9,
-        174.8,
-        185.7
+        182.7,
+        182.7,
+        203.0
       ],
-      "volume_litres": 1.557,
-      "triangles_brep_stl": 1004,
+      "volume_litres": 1.6,
+      "triangles_brep_stl": 1508,
       "triangles_web_glb": null,
       "color_hex": "#47603d",
       "color_key": "olive_damper",
@@ -4081,13 +4081,13 @@
     },
     {
       "id": "LEG_FL_02b_Chrome_Piston",
-      "label": "Landing Leg FL — Chrome Hydraulic Piston Shaft",
+      "label": "Landing Leg FL — Telescoping Piston Shaft",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "study",
       "accuracy_status": "ESTIMATED",
       "is_confirmed_fact": false,
       "has_estimated_dims": true,
-      "description_en": "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.",
+      "description_en": "Hardened metallic telescoping shaft connecting the crushable energy absorber cleanly to the footpad ball-joint swivel.",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4098,20 +4098,20 @@
         -1296.6,
         -1296.6,
         2238.9,
-        -1059.5,
-        -1059.5,
-        2566.1
+        -1060.4,
+        -1060.4,
+        2565.4
       ],
       "dims_mm": [
-        237.1,
-        237.1,
-        327.2
+        236.2,
+        236.2,
+        326.5
       ],
-      "volume_litres": 0.669,
-      "triangles_brep_stl": 772,
+      "volume_litres": 0.636,
+      "triangles_brep_stl": 756,
       "triangles_web_glb": null,
-      "color_hex": "#c1c6d1",
-      "color_key": "alu_silver",
+      "color_hex": "#33383f",
+      "color_key": "steel_dark",
       "tex_role": "",
       "is_shell": false,
       "valid_brep": true,
@@ -4119,13 +4119,13 @@
     },
     {
       "id": "LEG_FL_03_Coil_Spring",
-      "label": "Landing Leg FL — Helical Shock Spring & Retainer Seats",
+      "label": "Landing Leg FL — Honeycomb Cartridge & Retainer Rings",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "engineering",
-      "accuracy_status": "ESTIMATED (Engineering Detail)",
-      "is_confirmed_fact": false,
+      "accuracy_status": "CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims)",
+      "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
+      "description_en": "Machined retainer collars & cutaway representation of the crushable aluminum honeycomb cartridge inside Vikram's leg (real cartridge is enclosed inside the barrel).",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4133,23 +4133,23 @@
       },
       "specs": {},
       "bbox_mm": [
-        -1238.7,
-        -1238.7,
-        2348.6,
-        -1043.1,
-        -1043.0,
-        2570.3
+        -1196.8,
+        -1196.8,
+        2398.8,
+        -1061.3,
+        -1061.3,
+        2557.3
       ],
       "dims_mm": [
-        195.6,
-        195.7,
-        221.7
+        135.5,
+        135.5,
+        158.5
       ],
-      "volume_litres": 0.483,
-      "triangles_brep_stl": 10828,
+      "volume_litres": 0.56,
+      "triangles_brep_stl": 2000,
       "triangles_web_glb": null,
-      "color_hex": "#848e9e",
-      "color_key": "spring_steel",
+      "color_hex": "#c1c6d1",
+      "color_key": "alu_silver",
       "tex_role": "",
       "is_shell": false,
       "valid_brep": true,
@@ -4236,10 +4236,10 @@
       "label": "Footpad FL — Crushable Honeycomb Drum",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "general",
-      "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Ø330 mm)",
+      "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Ø330×140 mm)",
       "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.",
+      "description_en": "Closed amber-bronze anodized aluminum crushable honeycomb drum spreading landing load across lunar regolith.",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4252,15 +4252,15 @@
         2070.0,
         -1115.0,
         -1115.1,
-        2222.0
+        2210.0
       ],
       "dims_mm": [
         330.0,
         329.8,
-        152.0
+        140.0
       ],
-      "volume_litres": 9.703,
-      "triangles_brep_stl": 2012,
+      "volume_litres": 11.933,
+      "triangles_brep_stl": 752,
       "triangles_web_glb": null,
       "color_hex": "#93421c",
       "color_key": "copper_footpad",
@@ -4271,13 +4271,13 @@
     },
     {
       "id": "FP_FL_02_Spider_Cap",
-      "label": "Footpad FL — Steel Spider-Rib Cap & Swivel",
+      "label": "Footpad FL — Machined Top Cap & Ball-Joint Swivel",
       "subsystem_group": "07_Vikram_Landing_Gear",
-      "complexity_mode": "engineering",
-      "accuracy_status": "ESTIMATED",
-      "is_confirmed_fact": false,
+      "complexity_mode": "study",
+      "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.",
+      "description_en": "Closed machined footpad top cover with flush radial stiffening ribs & central ball-joint swivel housing.",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4285,20 +4285,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -1449.0,
-        -1448.9,
-        2217.0,
-        -1111.0,
-        -1111.1,
-        2278.0
+        -1448.0,
+        -1447.9,
+        2204.0,
+        -1112.0,
+        -1112.1,
+        2279.0
       ],
       "dims_mm": [
-        338.0,
-        337.8,
-        61.0
+        336.0,
+        335.8,
+        75.0
       ],
-      "volume_litres": 0.827,
-      "triangles_brep_stl": 6226,
+      "volume_litres": 1.268,
+      "triangles_brep_stl": 7072,
       "triangles_web_glb": null,
       "color_hex": "#33383f",
       "color_key": "steel_dark",
@@ -4347,13 +4347,13 @@
     },
     {
       "id": "LEG_FR_02_Damper_Hydraulic",
-      "label": "Landing Leg FR — Hydraulic Damper Barrel",
+      "label": "Landing Leg FR — Damper Collar & Absorber Housing",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "study",
       "accuracy_status": "ESTIMATED",
       "is_confirmed_fact": false,
       "has_estimated_dims": true,
-      "description_en": "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.",
+      "description_en": "Anodized gunmetal-olive lower strut barrel enclosing the single-use crushable aluminum honeycomb energy absorber (URSC design).",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4361,20 +4361,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        966.8,
-        -1141.7,
-        2494.0,
-        1141.7,
-        -966.9,
-        2679.7
+        961.6,
+        -1144.3,
+        2488.2,
+        1144.3,
+        -961.6,
+        2691.2
       ],
       "dims_mm": [
-        174.9,
-        174.8,
-        185.7
+        182.7,
+        182.7,
+        203.0
       ],
-      "volume_litres": 1.557,
-      "triangles_brep_stl": 1004,
+      "volume_litres": 1.6,
+      "triangles_brep_stl": 1508,
       "triangles_web_glb": null,
       "color_hex": "#47603d",
       "color_key": "olive_damper",
@@ -4385,13 +4385,13 @@
     },
     {
       "id": "LEG_FR_02b_Chrome_Piston",
-      "label": "Landing Leg FR — Chrome Hydraulic Piston Shaft",
+      "label": "Landing Leg FR — Telescoping Piston Shaft",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "study",
       "accuracy_status": "ESTIMATED",
       "is_confirmed_fact": false,
       "has_estimated_dims": true,
-      "description_en": "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.",
+      "description_en": "Hardened metallic telescoping shaft connecting the crushable energy absorber cleanly to the footpad ball-joint swivel.",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4399,23 +4399,23 @@
       },
       "specs": {},
       "bbox_mm": [
-        1059.5,
+        1060.4,
         -1296.6,
         2238.9,
         1296.6,
-        -1059.5,
-        2566.1
+        -1060.4,
+        2565.4
       ],
       "dims_mm": [
-        237.1,
-        237.1,
-        327.2
+        236.2,
+        236.2,
+        326.5
       ],
-      "volume_litres": 0.669,
-      "triangles_brep_stl": 772,
+      "volume_litres": 0.636,
+      "triangles_brep_stl": 756,
       "triangles_web_glb": null,
-      "color_hex": "#c1c6d1",
-      "color_key": "alu_silver",
+      "color_hex": "#33383f",
+      "color_key": "steel_dark",
       "tex_role": "",
       "is_shell": false,
       "valid_brep": true,
@@ -4423,13 +4423,13 @@
     },
     {
       "id": "LEG_FR_03_Coil_Spring",
-      "label": "Landing Leg FR — Helical Shock Spring & Retainer Seats",
+      "label": "Landing Leg FR — Honeycomb Cartridge & Retainer Rings",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "engineering",
-      "accuracy_status": "ESTIMATED (Engineering Detail)",
-      "is_confirmed_fact": false,
+      "accuracy_status": "CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims)",
+      "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
+      "description_en": "Machined retainer collars & cutaway representation of the crushable aluminum honeycomb cartridge inside Vikram's leg (real cartridge is enclosed inside the barrel).",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4437,23 +4437,23 @@
       },
       "specs": {},
       "bbox_mm": [
-        1043.1,
-        -1238.7,
-        2348.6,
-        1238.7,
-        -1043.0,
-        2570.3
+        1061.3,
+        -1196.8,
+        2398.8,
+        1196.8,
+        -1061.3,
+        2557.3
       ],
       "dims_mm": [
-        195.6,
-        195.7,
-        221.7
+        135.5,
+        135.5,
+        158.5
       ],
-      "volume_litres": 0.483,
-      "triangles_brep_stl": 10828,
+      "volume_litres": 0.56,
+      "triangles_brep_stl": 2000,
       "triangles_web_glb": null,
-      "color_hex": "#848e9e",
-      "color_key": "spring_steel",
+      "color_hex": "#c1c6d1",
+      "color_key": "alu_silver",
       "tex_role": "",
       "is_shell": false,
       "valid_brep": true,
@@ -4540,10 +4540,10 @@
       "label": "Footpad FR — Crushable Honeycomb Drum",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "general",
-      "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Ø330 mm)",
+      "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Ø330×140 mm)",
       "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.",
+      "description_en": "Closed amber-bronze anodized aluminum crushable honeycomb drum spreading landing load across lunar regolith.",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4556,15 +4556,15 @@
         2070.0,
         1445.0,
         -1115.1,
-        2222.0
+        2210.0
       ],
       "dims_mm": [
         330.0,
         329.8,
-        152.0
+        140.0
       ],
-      "volume_litres": 9.703,
-      "triangles_brep_stl": 2012,
+      "volume_litres": 11.933,
+      "triangles_brep_stl": 752,
       "triangles_web_glb": null,
       "color_hex": "#93421c",
       "color_key": "copper_footpad",
@@ -4575,13 +4575,13 @@
     },
     {
       "id": "FP_FR_02_Spider_Cap",
-      "label": "Footpad FR — Steel Spider-Rib Cap & Swivel",
+      "label": "Footpad FR — Machined Top Cap & Ball-Joint Swivel",
       "subsystem_group": "07_Vikram_Landing_Gear",
-      "complexity_mode": "engineering",
-      "accuracy_status": "ESTIMATED",
-      "is_confirmed_fact": false,
+      "complexity_mode": "study",
+      "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.",
+      "description_en": "Closed machined footpad top cover with flush radial stiffening ribs & central ball-joint swivel housing.",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4589,20 +4589,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        1111.0,
-        -1448.9,
-        2217.0,
-        1449.0,
-        -1111.1,
-        2278.0
+        1112.0,
+        -1447.9,
+        2204.0,
+        1448.0,
+        -1112.1,
+        2279.0
       ],
       "dims_mm": [
-        338.0,
-        337.8,
-        61.0
+        336.0,
+        335.8,
+        75.0
       ],
-      "volume_litres": 0.827,
-      "triangles_brep_stl": 6226,
+      "volume_litres": 1.268,
+      "triangles_brep_stl": 7072,
       "triangles_web_glb": null,
       "color_hex": "#33383f",
       "color_key": "steel_dark",
@@ -4651,13 +4651,13 @@
     },
     {
       "id": "LEG_RL_02_Damper_Hydraulic",
-      "label": "Landing Leg RL — Hydraulic Damper Barrel",
+      "label": "Landing Leg RL — Damper Collar & Absorber Housing",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "study",
       "accuracy_status": "ESTIMATED",
       "is_confirmed_fact": false,
       "has_estimated_dims": true,
-      "description_en": "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.",
+      "description_en": "Anodized gunmetal-olive lower strut barrel enclosing the single-use crushable aluminum honeycomb energy absorber (URSC design).",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4665,20 +4665,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -1141.7,
-        966.9,
-        2494.0,
-        -966.8,
-        1141.7,
-        2679.7
+        -1144.3,
+        961.6,
+        2488.2,
+        -961.6,
+        1144.3,
+        2691.2
       ],
       "dims_mm": [
-        174.9,
-        174.8,
-        185.7
+        182.7,
+        182.7,
+        203.0
       ],
-      "volume_litres": 1.557,
-      "triangles_brep_stl": 1004,
+      "volume_litres": 1.6,
+      "triangles_brep_stl": 1508,
       "triangles_web_glb": null,
       "color_hex": "#47603d",
       "color_key": "olive_damper",
@@ -4689,13 +4689,13 @@
     },
     {
       "id": "LEG_RL_02b_Chrome_Piston",
-      "label": "Landing Leg RL — Chrome Hydraulic Piston Shaft",
+      "label": "Landing Leg RL — Telescoping Piston Shaft",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "study",
       "accuracy_status": "ESTIMATED",
       "is_confirmed_fact": false,
       "has_estimated_dims": true,
-      "description_en": "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.",
+      "description_en": "Hardened metallic telescoping shaft connecting the crushable energy absorber cleanly to the footpad ball-joint swivel.",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4704,22 +4704,22 @@
       "specs": {},
       "bbox_mm": [
         -1296.6,
-        1059.5,
+        1060.4,
         2238.9,
-        -1059.5,
+        -1060.4,
         1296.6,
-        2566.1
+        2565.4
       ],
       "dims_mm": [
-        237.1,
-        237.1,
-        327.2
+        236.2,
+        236.2,
+        326.5
       ],
-      "volume_litres": 0.669,
-      "triangles_brep_stl": 772,
+      "volume_litres": 0.636,
+      "triangles_brep_stl": 756,
       "triangles_web_glb": null,
-      "color_hex": "#c1c6d1",
-      "color_key": "alu_silver",
+      "color_hex": "#33383f",
+      "color_key": "steel_dark",
       "tex_role": "",
       "is_shell": false,
       "valid_brep": true,
@@ -4727,13 +4727,13 @@
     },
     {
       "id": "LEG_RL_03_Coil_Spring",
-      "label": "Landing Leg RL — Helical Shock Spring & Retainer Seats",
+      "label": "Landing Leg RL — Honeycomb Cartridge & Retainer Rings",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "engineering",
-      "accuracy_status": "ESTIMATED (Engineering Detail)",
-      "is_confirmed_fact": false,
+      "accuracy_status": "CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims)",
+      "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
+      "description_en": "Machined retainer collars & cutaway representation of the crushable aluminum honeycomb cartridge inside Vikram's leg (real cartridge is enclosed inside the barrel).",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4741,23 +4741,23 @@
       },
       "specs": {},
       "bbox_mm": [
-        -1238.7,
-        1043.0,
-        2348.6,
-        -1043.1,
-        1238.7,
-        2570.3
+        -1196.8,
+        1061.3,
+        2398.8,
+        -1061.3,
+        1196.8,
+        2557.3
       ],
       "dims_mm": [
-        195.6,
-        195.7,
-        221.7
+        135.5,
+        135.5,
+        158.5
       ],
-      "volume_litres": 0.483,
-      "triangles_brep_stl": 10828,
+      "volume_litres": 0.56,
+      "triangles_brep_stl": 2000,
       "triangles_web_glb": null,
-      "color_hex": "#848e9e",
-      "color_key": "spring_steel",
+      "color_hex": "#c1c6d1",
+      "color_key": "alu_silver",
       "tex_role": "",
       "is_shell": false,
       "valid_brep": true,
@@ -4844,10 +4844,10 @@
       "label": "Footpad RL — Crushable Honeycomb Drum",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "general",
-      "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Ø330 mm)",
+      "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Ø330×140 mm)",
       "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.",
+      "description_en": "Closed amber-bronze anodized aluminum crushable honeycomb drum spreading landing load across lunar regolith.",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4860,15 +4860,15 @@
         2070.0,
         -1115.0,
         1444.9,
-        2222.0
+        2210.0
       ],
       "dims_mm": [
         330.0,
         329.8,
-        152.0
+        140.0
       ],
-      "volume_litres": 9.703,
-      "triangles_brep_stl": 2012,
+      "volume_litres": 11.933,
+      "triangles_brep_stl": 752,
       "triangles_web_glb": null,
       "color_hex": "#93421c",
       "color_key": "copper_footpad",
@@ -4879,13 +4879,13 @@
     },
     {
       "id": "FP_RL_02_Spider_Cap",
-      "label": "Footpad RL — Steel Spider-Rib Cap & Swivel",
+      "label": "Footpad RL — Machined Top Cap & Ball-Joint Swivel",
       "subsystem_group": "07_Vikram_Landing_Gear",
-      "complexity_mode": "engineering",
-      "accuracy_status": "ESTIMATED",
-      "is_confirmed_fact": false,
+      "complexity_mode": "study",
+      "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.",
+      "description_en": "Closed machined footpad top cover with flush radial stiffening ribs & central ball-joint swivel housing.",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4893,20 +4893,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -1449.0,
-        1111.1,
-        2217.0,
-        -1111.0,
-        1448.9,
-        2278.0
+        -1448.0,
+        1112.1,
+        2204.0,
+        -1112.0,
+        1447.9,
+        2279.0
       ],
       "dims_mm": [
-        338.0,
-        337.8,
-        61.0
+        336.0,
+        335.8,
+        75.0
       ],
-      "volume_litres": 0.827,
-      "triangles_brep_stl": 6226,
+      "volume_litres": 1.268,
+      "triangles_brep_stl": 7072,
       "triangles_web_glb": null,
       "color_hex": "#33383f",
       "color_key": "steel_dark",
@@ -4955,13 +4955,13 @@
     },
     {
       "id": "LEG_RR_02_Damper_Hydraulic",
-      "label": "Landing Leg RR — Hydraulic Damper Barrel",
+      "label": "Landing Leg RR — Damper Collar & Absorber Housing",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "study",
       "accuracy_status": "ESTIMATED",
       "is_confirmed_fact": false,
       "has_estimated_dims": true,
-      "description_en": "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.",
+      "description_en": "Anodized gunmetal-olive lower strut barrel enclosing the single-use crushable aluminum honeycomb energy absorber (URSC design).",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -4969,20 +4969,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        966.8,
-        966.9,
-        2494.0,
-        1141.7,
-        1141.7,
-        2679.7
+        961.6,
+        961.6,
+        2488.2,
+        1144.3,
+        1144.3,
+        2691.2
       ],
       "dims_mm": [
-        174.9,
-        174.8,
-        185.7
+        182.7,
+        182.7,
+        203.0
       ],
-      "volume_litres": 1.557,
-      "triangles_brep_stl": 1004,
+      "volume_litres": 1.6,
+      "triangles_brep_stl": 1508,
       "triangles_web_glb": null,
       "color_hex": "#47603d",
       "color_key": "olive_damper",
@@ -4993,13 +4993,13 @@
     },
     {
       "id": "LEG_RR_02b_Chrome_Piston",
-      "label": "Landing Leg RR — Chrome Hydraulic Piston Shaft",
+      "label": "Landing Leg RR — Telescoping Piston Shaft",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "study",
       "accuracy_status": "ESTIMATED",
       "is_confirmed_fact": false,
       "has_estimated_dims": true,
-      "description_en": "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.",
+      "description_en": "Hardened metallic telescoping shaft connecting the crushable energy absorber cleanly to the footpad ball-joint swivel.",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -5007,23 +5007,23 @@
       },
       "specs": {},
       "bbox_mm": [
-        1059.5,
-        1059.5,
+        1060.4,
+        1060.4,
         2238.9,
         1296.6,
         1296.6,
-        2566.1
+        2565.4
       ],
       "dims_mm": [
-        237.1,
-        237.1,
-        327.2
+        236.2,
+        236.2,
+        326.5
       ],
-      "volume_litres": 0.669,
-      "triangles_brep_stl": 772,
+      "volume_litres": 0.636,
+      "triangles_brep_stl": 756,
       "triangles_web_glb": null,
-      "color_hex": "#c1c6d1",
-      "color_key": "alu_silver",
+      "color_hex": "#33383f",
+      "color_key": "steel_dark",
       "tex_role": "",
       "is_shell": false,
       "valid_brep": true,
@@ -5031,13 +5031,13 @@
     },
     {
       "id": "LEG_RR_03_Coil_Spring",
-      "label": "Landing Leg RR — Helical Shock Spring & Retainer Seats",
+      "label": "Landing Leg RR — Honeycomb Cartridge & Retainer Rings",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "engineering",
-      "accuracy_status": "ESTIMATED (Engineering Detail)",
-      "is_confirmed_fact": false,
+      "accuracy_status": "CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims)",
+      "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
+      "description_en": "Machined retainer collars & cutaway representation of the crushable aluminum honeycomb cartridge inside Vikram's leg (real cartridge is enclosed inside the barrel).",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -5045,23 +5045,23 @@
       },
       "specs": {},
       "bbox_mm": [
-        1043.1,
-        1043.0,
-        2348.6,
-        1238.7,
-        1238.7,
-        2570.3
+        1061.3,
+        1061.3,
+        2398.8,
+        1196.8,
+        1196.8,
+        2557.3
       ],
       "dims_mm": [
-        195.6,
-        195.7,
-        221.7
+        135.5,
+        135.5,
+        158.5
       ],
-      "volume_litres": 0.483,
-      "triangles_brep_stl": 10828,
+      "volume_litres": 0.56,
+      "triangles_brep_stl": 2000,
       "triangles_web_glb": null,
-      "color_hex": "#848e9e",
-      "color_key": "spring_steel",
+      "color_hex": "#c1c6d1",
+      "color_key": "alu_silver",
       "tex_role": "",
       "is_shell": false,
       "valid_brep": true,
@@ -5148,10 +5148,10 @@
       "label": "Footpad RR — Crushable Honeycomb Drum",
       "subsystem_group": "07_Vikram_Landing_Gear",
       "complexity_mode": "general",
-      "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Ø330 mm)",
+      "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Ø330×140 mm)",
       "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.",
+      "description_en": "Closed amber-bronze anodized aluminum crushable honeycomb drum spreading landing load across lunar regolith.",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -5164,15 +5164,15 @@
         2070.0,
         1445.0,
         1444.9,
-        2222.0
+        2210.0
       ],
       "dims_mm": [
         330.0,
         329.8,
-        152.0
+        140.0
       ],
-      "volume_litres": 9.703,
-      "triangles_brep_stl": 2012,
+      "volume_litres": 11.933,
+      "triangles_brep_stl": 752,
       "triangles_web_glb": null,
       "color_hex": "#93421c",
       "color_key": "copper_footpad",
@@ -5183,13 +5183,13 @@
     },
     {
       "id": "FP_RR_02_Spider_Cap",
-      "label": "Footpad RR — Steel Spider-Rib Cap & Swivel",
+      "label": "Footpad RR — Machined Top Cap & Ball-Joint Swivel",
       "subsystem_group": "07_Vikram_Landing_Gear",
-      "complexity_mode": "engineering",
-      "accuracy_status": "ESTIMATED",
-      "is_confirmed_fact": false,
+      "complexity_mode": "study",
+      "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.",
+      "description_en": "Closed machined footpad top cover with flush radial stiffening ribs & central ball-joint swivel housing.",
       "summary_trilingual": {
         "en": "Shock-absorbing landing gear element: MLI strut, damper, chrome piston, helical spring, V-braces, clevis or honeycomb footpad.",
         "hi": "झटका-सहन लैंडिंग गियर: MLI स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, कॉइल स्प्रिंग, V-ब्रेस व फुटपैड।",
@@ -5197,20 +5197,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        1111.0,
-        1111.1,
-        2217.0,
-        1449.0,
-        1448.9,
-        2278.0
+        1112.0,
+        1112.1,
+        2204.0,
+        1448.0,
+        1447.9,
+        2279.0
       ],
       "dims_mm": [
-        338.0,
-        337.8,
-        61.0
+        336.0,
+        335.8,
+        75.0
       ],
-      "volume_litres": 0.827,
-      "triangles_brep_stl": 6226,
+      "volume_litres": 1.268,
+      "triangles_brep_stl": 7072,
       "triangles_web_glb": null,
       "color_hex": "#33383f",
       "color_key": "steel_dark",
@@ -5227,11 +5227,11 @@
       "accuracy_status": "CONFIRMED (Visual) / ESTIMATED (Dims)",
       "is_confirmed_fact": true,
       "has_estimated_dims": true,
-      "description_en": "Elevated triangular mast supporting 3 omni TTC antennas and NASA's LRA.",
+      "description_en": "Elevated triangular mast supporting 3 vertical omni S-Band/TTC radome antennas.",
       "summary_trilingual": {
-        "en": "Elevated triangular mast supporting 3 omni TTC antennas and NASA's LRA.",
-        "hi": "Elevated triangular mast supporting 3 omni TTC antennas and NASA's LRA.",
-        "bn": "Elevated triangular mast supporting 3 omni TTC antennas and NASA's LRA."
+        "en": "Elevated triangular mast supporting 3 vertical omni S-Band/TTC radome antennas.",
+        "hi": "Elevated triangular mast supporting 3 vertical omni S-Band/TTC radome antennas.",
+        "bn": "Elevated triangular mast supporting 3 vertical omni S-Band/TTC radome antennas."
       },
       "specs": {},
       "bbox_mm": [
@@ -5645,13 +5645,13 @@
     },
     {
       "id": "PAY_04_NASA_LRA",
-      "label": "NASA Laser Retroreflector Array (LRA)",
+      "label": "NASA Laser Retroreflector Array (LRA Base Dome)",
       "subsystem_group": "08_Vikram_Sensors_Payloads",
       "complexity_mode": "study",
-      "accuracy_status": "CONFIRMED (51.1×16.5 mm, 8 corner-cubes, NASA GSFC)",
+      "accuracy_status": "CONFIRMED (51.1×16.5 mm, top deck, NASA GSFC) / ESTIMATED (Corner XY)",
       "is_confirmed_fact": true,
-      "has_estimated_dims": false,
-      "description_en": "Passive NASA gold hemispherical dome housing eight 1.27 cm corner-cube prisms for decades of laser ranging.",
+      "has_estimated_dims": true,
+      "description_en": "Passive NASA 'Oreo-sized' gold-anodized hemispherical mount (~20 g) mounted on Vikram's top deck corner facing upward (>30° elevation) for lunar laser ranging.",
       "summary_trilingual": {
         "en": "NASA Laser Retroreflector Array: Ø51.1×16.5 mm, 8 corner-cube prisms (NASA GSFC, CONFIRMED).",
         "hi": "NASA LRA: Ø51.1×16.5 mm, 8 कॉर्नर-क्यूब प्रिज्म (पुष्ट)।",
@@ -5659,23 +5659,25 @@
       },
       "specs": {
         "Diameter": "51.1 mm",
-        "Height": "16.5 mm"
+        "Height": "16.5 mm",
+        "Mass": "~20 g",
+        "Position": "Top deck corner (est. XY)"
       },
       "bbox_mm": [
-        100.0,
-        -644.0,
-        4620.0,
-        152.0,
-        -592.0,
-        4646.0
+        490.0,
+        -550.0,
+        4088.0,
+        550.0,
+        -490.0,
+        4104.5
       ],
       "dims_mm": [
-        52.0,
-        52.0,
-        26.0
+        60.0,
+        60.0,
+        16.5
       ],
-      "volume_litres": 0.037,
-      "triangles_brep_stl": 4228,
+      "volume_litres": 0.022,
+      "triangles_brep_stl": 3958,
       "triangles_web_glb": null,
       "color_hex": "#f9cc2d",
       "color_key": "gold_bright",
@@ -5683,6 +5685,48 @@
       "is_shell": false,
       "valid_brep": true,
       "stl_filename": "stl/PAY_04_NASA_LRA.stl"
+    },
+    {
+      "id": "PAY_04b_LRA_Prisms_8x",
+      "label": "NASA LRA — 8× Quartz Corner-Cube Prisms",
+      "subsystem_group": "08_Vikram_Sensors_Payloads",
+      "complexity_mode": "study",
+      "accuracy_status": "CONFIRMED (8 × Ø12.7 mm quartz prisms, NASA GSFC)",
+      "is_confirmed_fact": true,
+      "has_estimated_dims": false,
+      "description_en": "Eight precision fused-silica corner-cube retroreflectors arranged around the dome hemisphere to bounce orbiter laser pulses straight back to their source.",
+      "summary_trilingual": {
+        "en": "Eight precision fused-silica corner-cube retroreflectors arranged around the dome hemisphere to bounce orbiter laser pulses straight back to their source.",
+        "hi": "Eight precision fused-silica corner-cube retroreflectors arranged around the dome hemisphere to bounce orbiter laser pulses straight back to their source.",
+        "bn": "Eight precision fused-silica corner-cube retroreflectors arranged around the dome hemisphere to bounce orbiter laser pulses straight back to their source."
+      },
+      "specs": {
+        "Count": "8 prisms",
+        "Aperture": "12.7 mm each",
+        "Useful Angle": "±20°/prism"
+      },
+      "bbox_mm": [
+        502.7,
+        -538.1,
+        4093.4,
+        538.4,
+        -501.9,
+        4105.4
+      ],
+      "dims_mm": [
+        35.7,
+        36.2,
+        12.0
+      ],
+      "volume_litres": 0.004,
+      "triangles_brep_stl": 896,
+      "triangles_web_glb": null,
+      "color_hex": "#add6f4",
+      "color_key": "lra_mirror",
+      "tex_role": "",
+      "is_shell": false,
+      "valid_brep": true,
+      "stl_filename": "stl/PAY_04b_LRA_Prisms_8x.stl"
     },
     {
       "id": "RAMP_01_Seg1_Inner",

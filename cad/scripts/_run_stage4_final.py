@@ -133,19 +133,24 @@ def make_radial_bolt_ring(radius, z, count=24, hr=8.0, hh=12.0):
     return Part.makeCompound(solids)
 
 
-def make_coil_spring(p0, p1, coil_r=44.0, turns=7.5, wire_r=6.5):
-    """Precision helical shock spring + upper/lower machined spring retainer seats!"""
+def make_coil_spring(p0, p1, coil_r=38.0, turns=6.5, wire_r=6.5):
+    """TRUE smooth 3D helical B-Rep coil spring along line p0->p1!"""
     a, b = V(*p0), V(*p1)
     d = b.sub(a)
     L = d.Length
-    steps = max(120, int(turns * 18))
-    pts = [V(coil_r * math.cos(2.0 * math.pi * turns * i / steps),
-             coil_r * math.sin(2.0 * math.pi * turns * i / steps),
-             (i / steps) * L) for i in range(steps + 1)]
-    segs = [HC(coil_r + 12.0, 28.0, 14.0, -7.0), HC(coil_r + 12.0, 28.0, 14.0, L - 7.0)]
+    pts = []
+    steps = max(40, int(turns * 10))
+    for i in range(steps + 1):
+        t = i / steps
+        ang = 2.0 * math.pi * turns * t
+        pts.append(V(coil_r * math.cos(ang), coil_r * math.sin(ang), t * L))
+    # Build smooth segmented tube along helix (fast, reliable OCCT solid!)
+    segs = []
     for i in range(len(pts) - 1):
         sd = pts[i + 1].sub(pts[i])
-        segs.append(Part.makeCylinder(wire_r, sd.Length * 1.04, pts[i], sd))
+        segs.append(Part.makeCylinder(wire_r, sd.Length, pts[i], sd))
+        if i % 2 == 0:
+            segs.append(Part.makeSphere(wire_r, pts[i]))
     cmp = Part.makeCompound(segs)
     cmp.Placement = Base.Placement(a, Base.Rotation(V(0, 0, 1), d))
     return cmp
@@ -460,7 +465,7 @@ def build_all():
         make_wire_bundle([(-165, -PM_HW - 28, 840), (-430, -PM_HW - 28, 840), (-430, -PM_HW - 28, 1280), (-845, -PM_HW - 28, 1280)], 9),
         "harness_red", "ESTIMATED", "engineering", "Primary DC power bus harness linking PM battery to SHAPE and solar array.", explode=(0, -420, 0), defl=20.0)
     add("02_Propulsion_Module", "PM_22b_Data_Harness_Blue", "PM Blue Telemetry/Data Bus Harness",
-        make_wire_bundle([(100, PM_HW + 30, 650), (585, PM_HW + 30, 650), (585, PM_HW + 30, 1490), (PM_HW + 28, 1490*0 + 585, 1490), (PM_HW + 28, 340, 1490)], 8),
+        make_wire_bundle([(-860, PM_HW + 28, 1555), (0, PM_HW + 28, 1555), (860, PM_HW + 28, 1555), (PM_HW + 28, 860, 1555), (PM_HW + 28, 340, 1555)], 8),
         "harness_blue", "ESTIMATED", "engineering", "Redundant MIL-STD-1553B telemetry/command harness linking OBC & TTC booms.", explode=(0, 440, 0), defl=20.0)
     add("02_Propulsion_Module", "PM_22c_Pyro_Harness_Orange", "PM Orange Separation/Pyro Harness",
         make_wire_bundle([(-430, -PM_HW - 36, 1240), (-680, -PM_HW - 36, 1240), (-680, -PM_HW - 36, 610), (-765, -765, 530)], 8),
@@ -709,19 +714,27 @@ def build_all():
         add("07_Vikram_Landing_Gear", f"LEG_{code}_01_Upper_Strut", f"Landing Leg {code} — Primary Strut & Boot",
             leg_outer, "gold_mli", "CONFIRMED (4 legs) / ESTIMATED (Dims)", "general",
             f"Reinforced telescoping main shock leg ({lbl}) wrapped in gold MLI boot.", explode=(sx*620, sy*620, 420), tex_role="gold_mli")
-        add("07_Vikram_Landing_Gear", f"LEG_{code}_02_Damper_Hydraulic", f"Landing Leg {code} — Hydraulic Damper Barrel",
-            make_tube(lerp(0.52), lerp(0.64), 58).fuse(make_tube(lerp(0.51), lerp(0.54), 64)),
+        add("07_Vikram_Landing_Gear", f"LEG_{code}_02_Damper_Hydraulic", f"Landing Leg {code} — Damper Collar & Absorber Housing",
+            make_tube(lerp(0.50), lerp(0.64), 52).fuse(make_tube(lerp(0.49), lerp(0.53), 58)).fuse(make_tube(lerp(0.61), lerp(0.65), 55)),
             "olive_damper", "ESTIMATED", "study",
-            "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.", explode=(sx*740, sy*740, 340))
-        add("07_Vikram_Landing_Gear", f"LEG_{code}_02b_Chrome_Piston", f"Landing Leg {code} — Chrome Hydraulic Piston Shaft",
-            make_tube(lerp(0.62), lerp(0.90), 24).fuse(make_tube(lerp(0.89), lerp(1.00), 19)),
-            "alu_silver", "ESTIMATED", "study",
-            "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.", explode=(sx*800, sy*800, 240))
-        add("07_Vikram_Landing_Gear", f"LEG_{code}_03_Coil_Spring", f"Landing Leg {code} — Helical Shock Spring & Retainer Seats",
-            make_coil_spring(lerp(0.65), lerp(0.82), coil_r=45.0, turns=7.5, wire_r=6.2),
-            "spring_steel", "ESTIMATED (Engineering Detail)", "engineering",
-            "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
-            explode=(sx*890, sy*890, 280), defl=22.0)
+            "Anodized gunmetal-olive lower strut barrel enclosing the single-use crushable aluminum honeycomb energy absorber (URSC design).",
+            explode=(sx*740, sy*740, 340))
+        add("07_Vikram_Landing_Gear", f"LEG_{code}_02b_Chrome_Piston", f"Landing Leg {code} — Telescoping Piston Shaft",
+            make_tube(lerp(0.62), lerp(0.92), 23).fuse(make_tube(lerp(0.91), lerp(1.00), 19)),
+            "steel_dark", "ESTIMATED", "study",
+            "Hardened metallic telescoping shaft connecting the crushable energy absorber cleanly to the footpad ball-joint swivel.",
+            explode=(sx*800, sy*800, 240))
+        # Slim machined preload collar + anodized honeycomb retainer sleeve (accurate to im_clean_01/lm_clean_01!)
+        add("07_Vikram_Landing_Gear", f"LEG_{code}_03_Coil_Spring", f"Landing Leg {code} — Honeycomb Cartridge & Retainer Rings",
+            Part.makeCompound([
+                make_tube(lerp(0.64), lerp(0.69), 34),
+                make_tube(lerp(0.69), lerp(0.71), 40),
+                make_tube(lerp(0.71), lerp(0.76), 31),
+                make_tube(lerp(0.76), lerp(0.78), 37),
+            ]),
+            "alu_silver", "CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims)", "engineering",
+            "Machined retainer collars & cutaway representation of the crushable aluminum honeycomb cartridge inside Vikram's leg (real cartridge is enclosed inside the barrel).",
+            explode=(sx*860, sy*860, 270), defl=12.0)
 
         a1 = (sx*510, sy*840, Z_VIK_BOT - 5); a2 = (sx*840, sy*510, Z_VIK_BOT - 5)
         b1 = (sx*435, sy*815, Z_VIK_BOT - 12); b2 = (sx*815, sy*435, Z_VIK_BOT - 12)
@@ -743,23 +756,32 @@ def build_all():
             Part.makeCompound(pins), "steel_bolt", "ESTIMATED (Engineering Detail)", "engineering",
             "Machined pivot joints, clevis pins, and hex locking nuts securing leg struts.", explode=(sx*660, sy*660, 380))
 
-        # Crushable honeycomb footpad (Ø330×152 mm)
+        # Closed burnished amber-bronze honeycomb footpad drum (Ø330×140 mm, matched to im_clean_01/lm_clean_01!)
         fx, fy = sx * FOOT_XY, sy * FOOT_XY
-        drum = HC(FOOT_R, FOOT_R - 14, FOOT_H, Z_VIK_GROUND).fuse(
-            Part.makeCylinder(FOOT_R, 14, V(0, 0, Z_VIK_GROUND))).fuse(
-            Part.makeCylinder(FOOT_R - 36, FOOT_H - 22, V(0, 0, Z_VIK_GROUND + 10))).translated(V(fx, fy, 0))
+        fp_h = 140.0
+        drum = Part.makeCylinder(FOOT_R, fp_h - 10.0, V(0, 0, Z_VIK_GROUND)).fuse(
+            Part.makeCone(FOOT_R, FOOT_R - 8.0, 10.0, V(0, 0, Z_VIK_GROUND + fp_h - 10.0))
+        ).translated(V(fx, fy, 0))
         add("07_Vikram_Landing_Gear", f"FP_{code}_01_Drum", f"Footpad {code} — Crushable Honeycomb Drum",
-            drum, "copper_footpad", "CONFIRMED (Visual) / ESTIMATED (Ø330 mm)", "general",
-            "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.", explode=(sx*920, sy*920, 40), tex_role="copper_footpad")
-        sp = [HC(FOOT_R + 4, FOOT_R - 12, 14, Z_VIK_GROUND + FOOT_H - 2)]
-        for k in range(6):
-            r = B(FOOT_R * 1.94, 14, 18, 0, 0, Z_VIK_GROUND + FOOT_H + 4); r.rotate(V(0,0,0), V(0,0,1), k * 30)
-            sp.append(r)
-        sp.append(Part.makeCone(54, 38, 32, V(0, 0, Z_VIK_GROUND + FOOT_H + 2)))
-        sp_cmp = Part.makeCompound(sp).translated(V(fx, fy, 0))
-        add("07_Vikram_Landing_Gear", f"FP_{code}_02_Spider_Cap", f"Footpad {code} — Steel Spider-Rib Cap & Swivel",
-            sp_cmp.fuse(Part.makeSphere(26, V(fx, fy, LEG_SWIVEL_Z))), "steel_dark", "ESTIMATED", "engineering",
-            "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.", explode=(sx*920, sy*920, 120))
+            drum, "copper_footpad", "CONFIRMED (Visual) / ESTIMATED (Ø330×140 mm)", "general",
+            "Closed amber-bronze anodized aluminum crushable honeycomb drum spreading landing load across lunar regolith.",
+            explode=(sx*920, sy*920, 40), tex_role="copper_footpad")
+        # Closed machined top cap + low-profile radial stiffener ribs + ball-joint socket boot (NO gaping open wheel!)
+        cap_parts = [
+            Part.makeCylinder(FOOT_R - 4.0, 10.0, V(0, 0, Z_VIK_GROUND + fp_h - 2.0)),
+            HC(FOOT_R + 3.0, FOOT_R - 14.0, 12.0, Z_VIK_GROUND + fp_h - 6.0),
+            Part.makeCylinder(58.0, 14.0, V(0, 0, Z_VIK_GROUND + fp_h + 6.0)),
+            Part.makeCone(48.0, 30.0, 26.0, V(0, 0, Z_VIK_GROUND + fp_h + 18.0)),
+        ]
+        for k in range(4):
+            rib = B(FOOT_R * 1.88, 12.0, 9.0, 0, 0, Z_VIK_GROUND + fp_h + 9.0)
+            rib.rotate(V(0, 0, 0), V(0, 0, 1), k * 45)
+            cap_parts.append(rib)
+        cap_cmp = Part.makeCompound(cap_parts).translated(V(fx, fy, 0))
+        add("07_Vikram_Landing_Gear", f"FP_{code}_02_Spider_Cap", f"Footpad {code} — Machined Top Cap & Ball-Joint Swivel",
+            cap_cmp.fuse(Part.makeSphere(27.0, V(fx, fy, LEG_SWIVEL_Z))), "steel_dark", "CONFIRMED (Visual) / ESTIMATED (Dims)", "study",
+            "Closed machined footpad top cover with flush radial stiffening ribs & central ball-joint swivel housing.",
+            explode=(sx*920, sy*920, 125))
 
     # =========================================================================
     # 08_VIKRAM_SENSORS_PAYLOADS (All sensors & 4 scientific payloads separated!)
@@ -772,7 +794,7 @@ def build_all():
         [(pc.x + 170, pc.y + 38, pc.z - 12), (pc.x - 170, pc.y + 38, pc.z - 12), (pc.x, pc.y - 118, pc.z - 12)])]
     add("08_Vikram_Sensors_Payloads", "SENS_01_Tripod_Mast", "Top Tripod Mast & Elevated RF Platform",
         trip_plate.fuse(Part.makeCompound(trip_legs)), "gold_bright", "CONFIRMED (Visual) / ESTIMATED (Dims)", "general",
-        "Elevated triangular mast supporting 3 omni TTC antennas and NASA's LRA.", explode=(120, -240, 1680))
+        "Elevated triangular mast supporting 3 vertical omni S-Band/TTC radome antennas.", explode=(120, -240, 1680))
     ant_solids = [Part.makeCylinder(24, ah, V(ax, ay, pc.z + 12)) for (ax, ay), ah in
                   [((pc.x - 95, pc.y + 12), 145), ((pc.x + 8, pc.y + 18), 165), ((pc.x + 108, pc.y - 18), 215)]]
     add("08_Vikram_Sensors_Payloads", "SENS_02_Omni_Antennas_3x", "3× White Cylindrical S-Band/TTC Radomes",
@@ -839,12 +861,35 @@ def build_all():
         B(260, 102, 260, 0, -928, Z_VIK_BOT + 670).fuse(HC(100, 82, 16, -8).rotated(V(0,0,0), V(1,0,0), 90).translated(V(0, -990, Z_VIK_BOT + 670))),
         "gold_mli", "CONFIRMED (3-axis MEMS, LEOS/ISRO) / ESTIMATED (Dims)", "general",
         "Triple-axis MEMS seismometer dropped onto lunar regolith beside the ramp to measure moonquakes.", explode=(0, -1080, 740), tex_role="gold_mli")
-    lra_c = (pc.x + 6, pc.y - 58, pc.z + 12)
-    lra_s = Part.makeSphere(26.0, V(*lra_c)).cut(B(80, 80, 40, lra_c[0], lra_c[1], lra_c[2] - 20))
-    add("08_Vikram_Sensors_Payloads", "PAY_04_NASA_LRA", "NASA Laser Retroreflector Array (LRA)",
-        lra_s, "gold_bright", "CONFIRMED (51.1×16.5 mm, 8 corner-cubes, NASA GSFC)", "study",
-        "Passive NASA gold hemispherical dome housing eight 1.27 cm corner-cube prisms for decades of laser ranging.",
-        {"Diameter": "51.1 mm", "Height": "16.5 mm"}, (160, -340, 2060))
+    # NASA LRA (GSFC, CONFIRMED Ø51.1 × 16.5 mm, 20 g, 8 × Ø12.7 mm quartz corner-cubes)
+    # Mounted unobstructed on Vikram's TOP DECK corner (Z_VIK_TOP=4086 mm; exact XY corner ESTIMATED)
+    lra_x, lra_y, lra_z = 520.0, -520.0, Z_VIK_TOP + 2.0
+    # Thin circular aluminum mounting flange (Ø60×3.5 mm) + 4 tiny screw tabs + Ø51.1×16.5 mm dome
+    lra_flange = Part.makeCylinder(30.0, 3.5, V(lra_x, lra_y, lra_z))
+    lra_dome = Part.makeSphere(25.55, V(lra_x, lra_y, lra_z - 9.05)).cut(
+        B(80, 80, 60, lra_x, lra_y, lra_z - 30.0))
+    lra_base = lra_flange.fuse(lra_dome)
+    for ang_deg in (45, 135, 225, 315):
+        ar = math.radians(ang_deg)
+        lra_base = lra_base.fuse(Part.makeCylinder(4.0, 3.5, V(lra_x + 31.0 * math.cos(ar), lra_y + 31.0 * math.sin(ar), lra_z)))
+    add("08_Vikram_Sensors_Payloads", "PAY_04_NASA_LRA", "NASA Laser Retroreflector Array (LRA Base Dome)",
+        lra_base, "gold_bright", "CONFIRMED (51.1×16.5 mm, top deck, NASA GSFC) / ESTIMATED (Corner XY)", "study",
+        "Passive NASA 'Oreo-sized' gold-anodized hemispherical mount (~20 g) mounted on Vikram's top deck corner facing upward (>30° elevation) for lunar laser ranging.",
+        {"Diameter": "51.1 mm", "Height": "16.5 mm", "Mass": "~20 g", "Position": "Top deck corner (est. XY)"}, (520, -520, 1480))
+    # 8 Separate Quartz Corner-Cube Retroreflector Prisms (Ø12.7 mm: 1 zenith + 7 ring at ~40° tilt!)
+    prisms = [Part.makeCylinder(6.35, 3.2, V(lra_x, lra_y, lra_z + 14.2), V(0, 0, 1))]
+    for k in range(7):
+        az = math.radians(k * (360.0 / 7.0))
+        tilt = math.radians(40.0)
+        nx, ny, nz = math.sin(tilt) * math.cos(az), math.sin(tilt) * math.sin(az), math.cos(tilt)
+        px = lra_x + 17.5 * math.cos(az) * math.sin(tilt)
+        py = lra_y + 17.5 * math.sin(az) * math.sin(tilt)
+        pz = lra_z + 16.5 * math.cos(tilt) - 3.2
+        prisms.append(Part.makeCylinder(6.35, 3.5, V(px, py, pz), V(nx, ny, nz)))
+    add("08_Vikram_Sensors_Payloads", "PAY_04b_LRA_Prisms_8x", "NASA LRA — 8× Quartz Corner-Cube Prisms",
+        Part.makeCompound(prisms), "lra_mirror", "CONFIRMED (8 × Ø12.7 mm quartz prisms, NASA GSFC)", "study",
+        "Eight precision fused-silica corner-cube retroreflectors arranged around the dome hemisphere to bounce orbiter laser pulses straight back to their source.",
+        {"Count": "8 prisms", "Aperture": "12.7 mm each", "Useful Angle": "±20°/prism"}, (520, -520, 1560))
 
     # =========================================================================
     # 09_RAMP_PRAGYAN_ROVER (Exact cutouts, hinge knuckles, 917×750×397 mm!)
@@ -917,7 +962,7 @@ def build_all():
     with open(OUT_META, "w", encoding="utf-8") as mf:
         json.dump({"stage": 4, "parts_count": len(registry), "all_valid_brep": all_ok,
                    "total_triangles": t_tot, "complexity_counts": counts, "parts": registry}, mf, indent=2)
-    print(f"STAGE 4 CAD COMPLETE: {len(registry)} B-Rep solids, valid={all_ok}, tris={t_tot:,}, complexity={counts}")
+    print(f"STAGE 4 v2 CAD COMPLETE: {len(registry)} B-Rep solids, valid={all_ok}, tris={t_tot:,}, complexity={counts}")
 
 
 build_all()

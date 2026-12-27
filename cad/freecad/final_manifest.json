@@ -1,12 +1,12 @@
 {
   "stage": 4,
-  "parts_count": 134,
+  "parts_count": 135,
   "all_valid_brep": true,
-  "total_triangles": 741642,
+  "total_triangles": 707252,
   "complexity_counts": {
     "general": 49,
-    "study": 45,
-    "engineering": 40
+    "study": 50,
+    "engineering": 36
   },
   "parts": [
     {
@@ -46,7 +46,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LVA_01_Lower_White_Ring.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LVA_01_Lower_White_Ring.json",
-      "web_triangles": 2016
+      "web_tris": 720
     },
     {
       "id": "LVA_02_Copper_Barrel",
@@ -85,7 +85,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LVA_02_Copper_Barrel.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LVA_02_Copper_Barrel.json",
-      "web_triangles": 1764
+      "web_tris": 580
     },
     {
       "id": "LVA_03_Stiffening_Ribs_18x",
@@ -122,7 +122,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LVA_03_Stiffening_Ribs_18x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LVA_03_Stiffening_Ribs_18x.json",
-      "web_triangles": 216
+      "web_tris": 216
     },
     {
       "id": "LVA_04_Upper_Clampband_Ring",
@@ -159,7 +159,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LVA_04_Upper_Clampband_Ring.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LVA_04_Upper_Clampband_Ring.json",
-      "web_triangles": 1008
+      "web_tris": 216
     },
     {
       "id": "LVA_05_Lower_Bolts_24x",
@@ -196,7 +196,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LVA_05_Lower_Bolts_24x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LVA_05_Lower_Bolts_24x.json",
-      "web_triangles": 5088
+      "web_tris": 2112
     },
     {
       "id": "LVA_06_Upper_Bolts_24x",
@@ -233,7 +233,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LVA_06_Upper_Bolts_24x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LVA_06_Upper_Bolts_24x.json",
-      "web_triangles": 480
+      "web_tris": 480
     },
     {
       "id": "LVA_07_Umbilical_Harness",
@@ -270,7 +270,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LVA_07_Umbilical_Harness.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LVA_07_Umbilical_Harness.json",
-      "web_triangles": 2220
+      "web_tris": 868
     },
     {
       "id": "PM_01_Bottom_Deck",
@@ -309,7 +309,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_01_Bottom_Deck.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_01_Bottom_Deck.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "PM_02_Top_Deck",
@@ -346,7 +346,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_02_Top_Deck.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_02_Top_Deck.json",
-      "web_triangles": 520
+      "web_tris": 124
     },
     {
       "id": "PM_03_Corner_Longerons",
@@ -383,7 +383,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_03_Corner_Longerons.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_03_Corner_Longerons.json",
-      "web_triangles": 48
+      "web_tris": 48
     },
     {
       "id": "PM_04_Central_Thrust_Cylinder",
@@ -420,7 +420,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_04_Central_Thrust_Cylinder.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_04_Central_Thrust_Cylinder.json",
-      "web_triangles": 1008
+      "web_tris": 216
     },
     {
       "id": "PM_05_Tank_780L_MMH",
@@ -460,7 +460,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_05_Tank_780L_MMH.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_05_Tank_780L_MMH.json",
-      "web_triangles": 9612
+      "web_tris": 1848
     },
     {
       "id": "PM_06_Tank_780L_MON3",
@@ -500,7 +500,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_06_Tank_780L_MON3.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_06_Tank_780L_MON3.json",
-      "web_triangles": 9612
+      "web_tris": 1848
     },
     {
       "id": "PM_23_Tank_Saddle_Mounts",
@@ -537,7 +537,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_23_Tank_Saddle_Mounts.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_23_Tank_Saddle_Mounts.json",
-      "web_triangles": 4080
+      "web_tris": 1488
     },
     {
       "id": "PM_07_Aux_COPV_Lower",
@@ -576,7 +576,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_07_Aux_COPV_Lower.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_07_Aux_COPV_Lower.json",
-      "web_triangles": 9004
+      "web_tris": 852
     },
     {
       "id": "PM_08_Aux_COPV_Upper",
@@ -615,7 +615,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_08_Aux_COPV_Upper.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_08_Aux_COPV_Upper.json",
-      "web_triangles": 9004
+      "web_tris": 852
     },
     {
       "id": "PM_24_Aux_COPV_Brackets",
@@ -652,7 +652,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_24_Aux_COPV_Brackets.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_24_Aux_COPV_Brackets.json",
-      "web_triangles": 4080
+      "web_tris": 912
     },
     {
       "id": "PM_25_MLI_Wall_PY",
@@ -689,7 +689,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_25_MLI_Wall_PY.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_25_MLI_Wall_PY.json",
-      "web_triangles": 32
+      "web_tris": 32
     },
     {
       "id": "PM_26_MLI_Wall_NY",
@@ -726,7 +726,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_26_MLI_Wall_NY.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_26_MLI_Wall_NY.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "PM_27_MLI_Wall_PX",
@@ -763,7 +763,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_27_MLI_Wall_PX.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_27_MLI_Wall_PX.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "PM_28_MLI_Wall_NX",
@@ -800,7 +800,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_28_MLI_Wall_NX.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_28_MLI_Wall_NX.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "PM_29_Solar_Wing_758W",
@@ -840,7 +840,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_29_Solar_Wing_758W.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_29_Solar_Wing_758W.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "PM_30_Solar_Hinges_Frame",
@@ -877,7 +877,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_30_Solar_Hinges_Frame.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_30_Solar_Hinges_Frame.json",
-      "web_triangles": 568
+      "web_tris": 252
     },
     {
       "id": "PM_09_Engine_440N_LAM",
@@ -916,7 +916,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_09_Engine_440N_LAM.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_09_Engine_440N_LAM.json",
-      "web_triangles": 7792
+      "web_tris": 2000
     },
     {
       "id": "PM_10_LAM_Heatshield",
@@ -953,7 +953,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_10_LAM_Heatshield.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_10_LAM_Heatshield.json",
-      "web_triangles": 2268
+      "web_tris": 544
     },
     {
       "id": "PM_11_Thruster_Pods_4x",
@@ -990,7 +990,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_11_Thruster_Pods_4x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_11_Thruster_Pods_4x.json",
-      "web_triangles": 48
+      "web_tris": 48
     },
     {
       "id": "PM_12_Thrusters_22N_8x",
@@ -1029,7 +1029,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_12_Thrusters_22N_8x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_12_Thrusters_22N_8x.json",
-      "web_triangles": 4080
+      "web_tris": 4032
     },
     {
       "id": "PM_13_Thrusters_22N_Heads",
@@ -1066,7 +1066,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_13_Thrusters_22N_Heads.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_13_Thrusters_22N_Heads.json",
-      "web_triangles": 1792
+      "web_tris": 544
     },
     {
       "id": "PM_14_Propellant_Piping",
@@ -1103,7 +1103,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_14_Propellant_Piping.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_14_Propellant_Piping.json",
-      "web_triangles": 2032
+      "web_tris": 2536
     },
     {
       "id": "PM_15_SHAPE_Electronics",
@@ -1144,7 +1144,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_15_SHAPE_Electronics.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_15_SHAPE_Electronics.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "PM_16_SHAPE_Optics",
@@ -1181,7 +1181,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_16_SHAPE_Optics.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_16_SHAPE_Optics.json",
-      "web_triangles": 488
+      "web_tris": 120
     },
     {
       "id": "PM_17_SHAPE_Lens",
@@ -1218,7 +1218,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_17_SHAPE_Lens.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_17_SHAPE_Lens.json",
-      "web_triangles": 332
+      "web_tris": 104
     },
     {
       "id": "PM_18_TTC_Antennas",
@@ -1255,7 +1255,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_18_TTC_Antennas.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_18_TTC_Antennas.json",
-      "web_triangles": 1016
+      "web_tris": 440
     },
     {
       "id": "PM_19_Star_Sensor",
@@ -1292,7 +1292,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_19_Star_Sensor.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_19_Star_Sensor.json",
-      "web_triangles": 1220
+      "web_tris": 178
     },
     {
       "id": "PM_20_Avionics_Rack",
@@ -1329,7 +1329,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_20_Avionics_Rack.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_20_Avionics_Rack.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "PM_20b_LiIon_Battery",
@@ -1366,7 +1366,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_20b_LiIon_Battery.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_20b_LiIon_Battery.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "PM_21_OSR_Radiator",
@@ -1403,7 +1403,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_21_OSR_Radiator.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_21_OSR_Radiator.json",
-      "web_triangles": 32
+      "web_tris": 32
     },
     {
       "id": "PM_22a_Power_Harness_Red",
@@ -1440,7 +1440,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_22a_Power_Harness_Red.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_22a_Power_Harness_Red.json",
-      "web_triangles": 2328
+      "web_tris": 868
     },
     {
       "id": "PM_22b_Data_Harness_Blue",
@@ -1458,7 +1458,7 @@
       "description": "Redundant MIL-STD-1553B telemetry/command harness linking OBC & TTC booms.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 0.43,
+      "volume_litres": 0.486,
       "triangles": 6560,
       "explode": [
         0,
@@ -1467,17 +1467,17 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        92.0,
+        -868.0,
         332.0,
-        642.0,
+        1547.0,
         956.0,
-        958.0,
-        1498.0
+        956.0,
+        1563.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_22b_Data_Harness_Blue.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_22b_Data_Harness_Blue.json",
-      "web_triangles": 2344
+      "web_tris": 1102
     },
     {
       "id": "PM_22c_Pyro_Harness_Orange",
@@ -1514,7 +1514,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_22c_Pyro_Harness_Orange.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_22c_Pyro_Harness_Orange.json",
-      "web_triangles": 1864
+      "web_tris": 868
     },
     {
       "id": "IMAC_01_Lower_Cylinder",
@@ -1551,7 +1551,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\IMAC_01_Lower_Cylinder.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\IMAC_01_Lower_Cylinder.json",
-      "web_triangles": 1008
+      "web_tris": 360
     },
     {
       "id": "IMAC_02_Upper_Cone",
@@ -1588,7 +1588,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\IMAC_02_Upper_Cone.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\IMAC_02_Upper_Cone.json",
-      "web_triangles": 1764
+      "web_tris": 572
     },
     {
       "id": "IMAC_03_Clampband",
@@ -1625,7 +1625,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\IMAC_03_Clampband.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\IMAC_03_Clampband.json",
-      "web_triangles": 1008
+      "web_tris": 360
     },
     {
       "id": "IMAC_04_Lower_Bolts_24x",
@@ -1662,7 +1662,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\IMAC_04_Lower_Bolts_24x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\IMAC_04_Lower_Bolts_24x.json",
-      "web_triangles": 4800
+      "web_tris": 2112
     },
     {
       "id": "IMAC_05_Vikram_White_Sep_Ring",
@@ -1702,7 +1702,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\IMAC_05_Vikram_White_Sep_Ring.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\IMAC_05_Vikram_White_Sep_Ring.json",
-      "web_triangles": 5216
+      "web_tris": 4142
     },
     {
       "id": "IMAC_06_Sep_Bolts_24x",
@@ -1739,7 +1739,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\IMAC_06_Sep_Bolts_24x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\IMAC_06_Sep_Bolts_24x.json",
-      "web_triangles": 3744
+      "web_tris": 2112
     },
     {
       "id": "VIK_01_Bottom_Deck",
@@ -1776,7 +1776,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_01_Bottom_Deck.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_01_Bottom_Deck.json",
-      "web_triangles": 156
+      "web_tris": 156
     },
     {
       "id": "VIK_02_Top_Deck",
@@ -1813,7 +1813,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_02_Top_Deck.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_02_Top_Deck.json",
-      "web_triangles": 536
+      "web_tris": 140
     },
     {
       "id": "VIK_03_Longerons",
@@ -1850,7 +1850,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_03_Longerons.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_03_Longerons.json",
-      "web_triangles": 1328
+      "web_tris": 416
     },
     {
       "id": "VIK_04_Rover_Bay",
@@ -1887,7 +1887,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_04_Rover_Bay.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_04_Rover_Bay.json",
-      "web_triangles": 60
+      "web_tris": 60
     },
     {
       "id": "VIK_MLI_Wall_PX",
@@ -1924,7 +1924,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_MLI_Wall_PX.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_MLI_Wall_PX.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "VIK_MLI_Wall_PY",
@@ -1961,7 +1961,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_MLI_Wall_PY.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_MLI_Wall_PY.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "VIK_MLI_Wall_NX",
@@ -1998,7 +1998,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_MLI_Wall_NX.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_MLI_Wall_NX.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "VIK_MLI_Cheek_NY_Left",
@@ -2035,7 +2035,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_MLI_Cheek_NY_Left.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_MLI_Cheek_NY_Left.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "VIK_MLI_Cheek_NY_Right",
@@ -2072,7 +2072,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_MLI_Cheek_NY_Right.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_MLI_Cheek_NY_Right.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "VIK_MLI_Bay_Header",
@@ -2109,7 +2109,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_MLI_Bay_Header.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_MLI_Bay_Header.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "VIK_MLI_Chamfers_4x",
@@ -2146,7 +2146,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_MLI_Chamfers_4x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_MLI_Chamfers_4x.json",
-      "web_triangles": 48
+      "web_tris": 48
     },
     {
       "id": "VIK_MLI_Central_Dome",
@@ -2183,7 +2183,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_MLI_Central_Dome.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_MLI_Central_Dome.json",
-      "web_triangles": 7620
+      "web_tris": 4520
     },
     {
       "id": "VIK_05_Tank_470L_MMH",
@@ -2222,7 +2222,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_05_Tank_470L_MMH.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_05_Tank_470L_MMH.json",
-      "web_triangles": 9580
+      "web_tris": 1848
     },
     {
       "id": "VIK_06_Tank_470L_MON3",
@@ -2261,7 +2261,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_06_Tank_470L_MON3.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_06_Tank_470L_MON3.json",
-      "web_triangles": 9468
+      "web_tris": 1848
     },
     {
       "id": "VIK_07_COPV_Helium_2x",
@@ -2298,7 +2298,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_07_COPV_Helium_2x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_07_COPV_Helium_2x.json",
-      "web_triangles": 15492
+      "web_tris": 424
     },
     {
       "id": "VIK_08_Engine_800N_PX",
@@ -2338,7 +2338,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_08_Engine_800N_PX.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_08_Engine_800N_PX.json",
-      "web_triangles": 10368
+      "web_tris": 3624
     },
     {
       "id": "VIK_08_Engine_800N_PX_Head",
@@ -2379,7 +2379,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_08_Engine_800N_PX_Head.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_08_Engine_800N_PX_Head.json",
-      "web_triangles": 3218
+      "web_tris": 1060
     },
     {
       "id": "VIK_09_Engine_800N_NX",
@@ -2419,7 +2419,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_09_Engine_800N_NX.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_09_Engine_800N_NX.json",
-      "web_triangles": 10368
+      "web_tris": 3624
     },
     {
       "id": "VIK_09_Engine_800N_NX_Head",
@@ -2460,7 +2460,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_09_Engine_800N_NX_Head.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_09_Engine_800N_NX_Head.json",
-      "web_triangles": 3218
+      "web_tris": 1060
     },
     {
       "id": "VIK_10_Engine_800N_PY",
@@ -2500,7 +2500,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_10_Engine_800N_PY.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_10_Engine_800N_PY.json",
-      "web_triangles": 10368
+      "web_tris": 3624
     },
     {
       "id": "VIK_10_Engine_800N_PY_Head",
@@ -2541,7 +2541,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_10_Engine_800N_PY_Head.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_10_Engine_800N_PY_Head.json",
-      "web_triangles": 3218
+      "web_tris": 1060
     },
     {
       "id": "VIK_11_Engine_800N_NY",
@@ -2581,7 +2581,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_11_Engine_800N_NY.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_11_Engine_800N_NY.json",
-      "web_triangles": 10368
+      "web_tris": 3624
     },
     {
       "id": "VIK_11_Engine_800N_NY_Head",
@@ -2622,7 +2622,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_11_Engine_800N_NY_Head.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_11_Engine_800N_NY_Head.json",
-      "web_triangles": 3218
+      "web_tris": 1060
     },
     {
       "id": "VIK_12_Thrusters_58N_8x",
@@ -2661,7 +2661,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_12_Thrusters_58N_8x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_12_Thrusters_58N_8x.json",
-      "web_triangles": 5840
+      "web_tris": 4032
     },
     {
       "id": "VIK_13_Thrusters_58N_Heads",
@@ -2698,7 +2698,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_13_Thrusters_58N_Heads.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_13_Thrusters_58N_Heads.json",
-      "web_triangles": 2112
+      "web_tris": 544
     },
     {
       "id": "VIK_14_Feed_Manifold",
@@ -2735,7 +2735,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_14_Feed_Manifold.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_14_Feed_Manifold.json",
-      "web_triangles": 4754
+      "web_tris": 3194
     },
     {
       "id": "VIK_15_TFCV_Block",
@@ -2772,7 +2772,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_15_TFCV_Block.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_15_TFCV_Block.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "VIK_SP_PX",
@@ -2811,7 +2811,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_SP_PX.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_SP_PX.json",
-      "web_triangles": 32
+      "web_tris": 32
     },
     {
       "id": "VIK_SP_NX",
@@ -2848,7 +2848,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_SP_NX.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_SP_NX.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "VIK_SP_PY_Stepped",
@@ -2885,7 +2885,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_SP_PY_Stepped.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_SP_PY_Stepped.json",
-      "web_triangles": 56
+      "web_tris": 56
     },
     {
       "id": "VIK_SP_Standoffs",
@@ -2922,7 +2922,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_SP_Standoffs.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_SP_Standoffs.json",
-      "web_triangles": 1824
+      "web_tris": 1248
     },
     {
       "id": "VIK_16_Avionics_OBC",
@@ -2959,7 +2959,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_16_Avionics_OBC.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_16_Avionics_OBC.json",
-      "web_triangles": 24
+      "web_tris": 24
     },
     {
       "id": "VIK_17_LiIon_Batteries",
@@ -2996,7 +2996,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_17_LiIon_Batteries.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_17_LiIon_Batteries.json",
-      "web_triangles": 24
+      "web_tris": 24
     },
     {
       "id": "VIK_18_Reaction_Wheels",
@@ -3033,7 +3033,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_18_Reaction_Wheels.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_18_Reaction_Wheels.json",
-      "web_triangles": 2000
+      "web_tris": 528
     },
     {
       "id": "VIK_19_RW_Stators",
@@ -3070,7 +3070,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_19_RW_Stators.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_19_RW_Stators.json",
-      "web_triangles": 4032
+      "web_tris": 864
     },
     {
       "id": "VIK_20a_Harness_Power_Red",
@@ -3107,7 +3107,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_20a_Harness_Power_Red.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_20a_Harness_Power_Red.json",
-      "web_triangles": 2344
+      "web_tris": 1102
     },
     {
       "id": "VIK_20b_Harness_Data_Blue",
@@ -3144,7 +3144,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_20b_Harness_Data_Blue.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_20b_Harness_Data_Blue.json",
-      "web_triangles": 2344
+      "web_tris": 1102
     },
     {
       "id": "VIK_20c_Harness_Sensor_Yellow",
@@ -3181,7 +3181,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_20c_Harness_Sensor_Yellow.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_20c_Harness_Sensor_Yellow.json",
-      "web_triangles": 3786
+      "web_tris": 634
     },
     {
       "id": "LEG_FL_01_Upper_Strut",
@@ -3218,11 +3218,11 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FL_01_Upper_Strut.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FL_01_Upper_Strut.json",
-      "web_triangles": 494
+      "web_tris": 154
     },
     {
       "id": "LEG_FL_02_Damper_Hydraulic",
-      "label": "Landing Leg FL \u2014 Hydraulic Damper Barrel",
+      "label": "Landing Leg FL \u2014 Damper Collar & Absorber Housing",
       "group": "07_Vikram_Landing_Gear",
       "color": [
         0.28,
@@ -3233,11 +3233,11 @@
       "tex_role": "",
       "accuracy": "ESTIMATED",
       "complexity": "study",
-      "description": "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.",
+      "description": "Anodized gunmetal-olive lower strut barrel enclosing the single-use crushable aluminum honeycomb energy absorber (URSC design).",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 1.557,
-      "triangles": 1004,
+      "volume_litres": 1.6,
+      "triangles": 1508,
       "explode": [
         -740,
         -740,
@@ -3245,36 +3245,36 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        -1141.7,
-        -1141.7,
-        2494.0,
-        -966.8,
-        -966.9,
-        2679.7
+        -1144.3,
+        -1144.3,
+        2488.2,
+        -961.6,
+        -961.6,
+        2691.2
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FL_02_Damper_Hydraulic.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FL_02_Damper_Hydraulic.json",
-      "web_triangles": 1004
+      "web_tris": 404
     },
     {
       "id": "LEG_FL_02b_Chrome_Piston",
-      "label": "Landing Leg FL \u2014 Chrome Hydraulic Piston Shaft",
+      "label": "Landing Leg FL \u2014 Telescoping Piston Shaft",
       "group": "07_Vikram_Landing_Gear",
       "color": [
-        0.76,
-        0.78,
-        0.82
+        0.2,
+        0.22,
+        0.25
       ],
-      "color_key": "alu_silver",
+      "color_key": "steel_dark",
       "tex_role": "",
       "accuracy": "ESTIMATED",
       "complexity": "study",
-      "description": "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.",
+      "description": "Hardened metallic telescoping shaft connecting the crushable energy absorber cleanly to the footpad ball-joint swivel.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 0.669,
-      "triangles": 772,
+      "volume_litres": 0.636,
+      "triangles": 756,
       "explode": [
         -800,
         -800,
@@ -3285,51 +3285,51 @@
         -1296.6,
         -1296.6,
         2238.9,
-        -1059.5,
-        -1059.5,
-        2566.1
+        -1060.4,
+        -1060.4,
+        2565.4
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FL_02b_Chrome_Piston.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FL_02b_Chrome_Piston.json",
-      "web_triangles": 600
+      "web_tris": 268
     },
     {
       "id": "LEG_FL_03_Coil_Spring",
-      "label": "Landing Leg FL \u2014 Helical Shock Spring & Retainer Seats",
+      "label": "Landing Leg FL \u2014 Honeycomb Cartridge & Retainer Rings",
       "group": "07_Vikram_Landing_Gear",
       "color": [
-        0.52,
-        0.56,
-        0.62
+        0.76,
+        0.78,
+        0.82
       ],
-      "color_key": "spring_steel",
+      "color_key": "alu_silver",
       "tex_role": "",
-      "accuracy": "ESTIMATED (Engineering Detail)",
+      "accuracy": "CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims)",
       "complexity": "engineering",
-      "description": "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
+      "description": "Machined retainer collars & cutaway representation of the crushable aluminum honeycomb cartridge inside Vikram's leg (real cartridge is enclosed inside the barrel).",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 0.483,
-      "triangles": 10828,
+      "volume_litres": 0.56,
+      "triangles": 2000,
       "explode": [
-        -890,
-        -890,
-        280
+        -860,
+        -860,
+        270
       ],
       "is_shell": false,
       "bbox_mm": [
-        -1238.7,
-        -1238.7,
-        2348.6,
-        -1043.1,
-        -1043.0,
-        2570.3
+        -1196.8,
+        -1196.8,
+        2398.8,
+        -1061.3,
+        -1061.3,
+        2557.3
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FL_03_Coil_Spring.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FL_03_Coil_Spring.json",
-      "web_triangles": 7172
+      "web_tris": 528
     },
     {
       "id": "LEG_FL_04_VBraces",
@@ -3366,7 +3366,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FL_04_VBraces.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FL_04_VBraces.json",
-      "web_triangles": 1080
+      "web_tris": 528
     },
     {
       "id": "LEG_FL_05_Clevis_Fasteners",
@@ -3403,7 +3403,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FL_05_Clevis_Fasteners.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FL_05_Clevis_Fasteners.json",
-      "web_triangles": 3368
+      "web_tris": 2392
     },
     {
       "id": "FP_FL_01_Drum",
@@ -3416,13 +3416,13 @@
       ],
       "color_key": "copper_footpad",
       "tex_role": "copper_footpad",
-      "accuracy": "CONFIRMED (Visual) / ESTIMATED (\u00d8330 mm)",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (\u00d8330\u00d7140 mm)",
       "complexity": "general",
-      "description": "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.",
+      "description": "Closed amber-bronze anodized aluminum crushable honeycomb drum spreading landing load across lunar regolith.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 9.703,
-      "triangles": 2012,
+      "volume_litres": 11.933,
+      "triangles": 752,
       "explode": [
         -920,
         -920,
@@ -3435,16 +3435,16 @@
         2070.0,
         -1115.0,
         -1115.1,
-        2222.0
+        2210.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\FP_FL_01_Drum.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\FP_FL_01_Drum.json",
-      "web_triangles": 2012
+      "web_tris": 266
     },
     {
       "id": "FP_FL_02_Spider_Cap",
-      "label": "Footpad FL \u2014 Steel Spider-Rib Cap & Swivel",
+      "label": "Footpad FL \u2014 Machined Top Cap & Ball-Joint Swivel",
       "group": "07_Vikram_Landing_Gear",
       "color": [
         0.2,
@@ -3453,31 +3453,31 @@
       ],
       "color_key": "steel_dark",
       "tex_role": "",
-      "accuracy": "ESTIMATED",
-      "complexity": "engineering",
-      "description": "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "complexity": "study",
+      "description": "Closed machined footpad top cover with flush radial stiffening ribs & central ball-joint swivel housing.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 0.827,
-      "triangles": 6226,
+      "volume_litres": 1.268,
+      "triangles": 7072,
       "explode": [
         -920,
         -920,
-        120
+        125
       ],
       "is_shell": false,
       "bbox_mm": [
-        -1449.0,
-        -1448.9,
-        2217.0,
-        -1111.0,
-        -1111.1,
-        2278.0
+        -1448.0,
+        -1447.9,
+        2204.0,
+        -1112.0,
+        -1112.1,
+        2279.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\FP_FL_02_Spider_Cap.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\FP_FL_02_Spider_Cap.json",
-      "web_triangles": 4312
+      "web_tris": 1696
     },
     {
       "id": "LEG_FR_01_Upper_Strut",
@@ -3514,11 +3514,11 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FR_01_Upper_Strut.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FR_01_Upper_Strut.json",
-      "web_triangles": 496
+      "web_tris": 156
     },
     {
       "id": "LEG_FR_02_Damper_Hydraulic",
-      "label": "Landing Leg FR \u2014 Hydraulic Damper Barrel",
+      "label": "Landing Leg FR \u2014 Damper Collar & Absorber Housing",
       "group": "07_Vikram_Landing_Gear",
       "color": [
         0.28,
@@ -3529,11 +3529,11 @@
       "tex_role": "",
       "accuracy": "ESTIMATED",
       "complexity": "study",
-      "description": "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.",
+      "description": "Anodized gunmetal-olive lower strut barrel enclosing the single-use crushable aluminum honeycomb energy absorber (URSC design).",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 1.557,
-      "triangles": 1004,
+      "volume_litres": 1.6,
+      "triangles": 1508,
       "explode": [
         740,
         -740,
@@ -3541,21 +3541,58 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        966.8,
-        -1141.7,
-        2494.0,
-        1141.7,
-        -966.9,
-        2679.7
+        961.6,
+        -1144.3,
+        2488.2,
+        1144.3,
+        -961.6,
+        2691.2
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FR_02_Damper_Hydraulic.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FR_02_Damper_Hydraulic.json",
-      "web_triangles": 1004
+      "web_tris": 404
     },
     {
       "id": "LEG_FR_02b_Chrome_Piston",
-      "label": "Landing Leg FR \u2014 Chrome Hydraulic Piston Shaft",
+      "label": "Landing Leg FR \u2014 Telescoping Piston Shaft",
+      "group": "07_Vikram_Landing_Gear",
+      "color": [
+        0.2,
+        0.22,
+        0.25
+      ],
+      "color_key": "steel_dark",
+      "tex_role": "",
+      "accuracy": "ESTIMATED",
+      "complexity": "study",
+      "description": "Hardened metallic telescoping shaft connecting the crushable energy absorber cleanly to the footpad ball-joint swivel.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.636,
+      "triangles": 756,
+      "explode": [
+        800,
+        -800,
+        240
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        1060.4,
+        -1296.6,
+        2238.9,
+        1296.6,
+        -1060.4,
+        2565.4
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FR_02b_Chrome_Piston.json",
+      "dep_tf": null,
+      "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FR_02b_Chrome_Piston.json",
+      "web_tris": 268
+    },
+    {
+      "id": "LEG_FR_03_Coil_Spring",
+      "label": "Landing Leg FR \u2014 Honeycomb Cartridge & Retainer Rings",
       "group": "07_Vikram_Landing_Gear",
       "color": [
         0.76,
@@ -3564,68 +3601,31 @@
       ],
       "color_key": "alu_silver",
       "tex_role": "",
-      "accuracy": "ESTIMATED",
-      "complexity": "study",
-      "description": "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.",
-      "specs": {},
-      "valid_brep": true,
-      "volume_litres": 0.669,
-      "triangles": 772,
-      "explode": [
-        800,
-        -800,
-        240
-      ],
-      "is_shell": false,
-      "bbox_mm": [
-        1059.5,
-        -1296.6,
-        2238.9,
-        1296.6,
-        -1059.5,
-        2566.1
-      ],
-      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FR_02b_Chrome_Piston.json",
-      "dep_tf": null,
-      "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FR_02b_Chrome_Piston.json",
-      "web_triangles": 600
-    },
-    {
-      "id": "LEG_FR_03_Coil_Spring",
-      "label": "Landing Leg FR \u2014 Helical Shock Spring & Retainer Seats",
-      "group": "07_Vikram_Landing_Gear",
-      "color": [
-        0.52,
-        0.56,
-        0.62
-      ],
-      "color_key": "spring_steel",
-      "tex_role": "",
-      "accuracy": "ESTIMATED (Engineering Detail)",
+      "accuracy": "CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims)",
       "complexity": "engineering",
-      "description": "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
+      "description": "Machined retainer collars & cutaway representation of the crushable aluminum honeycomb cartridge inside Vikram's leg (real cartridge is enclosed inside the barrel).",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 0.483,
-      "triangles": 10828,
+      "volume_litres": 0.56,
+      "triangles": 2000,
       "explode": [
-        890,
-        -890,
-        280
+        860,
+        -860,
+        270
       ],
       "is_shell": false,
       "bbox_mm": [
-        1043.1,
-        -1238.7,
-        2348.6,
-        1238.7,
-        -1043.0,
-        2570.3
+        1061.3,
+        -1196.8,
+        2398.8,
+        1196.8,
+        -1061.3,
+        2557.3
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FR_03_Coil_Spring.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FR_03_Coil_Spring.json",
-      "web_triangles": 7172
+      "web_tris": 528
     },
     {
       "id": "LEG_FR_04_VBraces",
@@ -3662,7 +3662,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FR_04_VBraces.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FR_04_VBraces.json",
-      "web_triangles": 1080
+      "web_tris": 528
     },
     {
       "id": "LEG_FR_05_Clevis_Fasteners",
@@ -3699,7 +3699,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_FR_05_Clevis_Fasteners.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_FR_05_Clevis_Fasteners.json",
-      "web_triangles": 3368
+      "web_tris": 2392
     },
     {
       "id": "FP_FR_01_Drum",
@@ -3712,13 +3712,13 @@
       ],
       "color_key": "copper_footpad",
       "tex_role": "copper_footpad",
-      "accuracy": "CONFIRMED (Visual) / ESTIMATED (\u00d8330 mm)",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (\u00d8330\u00d7140 mm)",
       "complexity": "general",
-      "description": "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.",
+      "description": "Closed amber-bronze anodized aluminum crushable honeycomb drum spreading landing load across lunar regolith.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 9.703,
-      "triangles": 2012,
+      "volume_litres": 11.933,
+      "triangles": 752,
       "explode": [
         920,
         -920,
@@ -3731,16 +3731,16 @@
         2070.0,
         1445.0,
         -1115.1,
-        2222.0
+        2210.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\FP_FR_01_Drum.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\FP_FR_01_Drum.json",
-      "web_triangles": 2012
+      "web_tris": 266
     },
     {
       "id": "FP_FR_02_Spider_Cap",
-      "label": "Footpad FR \u2014 Steel Spider-Rib Cap & Swivel",
+      "label": "Footpad FR \u2014 Machined Top Cap & Ball-Joint Swivel",
       "group": "07_Vikram_Landing_Gear",
       "color": [
         0.2,
@@ -3749,31 +3749,31 @@
       ],
       "color_key": "steel_dark",
       "tex_role": "",
-      "accuracy": "ESTIMATED",
-      "complexity": "engineering",
-      "description": "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "complexity": "study",
+      "description": "Closed machined footpad top cover with flush radial stiffening ribs & central ball-joint swivel housing.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 0.827,
-      "triangles": 6226,
+      "volume_litres": 1.268,
+      "triangles": 7072,
       "explode": [
         920,
         -920,
-        120
+        125
       ],
       "is_shell": false,
       "bbox_mm": [
-        1111.0,
-        -1448.9,
-        2217.0,
-        1449.0,
-        -1111.1,
-        2278.0
+        1112.0,
+        -1447.9,
+        2204.0,
+        1448.0,
+        -1112.1,
+        2279.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\FP_FR_02_Spider_Cap.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\FP_FR_02_Spider_Cap.json",
-      "web_triangles": 4312
+      "web_tris": 1696
     },
     {
       "id": "LEG_RL_01_Upper_Strut",
@@ -3810,11 +3810,11 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RL_01_Upper_Strut.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RL_01_Upper_Strut.json",
-      "web_triangles": 494
+      "web_tris": 154
     },
     {
       "id": "LEG_RL_02_Damper_Hydraulic",
-      "label": "Landing Leg RL \u2014 Hydraulic Damper Barrel",
+      "label": "Landing Leg RL \u2014 Damper Collar & Absorber Housing",
       "group": "07_Vikram_Landing_Gear",
       "color": [
         0.28,
@@ -3825,11 +3825,11 @@
       "tex_role": "",
       "accuracy": "ESTIMATED",
       "complexity": "study",
-      "description": "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.",
+      "description": "Anodized gunmetal-olive lower strut barrel enclosing the single-use crushable aluminum honeycomb energy absorber (URSC design).",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 1.557,
-      "triangles": 1004,
+      "volume_litres": 1.6,
+      "triangles": 1508,
       "explode": [
         -740,
         740,
@@ -3837,36 +3837,36 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        -1141.7,
-        966.9,
-        2494.0,
-        -966.8,
-        1141.7,
-        2679.7
+        -1144.3,
+        961.6,
+        2488.2,
+        -961.6,
+        1144.3,
+        2691.2
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RL_02_Damper_Hydraulic.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RL_02_Damper_Hydraulic.json",
-      "web_triangles": 1004
+      "web_tris": 404
     },
     {
       "id": "LEG_RL_02b_Chrome_Piston",
-      "label": "Landing Leg RL \u2014 Chrome Hydraulic Piston Shaft",
+      "label": "Landing Leg RL \u2014 Telescoping Piston Shaft",
       "group": "07_Vikram_Landing_Gear",
       "color": [
-        0.76,
-        0.78,
-        0.82
+        0.2,
+        0.22,
+        0.25
       ],
-      "color_key": "alu_silver",
+      "color_key": "steel_dark",
       "tex_role": "",
       "accuracy": "ESTIMATED",
       "complexity": "study",
-      "description": "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.",
+      "description": "Hardened metallic telescoping shaft connecting the crushable energy absorber cleanly to the footpad ball-joint swivel.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 0.669,
-      "triangles": 772,
+      "volume_litres": 0.636,
+      "triangles": 756,
       "explode": [
         -800,
         800,
@@ -3875,53 +3875,53 @@
       "is_shell": false,
       "bbox_mm": [
         -1296.6,
-        1059.5,
+        1060.4,
         2238.9,
-        -1059.5,
+        -1060.4,
         1296.6,
-        2566.1
+        2565.4
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RL_02b_Chrome_Piston.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RL_02b_Chrome_Piston.json",
-      "web_triangles": 600
+      "web_tris": 268
     },
     {
       "id": "LEG_RL_03_Coil_Spring",
-      "label": "Landing Leg RL \u2014 Helical Shock Spring & Retainer Seats",
+      "label": "Landing Leg RL \u2014 Honeycomb Cartridge & Retainer Rings",
       "group": "07_Vikram_Landing_Gear",
       "color": [
-        0.52,
-        0.56,
-        0.62
+        0.76,
+        0.78,
+        0.82
       ],
-      "color_key": "spring_steel",
+      "color_key": "alu_silver",
       "tex_role": "",
-      "accuracy": "ESTIMATED (Engineering Detail)",
+      "accuracy": "CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims)",
       "complexity": "engineering",
-      "description": "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
+      "description": "Machined retainer collars & cutaway representation of the crushable aluminum honeycomb cartridge inside Vikram's leg (real cartridge is enclosed inside the barrel).",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 0.483,
-      "triangles": 10828,
+      "volume_litres": 0.56,
+      "triangles": 2000,
       "explode": [
-        -890,
-        890,
-        280
+        -860,
+        860,
+        270
       ],
       "is_shell": false,
       "bbox_mm": [
-        -1238.7,
-        1043.0,
-        2348.6,
-        -1043.1,
-        1238.7,
-        2570.3
+        -1196.8,
+        1061.3,
+        2398.8,
+        -1061.3,
+        1196.8,
+        2557.3
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RL_03_Coil_Spring.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RL_03_Coil_Spring.json",
-      "web_triangles": 7172
+      "web_tris": 528
     },
     {
       "id": "LEG_RL_04_VBraces",
@@ -3958,7 +3958,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RL_04_VBraces.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RL_04_VBraces.json",
-      "web_triangles": 1080
+      "web_tris": 528
     },
     {
       "id": "LEG_RL_05_Clevis_Fasteners",
@@ -3995,7 +3995,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RL_05_Clevis_Fasteners.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RL_05_Clevis_Fasteners.json",
-      "web_triangles": 3368
+      "web_tris": 2392
     },
     {
       "id": "FP_RL_01_Drum",
@@ -4008,13 +4008,13 @@
       ],
       "color_key": "copper_footpad",
       "tex_role": "copper_footpad",
-      "accuracy": "CONFIRMED (Visual) / ESTIMATED (\u00d8330 mm)",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (\u00d8330\u00d7140 mm)",
       "complexity": "general",
-      "description": "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.",
+      "description": "Closed amber-bronze anodized aluminum crushable honeycomb drum spreading landing load across lunar regolith.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 9.703,
-      "triangles": 2012,
+      "volume_litres": 11.933,
+      "triangles": 752,
       "explode": [
         -920,
         920,
@@ -4027,16 +4027,16 @@
         2070.0,
         -1115.0,
         1444.9,
-        2222.0
+        2210.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\FP_RL_01_Drum.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\FP_RL_01_Drum.json",
-      "web_triangles": 2012
+      "web_tris": 266
     },
     {
       "id": "FP_RL_02_Spider_Cap",
-      "label": "Footpad RL \u2014 Steel Spider-Rib Cap & Swivel",
+      "label": "Footpad RL \u2014 Machined Top Cap & Ball-Joint Swivel",
       "group": "07_Vikram_Landing_Gear",
       "color": [
         0.2,
@@ -4045,31 +4045,31 @@
       ],
       "color_key": "steel_dark",
       "tex_role": "",
-      "accuracy": "ESTIMATED",
-      "complexity": "engineering",
-      "description": "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "complexity": "study",
+      "description": "Closed machined footpad top cover with flush radial stiffening ribs & central ball-joint swivel housing.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 0.827,
-      "triangles": 6226,
+      "volume_litres": 1.268,
+      "triangles": 7072,
       "explode": [
         -920,
         920,
-        120
+        125
       ],
       "is_shell": false,
       "bbox_mm": [
-        -1449.0,
-        1111.1,
-        2217.0,
-        -1111.0,
-        1448.9,
-        2278.0
+        -1448.0,
+        1112.1,
+        2204.0,
+        -1112.0,
+        1447.9,
+        2279.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\FP_RL_02_Spider_Cap.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\FP_RL_02_Spider_Cap.json",
-      "web_triangles": 4312
+      "web_tris": 1696
     },
     {
       "id": "LEG_RR_01_Upper_Strut",
@@ -4106,11 +4106,11 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RR_01_Upper_Strut.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RR_01_Upper_Strut.json",
-      "web_triangles": 496
+      "web_tris": 156
     },
     {
       "id": "LEG_RR_02_Damper_Hydraulic",
-      "label": "Landing Leg RR \u2014 Hydraulic Damper Barrel",
+      "label": "Landing Leg RR \u2014 Damper Collar & Absorber Housing",
       "group": "07_Vikram_Landing_Gear",
       "color": [
         0.28,
@@ -4121,11 +4121,11 @@
       "tex_role": "",
       "accuracy": "ESTIMATED",
       "complexity": "study",
-      "description": "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.",
+      "description": "Anodized gunmetal-olive lower strut barrel enclosing the single-use crushable aluminum honeycomb energy absorber (URSC design).",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 1.557,
-      "triangles": 1004,
+      "volume_litres": 1.6,
+      "triangles": 1508,
       "explode": [
         740,
         740,
@@ -4133,21 +4133,58 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        966.8,
-        966.9,
-        2494.0,
-        1141.7,
-        1141.7,
-        2679.7
+        961.6,
+        961.6,
+        2488.2,
+        1144.3,
+        1144.3,
+        2691.2
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RR_02_Damper_Hydraulic.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RR_02_Damper_Hydraulic.json",
-      "web_triangles": 1004
+      "web_tris": 404
     },
     {
       "id": "LEG_RR_02b_Chrome_Piston",
-      "label": "Landing Leg RR \u2014 Chrome Hydraulic Piston Shaft",
+      "label": "Landing Leg RR \u2014 Telescoping Piston Shaft",
+      "group": "07_Vikram_Landing_Gear",
+      "color": [
+        0.2,
+        0.22,
+        0.25
+      ],
+      "color_key": "steel_dark",
+      "tex_role": "",
+      "accuracy": "ESTIMATED",
+      "complexity": "study",
+      "description": "Hardened metallic telescoping shaft connecting the crushable energy absorber cleanly to the footpad ball-joint swivel.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.636,
+      "triangles": 756,
+      "explode": [
+        800,
+        800,
+        240
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        1060.4,
+        1060.4,
+        2238.9,
+        1296.6,
+        1296.6,
+        2565.4
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RR_02b_Chrome_Piston.json",
+      "dep_tf": null,
+      "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RR_02b_Chrome_Piston.json",
+      "web_tris": 268
+    },
+    {
+      "id": "LEG_RR_03_Coil_Spring",
+      "label": "Landing Leg RR \u2014 Honeycomb Cartridge & Retainer Rings",
       "group": "07_Vikram_Landing_Gear",
       "color": [
         0.76,
@@ -4156,68 +4193,31 @@
       ],
       "color_key": "alu_silver",
       "tex_role": "",
-      "accuracy": "ESTIMATED",
-      "complexity": "study",
-      "description": "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.",
-      "specs": {},
-      "valid_brep": true,
-      "volume_litres": 0.669,
-      "triangles": 772,
-      "explode": [
-        800,
-        800,
-        240
-      ],
-      "is_shell": false,
-      "bbox_mm": [
-        1059.5,
-        1059.5,
-        2238.9,
-        1296.6,
-        1296.6,
-        2566.1
-      ],
-      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RR_02b_Chrome_Piston.json",
-      "dep_tf": null,
-      "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RR_02b_Chrome_Piston.json",
-      "web_triangles": 600
-    },
-    {
-      "id": "LEG_RR_03_Coil_Spring",
-      "label": "Landing Leg RR \u2014 Helical Shock Spring & Retainer Seats",
-      "group": "07_Vikram_Landing_Gear",
-      "color": [
-        0.52,
-        0.56,
-        0.62
-      ],
-      "color_key": "spring_steel",
-      "tex_role": "",
-      "accuracy": "ESTIMATED (Engineering Detail)",
+      "accuracy": "CONFIRMED (Honeycomb Type, URSC) / ESTIMATED (External Sleeve Dims)",
       "complexity": "engineering",
-      "description": "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
+      "description": "Machined retainer collars & cutaway representation of the crushable aluminum honeycomb cartridge inside Vikram's leg (real cartridge is enclosed inside the barrel).",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 0.483,
-      "triangles": 10828,
+      "volume_litres": 0.56,
+      "triangles": 2000,
       "explode": [
-        890,
-        890,
-        280
+        860,
+        860,
+        270
       ],
       "is_shell": false,
       "bbox_mm": [
-        1043.1,
-        1043.0,
-        2348.6,
-        1238.7,
-        1238.7,
-        2570.3
+        1061.3,
+        1061.3,
+        2398.8,
+        1196.8,
+        1196.8,
+        2557.3
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RR_03_Coil_Spring.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RR_03_Coil_Spring.json",
-      "web_triangles": 7172
+      "web_tris": 528
     },
     {
       "id": "LEG_RR_04_VBraces",
@@ -4254,7 +4254,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RR_04_VBraces.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RR_04_VBraces.json",
-      "web_triangles": 1080
+      "web_tris": 528
     },
     {
       "id": "LEG_RR_05_Clevis_Fasteners",
@@ -4291,7 +4291,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\LEG_RR_05_Clevis_Fasteners.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\LEG_RR_05_Clevis_Fasteners.json",
-      "web_triangles": 3368
+      "web_tris": 2392
     },
     {
       "id": "FP_RR_01_Drum",
@@ -4304,13 +4304,13 @@
       ],
       "color_key": "copper_footpad",
       "tex_role": "copper_footpad",
-      "accuracy": "CONFIRMED (Visual) / ESTIMATED (\u00d8330 mm)",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (\u00d8330\u00d7140 mm)",
       "complexity": "general",
-      "description": "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.",
+      "description": "Closed amber-bronze anodized aluminum crushable honeycomb drum spreading landing load across lunar regolith.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 9.703,
-      "triangles": 2012,
+      "volume_litres": 11.933,
+      "triangles": 752,
       "explode": [
         920,
         920,
@@ -4323,16 +4323,16 @@
         2070.0,
         1445.0,
         1444.9,
-        2222.0
+        2210.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\FP_RR_01_Drum.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\FP_RR_01_Drum.json",
-      "web_triangles": 2012
+      "web_tris": 266
     },
     {
       "id": "FP_RR_02_Spider_Cap",
-      "label": "Footpad RR \u2014 Steel Spider-Rib Cap & Swivel",
+      "label": "Footpad RR \u2014 Machined Top Cap & Ball-Joint Swivel",
       "group": "07_Vikram_Landing_Gear",
       "color": [
         0.2,
@@ -4341,31 +4341,31 @@
       ],
       "color_key": "steel_dark",
       "tex_role": "",
-      "accuracy": "ESTIMATED",
-      "complexity": "engineering",
-      "description": "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "complexity": "study",
+      "description": "Closed machined footpad top cover with flush radial stiffening ribs & central ball-joint swivel housing.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 0.827,
-      "triangles": 6226,
+      "volume_litres": 1.268,
+      "triangles": 7072,
       "explode": [
         920,
         920,
-        120
+        125
       ],
       "is_shell": false,
       "bbox_mm": [
-        1111.0,
-        1111.1,
-        2217.0,
-        1449.0,
-        1448.9,
-        2278.0
+        1112.0,
+        1112.1,
+        2204.0,
+        1448.0,
+        1447.9,
+        2279.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\FP_RR_02_Spider_Cap.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\FP_RR_02_Spider_Cap.json",
-      "web_triangles": 4312
+      "web_tris": 1696
     },
     {
       "id": "SENS_01_Tripod_Mast",
@@ -4380,7 +4380,7 @@
       "tex_role": "",
       "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
       "complexity": "general",
-      "description": "Elevated triangular mast supporting 3 omni TTC antennas and NASA's LRA.",
+      "description": "Elevated triangular mast supporting 3 vertical omni S-Band/TTC radome antennas.",
       "specs": {},
       "valid_brep": true,
       "volume_litres": 2.24,
@@ -4402,7 +4402,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\SENS_01_Tripod_Mast.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\SENS_01_Tripod_Mast.json",
-      "web_triangles": 700
+      "web_tris": 394
     },
     {
       "id": "SENS_02_Omni_Antennas_3x",
@@ -4439,7 +4439,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\SENS_02_Omni_Antennas_3x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\SENS_02_Omni_Antennas_3x.json",
-      "web_triangles": 996
+      "web_tris": 312
     },
     {
       "id": "SENS_03_MGA_Dishes_3x",
@@ -4476,7 +4476,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\SENS_03_MGA_Dishes_3x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\SENS_03_MGA_Dishes_3x.json",
-      "web_triangles": 3986
+      "web_tris": 3146
     },
     {
       "id": "SENS_04_LDV",
@@ -4513,7 +4513,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\SENS_04_LDV.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\SENS_04_LDV.json",
-      "web_triangles": 28
+      "web_tris": 28
     },
     {
       "id": "SENS_05_LASA",
@@ -4550,7 +4550,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\SENS_05_LASA.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\SENS_05_LASA.json",
-      "web_triangles": 284
+      "web_tris": 76
     },
     {
       "id": "SENS_06_KaRA",
@@ -4587,7 +4587,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\SENS_06_KaRA.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\SENS_06_KaRA.json",
-      "web_triangles": 28
+      "web_tris": 28
     },
     {
       "id": "SENS_07_LHDAC_Cameras",
@@ -4624,7 +4624,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\SENS_07_LHDAC_Cameras.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\SENS_07_LHDAC_Cameras.json",
-      "web_triangles": 1036
+      "web_tris": 244
     },
     {
       "id": "SENS_08_LHVC_Star_Sensors",
@@ -4661,7 +4661,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\SENS_08_LHVC_Star_Sensors.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\SENS_08_LHVC_Star_Sensors.json",
-      "web_triangles": 3268
+      "web_tris": 564
     },
     {
       "id": "PAY_01_RAMBHA_LP",
@@ -4701,7 +4701,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PAY_01_RAMBHA_LP.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PAY_01_RAMBHA_LP.json",
-      "web_triangles": 4494
+      "web_tris": 770
     },
     {
       "id": "PAY_02_ChaSTE",
@@ -4741,7 +4741,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PAY_02_ChaSTE.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PAY_02_ChaSTE.json",
-      "web_triangles": 1606
+      "web_tris": 780
     },
     {
       "id": "PAY_03_ILSA",
@@ -4778,11 +4778,11 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PAY_03_ILSA.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PAY_03_ILSA.json",
-      "web_triangles": 1020
+      "web_tris": 228
     },
     {
       "id": "PAY_04_NASA_LRA",
-      "label": "NASA Laser Retroreflector Array (LRA)",
+      "label": "NASA Laser Retroreflector Array (LRA Base Dome)",
       "group": "08_Vikram_Sensors_Payloads",
       "color": [
         0.98,
@@ -4791,34 +4791,77 @@
       ],
       "color_key": "gold_bright",
       "tex_role": "",
-      "accuracy": "CONFIRMED (51.1\u00d716.5 mm, 8 corner-cubes, NASA GSFC)",
+      "accuracy": "CONFIRMED (51.1\u00d716.5 mm, top deck, NASA GSFC) / ESTIMATED (Corner XY)",
       "complexity": "study",
-      "description": "Passive NASA gold hemispherical dome housing eight 1.27 cm corner-cube prisms for decades of laser ranging.",
+      "description": "Passive NASA 'Oreo-sized' gold-anodized hemispherical mount (~20 g) mounted on Vikram's top deck corner facing upward (>30\u00b0 elevation) for lunar laser ranging.",
       "specs": {
         "Diameter": "51.1 mm",
-        "Height": "16.5 mm"
+        "Height": "16.5 mm",
+        "Mass": "~20 g",
+        "Position": "Top deck corner (est. XY)"
       },
       "valid_brep": true,
-      "volume_litres": 0.037,
-      "triangles": 4228,
+      "volume_litres": 0.022,
+      "triangles": 3958,
       "explode": [
-        160,
-        -340,
-        2060
+        520,
+        -520,
+        1480
       ],
       "is_shell": false,
       "bbox_mm": [
-        100.0,
-        -644.0,
-        4620.0,
-        152.0,
-        -592.0,
-        4646.0
+        490.0,
+        -550.0,
+        4088.0,
+        550.0,
+        -490.0,
+        4104.5
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PAY_04_NASA_LRA.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PAY_04_NASA_LRA.json",
-      "web_triangles": 4162
+      "web_tris": 1672
+    },
+    {
+      "id": "PAY_04b_LRA_Prisms_8x",
+      "label": "NASA LRA \u2014 8\u00d7 Quartz Corner-Cube Prisms",
+      "group": "08_Vikram_Sensors_Payloads",
+      "color": [
+        0.68,
+        0.84,
+        0.96
+      ],
+      "color_key": "lra_mirror",
+      "tex_role": "",
+      "accuracy": "CONFIRMED (8 \u00d7 \u00d812.7 mm quartz prisms, NASA GSFC)",
+      "complexity": "study",
+      "description": "Eight precision fused-silica corner-cube retroreflectors arranged around the dome hemisphere to bounce orbiter laser pulses straight back to their source.",
+      "specs": {
+        "Count": "8 prisms",
+        "Aperture": "12.7 mm each",
+        "Useful Angle": "\u00b120\u00b0/prism"
+      },
+      "valid_brep": true,
+      "volume_litres": 0.004,
+      "triangles": 896,
+      "explode": [
+        520,
+        -520,
+        1560
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        502.7,
+        -538.1,
+        4093.4,
+        538.4,
+        -501.9,
+        4105.4
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PAY_04b_LRA_Prisms_8x.json",
+      "dep_tf": null,
+      "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PAY_04b_LRA_Prisms_8x.json",
+      "web_tris": 1600
     },
     {
       "id": "RAMP_01_Seg1_Inner",
@@ -4855,7 +4898,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\RAMP_01_Seg1_Inner.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\RAMP_01_Seg1_Inner.json",
-      "web_triangles": 100
+      "web_tris": 100
     },
     {
       "id": "RAMP_02_Seg2_Outer_Door",
@@ -4892,7 +4935,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\RAMP_02_Seg2_Outer_Door.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\RAMP_02_Seg2_Outer_Door.json",
-      "web_triangles": 80
+      "web_tris": 80
     },
     {
       "id": "PRAG_01_Chassis_Payloads",
@@ -4932,7 +4975,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PRAG_01_Chassis_Payloads.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PRAG_01_Chassis_Payloads.json",
-      "web_triangles": 462
+      "web_tris": 204
     },
     {
       "id": "PRAG_02_Solar_Panel_50W",
@@ -4971,7 +5014,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PRAG_02_Solar_Panel_50W.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PRAG_02_Solar_Panel_50W.json",
-      "web_triangles": 12
+      "web_tris": 12
     },
     {
       "id": "PRAG_03_Rocker_Bogie",
@@ -5008,7 +5051,7 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PRAG_03_Rocker_Bogie.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PRAG_03_Rocker_Bogie.json",
-      "web_triangles": 1692
+      "web_tris": 3256
     },
     {
       "id": "PRAG_04_Wheels_6x",
@@ -5047,8 +5090,8 @@
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PRAG_04_Wheels_6x.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PRAG_04_Wheels_6x.json",
-      "web_triangles": 7968
+      "web_tris": 5160
     }
   ],
-  "web_total_triangles": 345626
+  "web_total_triangles": 122112
 }

@@ -4,7 +4,7 @@
 export const UI_STRINGS = {
   en: {
     title: "Vikram, Pragyan & Propulsion Module — 3D Study System",
-    subtitle: "FreeCAD 26.3 B-Rep · 134 Separated Parts · Open Source",
+    subtitle: "FreeCAD 26.3 B-Rep · 135 Separated Parts · Open Source",
     tabExplore: "3D Explorer",
     tabAnimate: "Mission Animations",
     tabSim: "Moon Landing Simulator",
@@ -94,7 +94,7 @@ export const UI_STRINGS = {
   },
   hi: {
     title: "विक्रम, प्रज्ञान और प्रोपल्शन मॉड्यूल — 3D अध्ययन प्रणाली",
-    subtitle: "FreeCAD 26.3 B-Rep · 134 अलग हिस्से · ओपन सोर्स",
+    subtitle: "FreeCAD 26.3 B-Rep · 135 अलग हिस्से · ओपन सोर्स",
     tabExplore: "3D एक्सप्लोरर",
     tabAnimate: "मिशन एनीमेशन",
     tabSim: "मून लैंडिंग सिम्युलेटर",
@@ -184,7 +184,7 @@ export const UI_STRINGS = {
   },
   bn: {
     title: "বিক্রম, প্রজ্ঞান ও প্রপালশন মডিউল — 3D অধ্যয়ন ব্যবস্থা",
-    subtitle: "FreeCAD 26.3 B-Rep · ১৩৪টি আলাদা অংশ · ওপেন সোর্স",
+    subtitle: "FreeCAD 26.3 B-Rep · ১৩৫টি আলাদা অংশ · ওপেন সোর্স",
     tabExplore: "3D এক্সপ্লোরার",
     tabAnimate: "মিশন অ্যানিমেশন",
     tabSim: "চাঁদে অবতরণ সিমুলেটর",
