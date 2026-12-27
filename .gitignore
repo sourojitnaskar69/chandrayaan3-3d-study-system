@@ -1,0 +1,31 @@
+# Secrets & environment variables — NEVER commit API keys!
+.env
+.env.*
+*.local
+.dev.vars
+
+# Dependencies & builds
+node_modules/
+dist/
+.wrangler/
+.vercel/
+
+# OS / Python / FreeCAD backups
+__pycache__/
+*.pyc
+*.FCStd1
+*.FCBak
+.DS_Store
+Thumbs.db
+
+# Redundant intermediate CAD dumps (keep final .FCStd, .step, web GLB, scripts & textures)
+cad/final_meshes/
+cad/web_meshes/
+cad/stage2_meshes/
+cad/stage3_meshes/
+cad/stl/
+cad/glb/
+cad/step/Chandrayaan3_Stage2_Core.step
+cad/step/Chandrayaan3_Full_Stack.step
+cad/freecad/Chandrayaan3_Stage2_Core.FCStd
+cad/freecad/Chandrayaan3_Full_Stack.FCStd

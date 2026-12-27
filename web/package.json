@@ -1,0 +1,18 @@
+{
+  "name": "chandrayaan3-3d-study-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free, open-source, trilingual (EN/HI/BN) interactive 3D CAD study system for ISRO's Chandrayaan-3 Vikram Lander, Pragyan Rover, and Propulsion Module.",
+  "scripts": {
+    "dev": "vite --port 5173 --host",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --host"
+  },
+  "dependencies": {
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

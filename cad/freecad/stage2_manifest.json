@@ -1,0 +1,2027 @@
+{
+  "stage": 2,
+  "parts_count": 59,
+  "all_valid_brep": true,
+  "total_triangles": 686910,
+  "parts": [
+    {
+      "id": "LVA_01_Lower_White_Ring",
+      "label": "LVA Lower White Test Flange Ring",
+      "group": "01_LVA_Adapter",
+      "color": [
+        0.91,
+        0.92,
+        0.94
+      ],
+      "color_key": "white_ring",
+      "accuracy": "ESTIMATED",
+      "description": "White machined lower mounting flange ring holding the LVM3 payload adapter on the launch/clean-room stand.",
+      "specs": {
+        "Outer \u00d8": "1330 mm",
+        "Height": "108 mm"
+      },
+      "valid_brep": true,
+      "volume_litres": 33.595,
+      "triangles": 2016,
+      "explode": [
+        0,
+        0,
+        -520
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -665.0,
+        -664.8,
+        0.0,
+        665.0,
+        664.8,
+        108.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_01_Lower_White_Ring.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_01_Lower_White_Ring.preview.json"
+    },
+    {
+      "id": "LVA_02_Copper_Ribbed_Barrel",
+      "label": "LVA Copper-Anodized Ribbed Cylinder",
+      "group": "01_LVA_Adapter",
+      "color": [
+        0.64,
+        0.31,
+        0.11
+      ],
+      "color_key": "copper_lva",
+      "accuracy": "ESTIMATED",
+      "description": "Distinctive copper-brown LVM3 payload adapter cylinder transferring launch loads into the Propulsion Module base.",
+      "specs": {
+        "Base \u00d8": "1184 mm",
+        "Top \u00d8": "1130 mm"
+      },
+      "valid_brep": true,
+      "volume_litres": 28.398,
+      "triangles": 1764,
+      "explode": [
+        0,
+        0,
+        -340
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -592.0,
+        -591.8,
+        108.0,
+        592.0,
+        591.8,
+        470.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_02_Copper_Ribbed_Barrel.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_02_Copper_Ribbed_Barrel.preview.json"
+    },
+    {
+      "id": "LVA_03_Vertical_Stiffening_Ribs",
+      "label": "LVA 18\u00d7 Vertical Stiffening Ribs",
+      "group": "01_LVA_Adapter",
+      "color": [
+        0.64,
+        0.31,
+        0.11
+      ],
+      "color_key": "copper_lva",
+      "accuracy": "ESTIMATED",
+      "description": "18 external axial stiffening ribs around the copper payload adapter.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 2.385,
+      "triangles": 216,
+      "explode": [
+        0,
+        0,
+        -300
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -594.0,
+        -586.2,
+        120.0,
+        594.0,
+        586.2,
+        458.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_03_Vertical_Stiffening_Ribs.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_03_Vertical_Stiffening_Ribs.preview.json"
+    },
+    {
+      "id": "LVA_04_Upper_Clampband_Flange",
+      "label": "LVA Upper Clampband Ring",
+      "group": "01_LVA_Adapter",
+      "color": [
+        0.91,
+        0.92,
+        0.94
+      ],
+      "color_key": "white_ring",
+      "accuracy": "ESTIMATED",
+      "description": "Upper separation flange connecting LVA to Propulsion Module lower deck.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 11.966,
+      "triangles": 1008,
+      "explode": [
+        0,
+        0,
+        -210
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -602.0,
+        -601.8,
+        470.0,
+        602.0,
+        601.8,
+        520.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_04_Upper_Clampband_Flange.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_04_Upper_Clampband_Flange.preview.json"
+    },
+    {
+      "id": "LVA_05_Lower_Bolt_Ring_24x",
+      "label": "LVA Lower Flange Hex Bolts & Washers (24\u00d7)",
+      "group": "01_LVA_Adapter",
+      "color": [
+        0.58,
+        0.61,
+        0.66
+      ],
+      "color_key": "steel_bolt",
+      "accuracy": "ESTIMATED",
+      "description": "24 representative aerospace hex bolts & washers securing LVA lower clamp flange.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.159,
+      "triangles": 10944,
+      "explode": [
+        0,
+        0,
+        -560
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -656.0,
+        -656.0,
+        26.0,
+        656.0,
+        656.0,
+        42.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_05_Lower_Bolt_Ring_24x.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_05_Lower_Bolt_Ring_24x.preview.json"
+    },
+    {
+      "id": "LVA_06_Upper_Bolt_Ring_24x",
+      "label": "LVA Upper Clamp Hex Bolts & Nuts (24\u00d7)",
+      "group": "01_LVA_Adapter",
+      "color": [
+        0.58,
+        0.61,
+        0.66
+      ],
+      "color_key": "steel_bolt",
+      "accuracy": "ESTIMATED",
+      "description": "24 radial hex fasteners joining LVA upper flange to PM separation interface.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.069,
+      "triangles": 480,
+      "explode": [
+        0,
+        0,
+        -180
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -615.0,
+        -615.0,
+        485.8,
+        615.0,
+        615.0,
+        504.2
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_06_Upper_Bolt_Ring_24x.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_06_Upper_Bolt_Ring_24x.preview.json"
+    },
+    {
+      "id": "LVA_07_Umbilical_Harness",
+      "label": "LVA Black Braided Umbilical Cable Loop",
+      "group": "01_LVA_Adapter",
+      "color": [
+        0.1,
+        0.1,
+        0.12
+      ],
+      "color_key": "harness_blk",
+      "accuracy": "ESTIMATED",
+      "description": "Umbilical power/telemetry loop visible in clean-room photos (im_clean_02).",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.424,
+      "triangles": 23668,
+      "explode": [
+        -280,
+        -160,
+        -320
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -728.5,
+        -334.0,
+        31.0,
+        -548.6,
+        -110.9,
+        571.1
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_07_Umbilical_Harness.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\LVA_07_Umbilical_Harness.preview.json"
+    },
+    {
+      "id": "PM_01_Bottom_Deck",
+      "label": "PM Bottom Honeycomb Structural Deck",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.82,
+        0.84,
+        0.87
+      ],
+      "color_key": "honeycomb_deck",
+      "accuracy": "ESTIMATED",
+      "description": "Lower aluminum-honeycomb load-bearing deck of modified I-3K Propulsion Module bus.",
+      "specs": {
+        "Size": "1700 \u00d7 1700 \u00d7 32 mm"
+      },
+      "valid_brep": true,
+      "volume_litres": 92.48,
+      "triangles": 12,
+      "explode": [
+        0,
+        0,
+        -200
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -850.0,
+        -850.0,
+        520.0,
+        850.0,
+        850.0,
+        552.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_01_Bottom_Deck.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_01_Bottom_Deck.preview.json"
+    },
+    {
+      "id": "PM_02_Top_Deck",
+      "label": "PM Top Honeycomb Deck (IMAC Cutout)",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.82,
+        0.84,
+        0.87
+      ],
+      "color_key": "honeycomb_deck",
+      "accuracy": "ESTIMATED",
+      "description": "Upper structural deck with real circular aperture supporting the Intermodular Adapter Cone (IMAC).",
+      "specs": {
+        "Size": "1700 \u00d7 1700 \u00d7 32 mm",
+        "Aperture": "\u00d81036 mm"
+      },
+      "valid_brep": true,
+      "volume_litres": 65.505,
+      "triangles": 520,
+      "explode": [
+        0,
+        0,
+        180
+      ],
+      "is_shell": true,
+      "bbox_mm": [
+        -850.0,
+        -850.0,
+        1568.0,
+        850.0,
+        850.0,
+        1600.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_02_Top_Deck.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_02_Top_Deck.preview.json"
+    },
+    {
+      "id": "PM_03_Corner_Longerons",
+      "label": "PM 4\u00d7 Aluminum Corner Longerons",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.76,
+        0.78,
+        0.82
+      ],
+      "color_key": "alu_silver",
+      "accuracy": "ESTIMATED",
+      "description": "Primary vertical load-carrying corner pillars of the modified I-3K Propulsion Module.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 16.646,
+      "triangles": 48,
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -846.0,
+        -846.0,
+        552.0,
+        846.0,
+        846.0,
+        1568.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_03_Corner_Longerons.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_03_Corner_Longerons.preview.json"
+    },
+    {
+      "id": "PM_04_Central_Thrust_Cylinder",
+      "label": "PM Central Thrust Cylinder",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.76,
+        0.78,
+        0.82
+      ],
+      "color_key": "alu_silver",
+      "accuracy": "ESTIMATED",
+      "description": "Internal central structural cylinder transferring 440 N LAM & IMAC launch loads cleanly.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 63.058,
+      "triangles": 1008,
+      "explode": [
+        0,
+        0,
+        40
+      ],
+      "is_shell": true,
+      "bbox_mm": [
+        -460.0,
+        -459.9,
+        552.0,
+        460.0,
+        459.9,
+        1568.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_04_Central_Thrust_Cylinder.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_04_Central_Thrust_Cylinder.preview.json"
+    },
+    {
+      "id": "PM_05_Tank_780L_MMH",
+      "label": "PM 780 L Titanium Fuel Tank (MMH)",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.72,
+        0.7,
+        0.66
+      ],
+      "color_key": "titanium",
+      "accuracy": "CONFIRMED (Vol 780 L) / ESTIMATED (Shape)",
+      "description": "One of two 780-litre Titanium-alloy propellant tanks confirmed by ISRO/LPSC carrying 1,696.39 kg total MMH + MON-3 propellant for orbit-raising and lunar insertion.",
+      "specs": {
+        "Volume": "780 L (CONFIRMED, LPSC)",
+        "Propellant": "MMH / MON-3",
+        "Material": "Ti-6Al-4V"
+      },
+      "valid_brep": true,
+      "volume_litres": 743.551,
+      "triangles": 8504,
+      "explode": [
+        -420,
+        0,
+        80
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -838.0,
+        -834.5,
+        648.1,
+        -14.0,
+        834.5,
+        1471.9
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_05_Tank_780L_MMH.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_05_Tank_780L_MMH.preview.json"
+    },
+    {
+      "id": "PM_06_Tank_780L_MON3",
+      "label": "PM 780 L Titanium Oxidizer Tank (MON-3)",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.72,
+        0.7,
+        0.66
+      ],
+      "color_key": "titanium",
+      "accuracy": "CONFIRMED (Vol 780 L) / ESTIMATED (Shape)",
+      "description": "One of two 780-litre Titanium-alloy propellant tanks confirmed by ISRO/LPSC carrying 1,696.39 kg total MMH + MON-3 propellant for orbit-raising and lunar insertion.",
+      "specs": {
+        "Volume": "780 L (CONFIRMED, LPSC)",
+        "Propellant": "MMH / MON-3",
+        "Material": "Ti-6Al-4V"
+      },
+      "valid_brep": true,
+      "volume_litres": 743.551,
+      "triangles": 8504,
+      "explode": [
+        420,
+        0,
+        80
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        14.0,
+        -834.5,
+        648.1,
+        838.0,
+        834.5,
+        1471.9
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_06_Tank_780L_MON3.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_06_Tank_780L_MON3.preview.json"
+    },
+    {
+      "id": "PM_07_Aux_Tank_Lower",
+      "label": "PM Auxiliary Pressurant Tank (Lower)",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.76,
+        0.24,
+        0.54
+      ],
+      "color_key": "pm_aux_pink",
+      "accuracy": "ESTIMATED",
+      "description": "Side-mounted auxiliary pressurant tank visible on the -Pitch/-Yaw side in ISRO's PM CAD view (pm_main.jpg).",
+      "specs": {
+        "Mounting": "External side cradle"
+      },
+      "valid_brep": true,
+      "volume_litres": 25.483,
+      "triangles": 8504,
+      "explode": [
+        -360,
+        -240,
+        0
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -970.0,
+        -825.0,
+        745.0,
+        -740.0,
+        -135.0,
+        975.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_07_Aux_Tank_Lower.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_07_Aux_Tank_Lower.preview.json"
+    },
+    {
+      "id": "PM_08_Aux_Tank_Upper",
+      "label": "PM Auxiliary Pressurant Tank (Upper)",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.76,
+        0.24,
+        0.54
+      ],
+      "color_key": "pm_aux_pink",
+      "accuracy": "ESTIMATED",
+      "description": "Side-mounted auxiliary pressurant tank visible on the -Pitch/-Yaw side in ISRO's PM CAD view (pm_main.jpg).",
+      "specs": {
+        "Mounting": "External side cradle"
+      },
+      "valid_brep": true,
+      "volume_litres": 25.483,
+      "triangles": 8504,
+      "explode": [
+        -360,
+        -240,
+        0
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -970.0,
+        -825.0,
+        1145.0,
+        -740.0,
+        -135.0,
+        1375.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_08_Aux_Tank_Upper.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_08_Aux_Tank_Upper.preview.json"
+    },
+    {
+      "id": "PM_09_Engine_440N_LAM_Bell",
+      "label": "PM 440 N LAM Main Engine Nozzle",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.14,
+        0.14,
+        0.16
+      ],
+      "color_key": "nozzle_carbon",
+      "accuracy": "CONFIRMED (440 N) / ESTIMATED (Bell dims)",
+      "description": "Primary 440 N Liquid Apogee Motor (LAM) derived from ISRO's flight-proven engine; performs Earth-orbit raising and lunar orbit insertion (LOI).",
+      "specs": {
+        "Thrust": "440 N (CONFIRMED, LPSC)",
+        "Propellant": "MMH + MON-3"
+      },
+      "valid_brep": true,
+      "volume_litres": 0.806,
+      "triangles": 8694,
+      "explode": [
+        0,
+        0,
+        -680
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -126.0,
+        -126.0,
+        90.0,
+        126.0,
+        126.0,
+        395.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_09_Engine_440N_LAM_Bell.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_09_Engine_440N_LAM_Bell.preview.json"
+    },
+    {
+      "id": "PM_10_Engine_440N_Heatshield",
+      "label": "PM 440 N White Ceramic Thermal Collar",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.95,
+        0.95,
+        0.92
+      ],
+      "color_key": "ceramic_white",
+      "accuracy": "ESTIMATED",
+      "description": "Conical white ceramic thermal radiation shield protecting PM bottom deck from 440 N LAM exhaust heat (matches pm_main.jpg).",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 1.473,
+      "triangles": 2268,
+      "explode": [
+        0,
+        0,
+        -540
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -168.0,
+        -167.9,
+        395.0,
+        168.0,
+        167.9,
+        525.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_10_Engine_440N_Heatshield.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_10_Engine_440N_Heatshield.preview.json"
+    },
+    {
+      "id": "PM_11_Thruster_Pods_4x",
+      "label": "PM 4\u00d7 Corner RCS Thruster Pods",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.91,
+        0.92,
+        0.94
+      ],
+      "color_key": "white_ring",
+      "accuracy": "ESTIMATED",
+      "description": "Four protective bottom-corner thruster mounting pods.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 14.52,
+      "triangles": 48,
+      "explode": [
+        0,
+        0,
+        -260
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -820.0,
+        -820.0,
+        444.5,
+        820.0,
+        820.0,
+        519.5
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_11_Thruster_Pods_4x.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_11_Thruster_Pods_4x.preview.json"
+    },
+    {
+      "id": "PM_12_Thrusters_22N_8x",
+      "label": "PM 8\u00d7 22 N Attitude Control Thrusters",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.14,
+        0.14,
+        0.16
+      ],
+      "color_key": "nozzle_carbon",
+      "accuracy": "CONFIRMED (8\u00d722 N) / ESTIMATED (Dims)",
+      "description": "Eight 22 N AOCS bipropellant reaction thrusters confirmed by ISRO/LPSC for PM orientation and momentum dumping.",
+      "specs": {
+        "Count": "8 thrusters",
+        "Thrust": "22 N each (CONFIRMED, LPSC)"
+      },
+      "valid_brep": true,
+      "volume_litres": 0.198,
+      "triangles": 60352,
+      "explode": [
+        0,
+        0,
+        -340
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -794.4,
+        -794.4,
+        366.7,
+        794.4,
+        794.4,
+        453.2
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_12_Thrusters_22N_8x.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_12_Thrusters_22N_8x.preview.json"
+    },
+    {
+      "id": "PM_13_Thrusters_22N_Valves",
+      "label": "PM 22 N Thruster Injector Heads (8\u00d7)",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.72,
+        0.7,
+        0.66
+      ],
+      "color_key": "titanium",
+      "accuracy": "ESTIMATED",
+      "description": "Titanium valve & injector bodies feeding each 22 N thruster.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.17,
+      "triangles": 3904,
+      "explode": [
+        0,
+        0,
+        -300
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -754.2,
+        -754.2,
+        440.9,
+        754.2,
+        754.2,
+        479.9
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_13_Thrusters_22N_Valves.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_13_Thrusters_22N_Valves.preview.json"
+    },
+    {
+      "id": "PM_14_Propellant_Piping",
+      "label": "PM Stainless Propellant Feed Manifold",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.76,
+        0.78,
+        0.82
+      ],
+      "color_key": "alu_silver",
+      "accuracy": "ESTIMATED",
+      "description": "Representative SS-316L propellant feedlines routing MMH/MON-3 from 780 L tanks to the 440 N LAM & 22 N thrusters.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.921,
+      "triangles": 87696,
+      "explode": [
+        0,
+        0,
+        -140
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -717.2,
+        -332.4,
+        476.0,
+        717.2,
+        717.2,
+        662.4
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_14_Propellant_Piping.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_14_Propellant_Piping.preview.json"
+    },
+    {
+      "id": "PM_15_SHAPE_Electronics",
+      "label": "SHAPE Payload \u2014 EODS Electronics Unit",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.14,
+        0.56,
+        0.22
+      ],
+      "color_key": "shape_green",
+      "accuracy": "CONFIRMED (4.8 kg, ~25 W) / ESTIMATED (Dims)",
+      "description": "Spectro-polarimetry of HAbitable Planet Earth (SHAPE) \u2014 electronics box controlling the AOTF filter and linear InGaAs detector.",
+      "specs": {
+        "Mass": "4.8 kg total",
+        "Power": "~24.8\u201325 W",
+        "Range": "1.0\u20131.7 \u00b5m NIR"
+      },
+      "valid_brep": true,
+      "volume_litres": 3.502,
+      "triangles": 12,
+      "explode": [
+        -240,
+        -340,
+        80
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -535.0,
+        -967.5,
+        1282.5,
+        -325.0,
+        -822.5,
+        1397.5
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_15_SHAPE_Electronics.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_15_SHAPE_Electronics.preview.json"
+    },
+    {
+      "id": "PM_16_SHAPE_Optics",
+      "label": "SHAPE Payload \u2014 EODS Optics & Aperture",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.11,
+        0.12,
+        0.14
+      ],
+      "color_key": "shape_black",
+      "accuracy": "CONFIRMED (2.6\u00b0 FOV) / ESTIMATED (Dims)",
+      "description": "Optical housing (2\u20134 nm spectral resolution, 2.6\u00b0 FOV, ~2 mm primary aperture) studying Earth's exoplanet-like polarimetric spectrum from lunar orbit.",
+      "specs": {
+        "FOV": "2.6\u00b0",
+        "Resolution": "2\u20134 nm"
+      },
+      "valid_brep": true,
+      "volume_litres": 2.913,
+      "triangles": 516,
+      "explode": [
+        -180,
+        -380,
+        80
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -327.5,
+        -993.0,
+        1272.5,
+        -162.5,
+        -832.5,
+        1407.5
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_16_SHAPE_Optics.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_16_SHAPE_Optics.preview.json"
+    },
+    {
+      "id": "PM_17_SHAPE_Lens",
+      "label": "SHAPE NIR Optical Entrance Window",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.08,
+        0.24,
+        0.44
+      ],
+      "color_key": "lens_glass",
+      "accuracy": "ESTIMATED",
+      "description": "Near-infrared optical window facing Earth from 100 km lunar orbit.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.018,
+      "triangles": 500,
+      "explode": [
+        -180,
+        -430,
+        80
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -269.0,
+        -1002.0,
+        1316.0,
+        -221.0,
+        -992.0,
+        1364.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_17_SHAPE_Lens.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_17_SHAPE_Lens.preview.json"
+    },
+    {
+      "id": "PM_18_TTC_Antennas",
+      "label": "PM Twin-Tube S-Band TTC Antenna Booms (\u00d72)",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.91,
+        0.92,
+        0.94
+      ],
+      "color_key": "white_ring",
+      "accuracy": "ESTIMATED",
+      "description": "Dual side-mounted telemetry, tracking & command antenna booms visible in pm_main.jpg & im_clean_03.jpg.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 6.114,
+      "triangles": 2024,
+      "explode": [
+        0,
+        -280,
+        180
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -1265.0,
+        -463.0,
+        1427.5,
+        1265.0,
+        -377.0,
+        1552.5
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_18_TTC_Antennas.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_18_TTC_Antennas.preview.json"
+    },
+    {
+      "id": "PM_19_Star_Sensor",
+      "label": "PM Corner Micro Star Sensor",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.2,
+        0.22,
+        0.25
+      ],
+      "color_key": "steel_dark",
+      "accuracy": "ESTIMATED",
+      "description": "Star tracker providing inertial attitude lock during lunar transfer cruise.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 2.023,
+      "triangles": 1258,
+      "explode": [
+        340,
+        -220,
+        0
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        822.5,
+        -806.9,
+        875.0,
+        1037.3,
+        -652.5,
+        1023.6
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_19_Star_Sensor.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_19_Star_Sensor.preview.json"
+    },
+    {
+      "id": "PM_20_Avionics_Batteries",
+      "label": "PM Avionics Stack & Li-ion Batteries",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.16,
+        0.36,
+        0.6
+      ],
+      "color_key": "avionics_blue",
+      "accuracy": "ESTIMATED",
+      "description": "PM guidance electronics, power distribution, and Li-ion battery packs inside bus.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 35.28,
+      "triangles": 24,
+      "explode": [
+        0,
+        280,
+        0
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -120.0,
+        -755.0,
+        710.0,
+        120.0,
+        780.0,
+        970.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_20_Avionics_Batteries.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_20_Avionics_Batteries.preview.json"
+    },
+    {
+      "id": "PM_21_OSR_Radiator_Mirror",
+      "label": "PM L-Shaped Silver OSR Thermal Radiator",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.86,
+        0.89,
+        0.93
+      ],
+      "color_key": "white_osr",
+      "accuracy": "CONFIRMED (Visual im_clean_02) / ESTIMATED (Dims)",
+      "description": "Distinctive L-shaped Optical Solar Reflector mirror radiator rejecting electronics waste heat on the +Y PM panel.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 5.589,
+      "triangles": 32,
+      "explode": [
+        0,
+        380,
+        0
+      ],
+      "is_shell": true,
+      "bbox_mm": [
+        -30.0,
+        861.0,
+        680.0,
+        580.0,
+        875.0,
+        1540.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_21_OSR_Radiator_Mirror.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_21_OSR_Radiator_Mirror.preview.json"
+    },
+    {
+      "id": "PM_22_Wiring_Harness",
+      "label": "PM Routed Electrical Wiring Harnesses",
+      "group": "02_Propulsion_Module",
+      "color": [
+        0.88,
+        0.44,
+        0.1
+      ],
+      "color_key": "harness_orange",
+      "accuracy": "ESTIMATED",
+      "description": "Representative external & bulkhead electrical harness bundles connecting SHAPE, TTC, and AOCS.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.417,
+      "triangles": 96192,
+      "explode": [
+        0,
+        -180,
+        0
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -783.7,
+        -873.7,
+        601.3,
+        628.0,
+        882.0,
+        1555.6
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_22_Wiring_Harness.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\PM_22_Wiring_Harness.preview.json"
+    },
+    {
+      "id": "IMAC_01_Lower_Cylinder",
+      "label": "IMAC Cylindrical Structural Adapter",
+      "group": "03_IMAC_Interstage",
+      "color": [
+        0.94,
+        0.72,
+        0.12
+      ],
+      "color_key": "gold_mli",
+      "accuracy": "ESTIMATED",
+      "description": "Intermodular Adapter Cone lower cylinder wrapped in gold Kapton MLI in flight configuration.",
+      "specs": {
+        "Outer \u00d8": "1110 mm",
+        "Height": "740 mm"
+      },
+      "valid_brep": true,
+      "volume_litres": 75.323,
+      "triangles": 1008,
+      "explode": [
+        0,
+        0,
+        260
+      ],
+      "is_shell": true,
+      "bbox_mm": [
+        -555.0,
+        -554.8,
+        1600.0,
+        555.0,
+        554.8,
+        2340.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\IMAC_01_Lower_Cylinder.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\IMAC_01_Lower_Cylinder.preview.json"
+    },
+    {
+      "id": "IMAC_02_Upper_Taper_Cone",
+      "label": "IMAC Tapered Upper Adapter Cone",
+      "group": "03_IMAC_Interstage",
+      "color": [
+        0.94,
+        0.72,
+        0.12
+      ],
+      "color_key": "gold_mli",
+      "accuracy": "ESTIMATED",
+      "description": "Conical upper load-transfer adapter narrowing from PM cylinder to Vikram separation ring.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 27.178,
+      "triangles": 1764,
+      "explode": [
+        0,
+        0,
+        380
+      ],
+      "is_shell": true,
+      "bbox_mm": [
+        -555.0,
+        -554.8,
+        2340.0,
+        555.0,
+        554.8,
+        2660.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\IMAC_02_Upper_Taper_Cone.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\IMAC_02_Upper_Taper_Cone.preview.json"
+    },
+    {
+      "id": "IMAC_03_Clampband_Seam",
+      "label": "IMAC Separation Clampband & Retainers",
+      "group": "03_IMAC_Interstage",
+      "color": [
+        0.76,
+        0.78,
+        0.82
+      ],
+      "color_key": "alu_silver",
+      "accuracy": "ESTIMATED",
+      "description": "Silver circumferential separation clampband seam clearly visible in acoustic-chamber photo (im_dyn_01.jpg).",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 2.383,
+      "triangles": 1008,
+      "explode": [
+        0,
+        0,
+        330
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -574.0,
+        -573.8,
+        2332.0,
+        574.0,
+        573.8,
+        2358.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\IMAC_03_Clampband_Seam.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\IMAC_03_Clampband_Seam.preview.json"
+    },
+    {
+      "id": "IMAC_04_Lower_Bolts_24x",
+      "label": "IMAC Base Flange Hex Bolts & Washers (24\u00d7)",
+      "group": "03_IMAC_Interstage",
+      "color": [
+        0.58,
+        0.61,
+        0.66
+      ],
+      "color_key": "steel_bolt",
+      "accuracy": "ESTIMATED",
+      "description": "24 hex bolts mounting IMAC to PM top deck.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.119,
+      "triangles": 10272,
+      "explode": [
+        0,
+        0,
+        220
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -589.0,
+        -589.0,
+        1600.0,
+        589.0,
+        589.0,
+        1614.5
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\IMAC_04_Lower_Bolts_24x.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\IMAC_04_Lower_Bolts_24x.preview.json"
+    },
+    {
+      "id": "IMAC_05_Vikram_White_Sep_Ring",
+      "label": "Vikram White Separation Ring (12 Boolean Holes)",
+      "group": "03_IMAC_Interstage",
+      "color": [
+        0.91,
+        0.92,
+        0.94
+      ],
+      "color_key": "white_ring",
+      "accuracy": "CONFIRMED (Visual lm_clean_01) / ESTIMATED (Dims)",
+      "description": "Machined aluminum separation ring with 12 TRUE circular lightening cutouts where Vikram cleanly separated from the Propulsion Module on 17 Aug 2023.",
+      "specs": {
+        "Outer \u00d8": "870 mm",
+        "Lightening Holes": "12 machined bores"
+      },
+      "valid_brep": true,
+      "volume_litres": 26.123,
+      "triangles": 10204,
+      "explode": [
+        0,
+        0,
+        440
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -458.0,
+        -457.9,
+        2660.0,
+        458.0,
+        457.9,
+        2892.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\IMAC_05_Vikram_White_Sep_Ring.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\IMAC_05_Vikram_White_Sep_Ring.preview.json"
+    },
+    {
+      "id": "IMAC_06_Sep_Ring_Bolts_24x",
+      "label": "Vikram Separation Ring Flange Bolts (24\u00d7)",
+      "group": "03_IMAC_Interstage",
+      "color": [
+        0.58,
+        0.61,
+        0.66
+      ],
+      "color_key": "steel_bolt",
+      "accuracy": "ESTIMATED",
+      "description": "24 hex fasteners around the separation ring flange.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.059,
+      "triangles": 7968,
+      "explode": [
+        0,
+        0,
+        470
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -456.0,
+        -456.0,
+        2686.0,
+        456.0,
+        456.0,
+        2698.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\IMAC_06_Sep_Ring_Bolts_24x.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\IMAC_06_Sep_Ring_Bolts_24x.preview.json"
+    },
+    {
+      "id": "VIK_01_Bottom_Thrust_Deck",
+      "label": "Vikram Bottom Structural Thrust Deck",
+      "group": "04_Vikram_Core_Internal",
+      "color": [
+        0.91,
+        0.92,
+        0.94
+      ],
+      "color_key": "white_ring",
+      "accuracy": "ESTIMATED (from 2000\u00d72000 envelope)",
+      "description": "Octagonal aluminum-honeycomb lower deck transferring landing-leg impact and 4\u00d7800 N engine thrust loads.",
+      "specs": {
+        "Elevation": "Z = 2890\u20132926 mm",
+        "Core Flat Width": "1760 mm"
+      },
+      "valid_brep": true,
+      "volume_litres": 107.796,
+      "triangles": 156,
+      "explode": [
+        0,
+        0,
+        520
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -880.0,
+        -880.0,
+        2869.0,
+        880.0,
+        880.0,
+        2926.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_01_Bottom_Thrust_Deck.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_01_Bottom_Thrust_Deck.preview.json"
+    },
+    {
+      "id": "VIK_02_Top_Equipment_Deck",
+      "label": "Vikram Top Radiator Deck (\u00d8804 mm Bore)",
+      "group": "04_Vikram_Core_Internal",
+      "color": [
+        0.86,
+        0.89,
+        0.93
+      ],
+      "color_key": "white_osr",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "description": "Optical-solar-reflector coated top deck with true circular bore accommodating the central 470 L propellant tank dome.",
+      "specs": {
+        "Elevation": "Z = 4058\u20134086 mm",
+        "Dome Aperture": "\u00d8804 mm"
+      },
+      "valid_brep": true,
+      "volume_litres": 51.415,
+      "triangles": 536,
+      "explode": [
+        0,
+        0,
+        1080
+      ],
+      "is_shell": true,
+      "bbox_mm": [
+        -782.0,
+        -782.0,
+        4058.0,
+        782.0,
+        782.0,
+        4086.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_02_Top_Equipment_Deck.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_02_Top_Equipment_Deck.preview.json"
+    },
+    {
+      "id": "VIK_03_Corner_Longerons",
+      "label": "Vikram 4\u00d7 Vertical Structural Longerons",
+      "group": "04_Vikram_Core_Internal",
+      "color": [
+        0.76,
+        0.78,
+        0.82
+      ],
+      "color_key": "alu_silver",
+      "accuracy": "ESTIMATED",
+      "description": "Primary vertical load-bearing corner frames connecting bottom thrust deck to top equipment deck.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 8.034,
+      "triangles": 2000,
+      "explode": [
+        0,
+        0,
+        720
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -634.0,
+        -634.0,
+        2948.0,
+        634.0,
+        634.0,
+        4058.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_03_Corner_Longerons.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_03_Corner_Longerons.preview.json"
+    },
+    {
+      "id": "VIK_04_Rover_Bay_Enclosure",
+      "label": "Vikram Internal Hollow Rover Bay (Pragyan Housing)",
+      "group": "04_Vikram_Core_Internal",
+      "color": [
+        0.76,
+        0.78,
+        0.82
+      ],
+      "color_key": "alu_silver",
+      "accuracy": "CONFIRMED (Holds 917\u00d7750\u00d7397 mm) / ESTIMATED (Wall t)",
+      "description": "Dedicated shielded compartment inside the -Y hull protecting Pragyan during launch, lunar transfer, and powered descent.",
+      "specs": {
+        "Internal Clearance": "810 \u00d7 995 \u00d7 463 mm"
+      },
+      "valid_brep": true,
+      "volume_litres": 58.323,
+      "triangles": 60,
+      "explode": [
+        0,
+        -240,
+        680
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -425.0,
+        -860.0,
+        2934.0,
+        425.0,
+        155.0,
+        3435.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_04_Rover_Bay_Enclosure.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_04_Rover_Bay_Enclosure.preview.json"
+    },
+    {
+      "id": "VIK_05_Tank_470L_MMH",
+      "label": "Vikram 470 L Titanium Fuel Tank (MMH, Central)",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.72,
+        0.7,
+        0.66
+      ],
+      "color_key": "titanium",
+      "accuracy": "CONFIRMED (470 L, LPSC) / ESTIMATED (Shape)",
+      "description": "One of two 470-litre Titanium-alloy tanks confirmed by ISRO/LPSC. Top dome protrudes above Vikram's top deck beneath the gold-MLI dome cap.",
+      "specs": {
+        "Volume": "470 L (CONFIRMED, LPSC)",
+        "Propellant": "MMH Fuel",
+        "Height Above Deck": "~559 mm"
+      },
+      "valid_brep": true,
+      "volume_litres": 469.591,
+      "triangles": 9512,
+      "explode": [
+        0,
+        0,
+        960
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -406.0,
+        -405.9,
+        3425.0,
+        406.0,
+        405.9,
+        4645.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_05_Tank_470L_MMH.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_05_Tank_470L_MMH.preview.json"
+    },
+    {
+      "id": "VIK_06_Tank_470L_MON3",
+      "label": "Vikram 470 L Titanium Oxidizer Tank (MON-3, Aft)",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.72,
+        0.7,
+        0.66
+      ],
+      "color_key": "titanium",
+      "accuracy": "CONFIRMED (470 L, LPSC) / ESTIMATED (Packaging)",
+      "description": "Second 470-litre Titanium-alloy tank storing MON-3 oxidizer symmetrically behind the rover bay (combined 1.04 t propellant load).",
+      "specs": {
+        "Volume": "470 L (CONFIRMED, LPSC)",
+        "Propellant": "MON-3 Oxidizer"
+      },
+      "valid_brep": true,
+      "volume_litres": 473.329,
+      "triangles": 8504,
+      "explode": [
+        0,
+        420,
+        760
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -765.0,
+        165.1,
+        3100.0,
+        765.0,
+        844.9,
+        3780.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_06_Tank_470L_MON3.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_06_Tank_470L_MON3.preview.json"
+    },
+    {
+      "id": "VIK_07_COPV_Helium_2x",
+      "label": "Vikram Helium Pressurant Spheres (COPV \u00d72)",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.82,
+        0.6,
+        0.26
+      ],
+      "color_key": "copv_amber",
+      "accuracy": "ESTIMATED",
+      "description": "Composite overwrapped pressure vessels carrying Helium gas to pressurize the two 470 L propellant tanks.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 19.268,
+      "triangles": 16000,
+      "explode": [
+        0,
+        -140,
+        860
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -686.9,
+        -371.9,
+        3568.0,
+        687.0,
+        -108.1,
+        3832.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_07_COPV_Helium_2x.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_07_COPV_Helium_2x.preview.json"
+    },
+    {
+      "id": "VIK_08_Engine_800N_PX",
+      "label": "800 N Throttleable Engine #1 (+X / +Pitch)",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.14,
+        0.14,
+        0.16
+      ],
+      "color_key": "nozzle_carbon",
+      "accuracy": "CONFIRMED (4\u00d7800\u2192360 N) / ESTIMATED (Bell mm)",
+      "description": "Throttleable bipropellant liquid engine (800 N down to 360 N) executing rough braking, hover, hazard avoidance, and soft touchdown.",
+      "specs": {
+        "Thrust Range": "360\u2013800 N (CONFIRMED, LPSC)",
+        "Nozzle Exit \u00d8": "256 mm (EST.)"
+      },
+      "valid_brep": true,
+      "volume_litres": 1.159,
+      "triangles": 12474,
+      "explode": [
+        420,
+        0,
+        120
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        433.0,
+        -132.0,
+        2445.0,
+        697.0,
+        132.0,
+        2780.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_08_Engine_800N_PX.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_08_Engine_800N_PX.preview.json"
+    },
+    {
+      "id": "VIK_08_Engine_800N_PX_Head",
+      "label": "800 N Throttleable Engine #1 (+X / +Pitch) \u2014 Chamber & Gimbal",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.72,
+        0.7,
+        0.66
+      ],
+      "color_key": "titanium",
+      "accuracy": "ESTIMATED",
+      "description": "Combustion chamber, injector manifold, thrust mount, and 8 hex mounting bolts.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 1.318,
+      "triangles": 3218,
+      "explode": [
+        420,
+        0,
+        210
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        487.0,
+        -78.0,
+        2784.0,
+        643.0,
+        78.0,
+        2900.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_08_Engine_800N_PX_Head.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_08_Engine_800N_PX_Head.preview.json"
+    },
+    {
+      "id": "VIK_09_Engine_800N_NX",
+      "label": "800 N Throttleable Engine #2 (-X / -Pitch)",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.14,
+        0.14,
+        0.16
+      ],
+      "color_key": "nozzle_carbon",
+      "accuracy": "CONFIRMED (4\u00d7800\u2192360 N) / ESTIMATED (Bell mm)",
+      "description": "Throttleable bipropellant liquid engine (800 N down to 360 N) executing rough braking, hover, hazard avoidance, and soft touchdown.",
+      "specs": {
+        "Thrust Range": "360\u2013800 N (CONFIRMED, LPSC)",
+        "Nozzle Exit \u00d8": "256 mm (EST.)"
+      },
+      "valid_brep": true,
+      "volume_litres": 1.159,
+      "triangles": 12474,
+      "explode": [
+        -420,
+        0,
+        120
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -697.0,
+        -132.0,
+        2445.0,
+        -433.0,
+        132.0,
+        2780.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_09_Engine_800N_NX.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_09_Engine_800N_NX.preview.json"
+    },
+    {
+      "id": "VIK_09_Engine_800N_NX_Head",
+      "label": "800 N Throttleable Engine #2 (-X / -Pitch) \u2014 Chamber & Gimbal",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.72,
+        0.7,
+        0.66
+      ],
+      "color_key": "titanium",
+      "accuracy": "ESTIMATED",
+      "description": "Combustion chamber, injector manifold, thrust mount, and 8 hex mounting bolts.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 1.318,
+      "triangles": 3218,
+      "explode": [
+        -420,
+        0,
+        210
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -643.0,
+        -78.0,
+        2784.0,
+        -487.0,
+        78.0,
+        2900.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_09_Engine_800N_NX_Head.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_09_Engine_800N_NX_Head.preview.json"
+    },
+    {
+      "id": "VIK_10_Engine_800N_PY",
+      "label": "800 N Throttleable Engine #3 (+Y / +Yaw)",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.14,
+        0.14,
+        0.16
+      ],
+      "color_key": "nozzle_carbon",
+      "accuracy": "CONFIRMED (4\u00d7800\u2192360 N) / ESTIMATED (Bell mm)",
+      "description": "Throttleable bipropellant liquid engine (800 N down to 360 N) executing rough braking, hover, hazard avoidance, and soft touchdown.",
+      "specs": {
+        "Thrust Range": "360\u2013800 N (CONFIRMED, LPSC)",
+        "Nozzle Exit \u00d8": "256 mm (EST.)"
+      },
+      "valid_brep": true,
+      "volume_litres": 1.159,
+      "triangles": 12474,
+      "explode": [
+        0,
+        420,
+        120
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -132.0,
+        433.0,
+        2445.0,
+        132.0,
+        697.0,
+        2780.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_10_Engine_800N_PY.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_10_Engine_800N_PY.preview.json"
+    },
+    {
+      "id": "VIK_10_Engine_800N_PY_Head",
+      "label": "800 N Throttleable Engine #3 (+Y / +Yaw) \u2014 Chamber & Gimbal",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.72,
+        0.7,
+        0.66
+      ],
+      "color_key": "titanium",
+      "accuracy": "ESTIMATED",
+      "description": "Combustion chamber, injector manifold, thrust mount, and 8 hex mounting bolts.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 1.318,
+      "triangles": 3218,
+      "explode": [
+        0,
+        420,
+        210
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -78.0,
+        487.0,
+        2784.0,
+        78.0,
+        643.0,
+        2900.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_10_Engine_800N_PY_Head.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_10_Engine_800N_PY_Head.preview.json"
+    },
+    {
+      "id": "VIK_11_Engine_800N_NY",
+      "label": "800 N Throttleable Engine #4 (-Y / -Yaw)",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.14,
+        0.14,
+        0.16
+      ],
+      "color_key": "nozzle_carbon",
+      "accuracy": "CONFIRMED (4\u00d7800\u2192360 N) / ESTIMATED (Bell mm)",
+      "description": "Throttleable bipropellant liquid engine (800 N down to 360 N) executing rough braking, hover, hazard avoidance, and soft touchdown.",
+      "specs": {
+        "Thrust Range": "360\u2013800 N (CONFIRMED, LPSC)",
+        "Nozzle Exit \u00d8": "256 mm (EST.)"
+      },
+      "valid_brep": true,
+      "volume_litres": 1.159,
+      "triangles": 12474,
+      "explode": [
+        0,
+        -420,
+        120
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -132.0,
+        -697.0,
+        2445.0,
+        132.0,
+        -433.0,
+        2780.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_11_Engine_800N_NY.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_11_Engine_800N_NY.preview.json"
+    },
+    {
+      "id": "VIK_11_Engine_800N_NY_Head",
+      "label": "800 N Throttleable Engine #4 (-Y / -Yaw) \u2014 Chamber & Gimbal",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.72,
+        0.7,
+        0.66
+      ],
+      "color_key": "titanium",
+      "accuracy": "ESTIMATED",
+      "description": "Combustion chamber, injector manifold, thrust mount, and 8 hex mounting bolts.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 1.318,
+      "triangles": 3218,
+      "explode": [
+        0,
+        -420,
+        210
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -78.0,
+        -643.0,
+        2784.0,
+        78.0,
+        -487.0,
+        2900.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_11_Engine_800N_NY_Head.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_11_Engine_800N_NY_Head.preview.json"
+    },
+    {
+      "id": "VIK_12_Thrusters_58N_8x",
+      "label": "Vikram 8\u00d7 58 N Attitude Control Thrusters",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.14,
+        0.14,
+        0.16
+      ],
+      "color_key": "nozzle_carbon",
+      "accuracy": "CONFIRMED (8\u00d758 N) / ESTIMATED (Dims)",
+      "description": "Eight 58 N attitude-control thrusters controlling pitch, roll, and yaw throughout powered descent.",
+      "specs": {
+        "Count": "8 thrusters",
+        "Thrust": "58 N each (CONFIRMED, LPSC)"
+      },
+      "valid_brep": true,
+      "volume_litres": 0.36,
+      "triangles": 61632,
+      "explode": [
+        0,
+        0,
+        260
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -854.2,
+        -852.7,
+        2785.0,
+        854.2,
+        852.7,
+        2890.7
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_12_Thrusters_58N_8x.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_12_Thrusters_58N_8x.preview.json"
+    },
+    {
+      "id": "VIK_13_Thrusters_58N_Heads",
+      "label": "Vikram 58 N Injector Heads (8\u00d7)",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.72,
+        0.7,
+        0.66
+      ],
+      "color_key": "titanium",
+      "accuracy": "ESTIMATED",
+      "description": "Titanium valve/injector heads for 58 N thrusters.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.308,
+      "triangles": 4000,
+      "explode": [
+        0,
+        0,
+        310
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -813.0,
+        -813.1,
+        2877.3,
+        813.0,
+        813.1,
+        2923.8
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_13_Thrusters_58N_Heads.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_13_Thrusters_58N_Heads.preview.json"
+    },
+    {
+      "id": "VIK_14_Feed_Manifold_Pipes",
+      "label": "Vikram SS-316L Feed Manifold & Pipes",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.76,
+        0.78,
+        0.82
+      ],
+      "color_key": "alu_silver",
+      "accuracy": "ESTIMATED",
+      "description": "Swept stainless-steel propellant manifold routing MMH & MON-3 to all 4 \u00d7 800 N engines.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 2.586,
+      "triangles": 32120,
+      "explode": [
+        0,
+        0,
+        480
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -569.9,
+        -569.9,
+        2870.8,
+        569.9,
+        569.9,
+        3455.1
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_14_Feed_Manifold_Pipes.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_14_Feed_Manifold_Pipes.preview.json"
+    },
+    {
+      "id": "VIK_15_TFCV_Valve_Block",
+      "label": "TFCV Flow Control Valve Block",
+      "group": "05_Vikram_Propulsion",
+      "color": [
+        0.8,
+        0.18,
+        0.16
+      ],
+      "color_key": "valves_red",
+      "accuracy": "CONFIRMED (Component) / ESTIMATED (Dims)",
+      "description": "Throttleable Flow Control Valve (TFCV) modulating propellant flow to vary thrust smoothly between 360 N and 800 N.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 2.505,
+      "triangles": 12,
+      "explode": [
+        0,
+        180,
+        460
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -82.5,
+        147.5,
+        2999.0,
+        82.5,
+        312.5,
+        3091.0
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_15_TFCV_Valve_Block.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_15_TFCV_Valve_Block.preview.json"
+    },
+    {
+      "id": "VIK_16_Avionics_OBC_LIRAP_TECE",
+      "label": "Vikram Avionics Stack (OBC, LIRAP, TECE)",
+      "group": "06_Vikram_Avionics",
+      "color": [
+        0.16,
+        0.36,
+        0.6
+      ],
+      "color_key": "avionics_blue",
+      "accuracy": "CONFIRMED (Functions) / ESTIMATED (Packaging)",
+      "description": "Dual-redundant On-Board Computer (OBC), Laser Inertial Referencing & Accelerometer Package (LIRAP), and Throttleable Engine Control Electronics (TECE).",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 27.326,
+      "triangles": 24,
+      "explode": [
+        0,
+        0,
+        620
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -682.5,
+        -110.0,
+        3097.5,
+        682.5,
+        200.0,
+        3302.5
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_16_Avionics_OBC_LIRAP_TECE.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_16_Avionics_OBC_LIRAP_TECE.preview.json"
+    },
+    {
+      "id": "VIK_17_LiIon_Batteries_2x",
+      "label": "Vikram Li-ion Battery Modules (\u00d72)",
+      "group": "06_Vikram_Avionics",
+      "color": [
+        0.15,
+        0.46,
+        0.3
+      ],
+      "color_key": "battery_green",
+      "accuracy": "CONFIRMED (Type) / ESTIMATED (Packaging)",
+      "description": "Rechargeable space-grade Lithium-ion battery banks powering descent avionics and thermal survival.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 21.996,
+      "triangles": 24,
+      "explode": [
+        0,
+        -200,
+        600
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -677.5,
+        -565.0,
+        3067.5,
+        677.5,
+        -275.0,
+        3252.5
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_17_LiIon_Batteries_2x.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_17_LiIon_Batteries_2x.preview.json"
+    },
+    {
+      "id": "VIK_18_Reaction_Wheels_4x",
+      "label": "Vikram 4\u00d7 Pyramidal Reaction Wheels",
+      "group": "06_Vikram_Avionics",
+      "color": [
+        0.76,
+        0.78,
+        0.82
+      ],
+      "color_key": "alu_silver",
+      "accuracy": "CONFIRMED (Mentioned ISRO CAD) / ESTIMATED (Dims)",
+      "description": "Four momentum/reaction wheels providing fine-pointing attitude control.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 10.553,
+      "triangles": 2000,
+      "explode": [
+        0,
+        0,
+        880
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -568.6,
+        -468.4,
+        3831.3,
+        568.6,
+        468.4,
+        3990.7
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_18_Reaction_Wheels_4x.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_18_Reaction_Wheels_4x.preview.json"
+    },
+    {
+      "id": "VIK_19_RW_Copper_Stators",
+      "label": "Reaction Wheel Stator Rings (4\u00d7)",
+      "group": "06_Vikram_Avionics",
+      "color": [
+        0.8,
+        0.4,
+        0.14
+      ],
+      "color_key": "copper_coil",
+      "accuracy": "ESTIMATED",
+      "description": "Brushless-DC electromagnetic stator housings.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 1.481,
+      "triangles": 4032,
+      "explode": [
+        0,
+        0,
+        910
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -565.7,
+        -468.9,
+        3849.3,
+        565.7,
+        468.9,
+        3972.7
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_19_RW_Copper_Stators.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_19_RW_Copper_Stators.preview.json"
+    },
+    {
+      "id": "VIK_20_Internal_Harnesses",
+      "label": "Vikram Internal Power & Signal Harnesses",
+      "group": "06_Vikram_Avionics",
+      "color": [
+        0.76,
+        0.16,
+        0.14
+      ],
+      "color_key": "harness_red",
+      "accuracy": "ESTIMATED",
+      "description": "Representative redundant power & signal cable harnesses linking batteries, OBC, and reaction wheels.",
+      "specs": {},
+      "valid_brep": true,
+      "volume_litres": 0.44,
+      "triangles": 112086,
+      "explode": [
+        0,
+        0,
+        740
+      ],
+      "is_shell": false,
+      "bbox_mm": [
+        -587.2,
+        -281.9,
+        3199.6,
+        587.2,
+        363.0,
+        3867.5
+      ],
+      "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_20_Internal_Harnesses.json",
+      "preview_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\stage2_meshes\\VIK_20_Internal_Harnesses.preview.json"
+    }
+  ]
+}

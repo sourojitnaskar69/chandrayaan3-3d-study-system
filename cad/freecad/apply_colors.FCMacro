@@ -1,0 +1,28 @@
+# FreeCAD 26.3 Macro — Applies exact ISRO Chandrayaan-3 spacecraft colors to every solid in Chandrayaan3_Final.FCStd
+# Usage: Open Chandrayaan3_Final.FCStd in FreeCAD GUI -> Macro -> Macros... -> run apply_colors.FCMacro
+import json
+import os
+import FreeCAD as App
+import FreeCADGui as Gui
+
+MANIFEST = r"I:\Vikram_Pragyan_3D_Study_System\cad\freecad\final_manifest.json"
+data = json.load(open(MANIFEST, encoding="utf-8"))
+cmap = {p["id"]: tuple(p["color"]) for p in data["parts"]}
+smap = {p["id"]: p.get("is_shell", False) for p in data["parts"]}
+
+doc = App.ActiveDocument
+if doc is None:
+    doc = App.openDocument(r"I:\Vikram_Pragyan_3D_Study_System\cad\freecad\Chandrayaan3_Final.FCStd")
+
+applied = 0
+for obj in doc.Objects:
+    rgb = cmap.get(obj.Name) or cmap.get(obj.Label)
+    if rgb and hasattr(obj, "ViewObject") and obj.ViewObject is not None:
+        obj.ViewObject.ShapeColor = rgb
+        obj.ViewObject.DisplayMode = "Flat Lines"
+        if obj.Name.endswith("_Chrome_Piston") or obj.Name.endswith("_Mirror"):
+            obj.ViewObject.ShapeColor = (0.86, 0.89, 0.93)
+        applied += 1
+
+Gui.SendMsgToActiveView("ViewFit")
+App.Console.PrintMessage(f"Applied Chandrayaan-3 colors to {applied} FreeCAD objects!\n")

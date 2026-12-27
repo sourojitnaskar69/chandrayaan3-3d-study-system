@@ -1,0 +1,5466 @@
+{
+  "project": "ISRO Chandrayaan-3 Interactive 3D Study System",
+  "cad_source": "FreeCAD 26.3 B-Rep Solids (Chandrayaan3_Final.FCStd / .step)",
+  "units": "meters (Y-up in Three.js/GLB) | mm (FreeCAD/STEP/STL)",
+  "vikram_landed_ground_y": 2.07,
+  "total_parts": 134,
+  "web_glb_mb": 14.67,
+  "web_triangles": 345626,
+  "web_vertices": 380335,
+  "groups": {
+    "01_LVA_Adapter": "LVM3 Payload Adapter (LVA)",
+    "02_Propulsion_Module": "Propulsion Module & SHAPE",
+    "03_IMAC_Interstage": "IMAC & Separation Ring",
+    "04_Vikram_Structure_MLI": "Vikram Structure & Gold MLI",
+    "05_Vikram_Propulsion": "Vikram Propulsion (4\u00d7800 N)",
+    "06_Vikram_Power_Avionics": "Power, Avionics & Wiring",
+    "07_Vikram_Landing_Gear": "Landing Gear & Suspension",
+    "08_Vikram_Sensors_Payloads": "Sensors, Antennas & Payloads",
+    "09_Ramp_Pragyan_Rover": "Ramp & Pragyan Rover"
+  },
+  "parts": [
+    {
+      "id": "LVA_01_Lower_White_Ring",
+      "label": "LVA Lower White Test Flange Ring",
+      "group": "01_LVA_Adapter",
+      "complexity": "general",
+      "accuracy": "ESTIMATED",
+      "description": "Machined lower interface flange supporting the LVM3 Payload Adapter.",
+      "specs": {
+        "Outer \u00d8": "1336 mm"
+      },
+      "color_key": "white_ring",
+      "tex_role": "",
+      "color_hex": "#e8eaef",
+      "is_shell": false,
+      "dims_mm": [
+        1336.0,
+        1335.6,
+        108.0
+      ],
+      "volume_litres": 33.921,
+      "triangles": 2016,
+      "archival_triangles": 2016,
+      "stl_file": "cad/stl/LVA_01_Lower_White_Ring.stl",
+      "explode_yup": [
+        0.0,
+        -0.68,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        0.054,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.668,
+        0.0,
+        -0.6678,
+        0.668,
+        0.108,
+        0.6678
+      ]
+    },
+    {
+      "id": "LVA_02_Copper_Barrel",
+      "label": "LVA Copper-Anodized Payload Adapter Cylinder",
+      "group": "01_LVA_Adapter",
+      "complexity": "general",
+      "accuracy": "ESTIMATED",
+      "description": "Copper-anodized LVM3 Launch Vehicle Adapter cylinder carrying structural loads to the Propulsion Module.",
+      "specs": {
+        "Height": "362 mm"
+      },
+      "color_key": "copper_lva",
+      "tex_role": "",
+      "color_hex": "#a34f1c",
+      "is_shell": false,
+      "dims_mm": [
+        1184.0,
+        1183.6,
+        362.0
+      ],
+      "volume_litres": 28.398,
+      "triangles": 1764,
+      "archival_triangles": 1764,
+      "stl_file": "cad/stl/LVA_02_Copper_Barrel.stl",
+      "explode_yup": [
+        0.0,
+        -0.48,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        0.289,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.592,
+        0.108,
+        -0.5918,
+        0.592,
+        0.47,
+        0.5918
+      ]
+    },
+    {
+      "id": "LVA_03_Stiffening_Ribs_18x",
+      "label": "LVA 18\u00d7 Vertical Stiffening Ribs",
+      "group": "01_LVA_Adapter",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "18 external axial ribs reinforcing the payload adapter against launch buckling.",
+      "specs": {},
+      "color_key": "copper_lva",
+      "tex_role": "",
+      "color_hex": "#a34f1c",
+      "is_shell": false,
+      "dims_mm": [
+        1188.0,
+        1172.4,
+        338.0
+      ],
+      "volume_litres": 2.385,
+      "triangles": 216,
+      "archival_triangles": 216,
+      "stl_file": "cad/stl/LVA_03_Stiffening_Ribs_18x.stl",
+      "explode_yup": [
+        0.0,
+        -0.42,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        0.289,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.594,
+        0.12,
+        -0.5862,
+        0.594,
+        0.458,
+        0.5862
+      ]
+    },
+    {
+      "id": "LVA_04_Upper_Clampband_Ring",
+      "label": "LVA Upper Separation Clampband Ring",
+      "group": "01_LVA_Adapter",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Upper machined clampband flange mating LVM3 adapter to Propulsion Module.",
+      "specs": {},
+      "color_key": "white_ring",
+      "tex_role": "",
+      "color_hex": "#e8eaef",
+      "is_shell": false,
+      "dims_mm": [
+        1208.0,
+        1207.6,
+        50.0
+      ],
+      "volume_litres": 12.345,
+      "triangles": 1008,
+      "archival_triangles": 1008,
+      "stl_file": "cad/stl/LVA_04_Upper_Clampband_Ring.stl",
+      "explode_yup": [
+        0.0,
+        -0.28,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        0.495,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.604,
+        0.47,
+        -0.6038,
+        0.604,
+        0.52,
+        0.6038
+      ]
+    },
+    {
+      "id": "LVA_05_Lower_Bolts_24x",
+      "label": "LVA Lower Flange Hex Bolts & Washers (24\u00d7)",
+      "group": "01_LVA_Adapter",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "24 aerospace hex bolts and flat washers securing the lower LVA flange.",
+      "specs": {},
+      "color_key": "steel_bolt",
+      "tex_role": "",
+      "color_hex": "#9ea5b2",
+      "is_shell": false,
+      "dims_mm": [
+        1316.0,
+        1316.0,
+        16.0
+      ],
+      "volume_litres": 0.159,
+      "triangles": 5088,
+      "archival_triangles": 4224,
+      "stl_file": "cad/stl/LVA_05_Lower_Bolts_24x.stl",
+      "explode_yup": [
+        0.0,
+        -0.76,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        0.034,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.658,
+        0.026,
+        -0.658,
+        0.658,
+        0.042,
+        0.658
+      ]
+    },
+    {
+      "id": "LVA_06_Upper_Bolts_24x",
+      "label": "LVA Upper Radial Hex Fasteners (24\u00d7)",
+      "group": "01_LVA_Adapter",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "24 radial clamp fasteners joining LVA upper flange to PM.",
+      "specs": {},
+      "color_key": "steel_bolt",
+      "tex_role": "",
+      "color_hex": "#9ea5b2",
+      "is_shell": false,
+      "dims_mm": [
+        1234.0,
+        1234.0,
+        18.4
+      ],
+      "volume_litres": 0.069,
+      "triangles": 480,
+      "archival_triangles": 480,
+      "stl_file": "cad/stl/LVA_06_Upper_Bolts_24x.stl",
+      "explode_yup": [
+        0.0,
+        -0.24,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        0.495,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.617,
+        0.4858,
+        -0.617,
+        0.617,
+        0.5042,
+        0.617
+      ]
+    },
+    {
+      "id": "LVA_07_Umbilical_Harness",
+      "label": "LVA Braided Umbilical Cable Loop",
+      "group": "01_LVA_Adapter",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "External launch-pad umbilical power/data cable loop visible in im_clean_02.jpg.",
+      "specs": {},
+      "color_key": "harness_blk",
+      "tex_role": "",
+      "color_hex": "#19191e",
+      "is_shell": false,
+      "dims_mm": [
+        183.0,
+        228.0,
+        543.0
+      ],
+      "volume_litres": 0.455,
+      "triangles": 2220,
+      "archival_triangles": 16188,
+      "stl_file": "cad/stl/LVA_07_Umbilical_Harness.stl",
+      "explode_yup": [
+        -0.34,
+        -0.36,
+        0.18
+      ],
+      "center_yup": [
+        -0.6375,
+        0.3025,
+        0.22
+      ],
+      "bbox_yup": [
+        -0.729,
+        0.031,
+        0.106,
+        -0.546,
+        0.574,
+        0.334
+      ]
+    },
+    {
+      "id": "PM_01_Bottom_Deck",
+      "label": "PM Bottom Honeycomb Structural Deck",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Lower load-bearing deck of modified I-3K Propulsion Module bus.",
+      "specs": {
+        "Size": "1840 \u00d7 1840 \u00d7 32 mm"
+      },
+      "color_key": "honeycomb_deck",
+      "tex_role": "",
+      "color_hex": "#d3d8e0",
+      "is_shell": false,
+      "dims_mm": [
+        1840.0,
+        1840.0,
+        32.0
+      ],
+      "volume_litres": 108.339,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/PM_01_Bottom_Deck.stl",
+      "explode_yup": [
+        0.0,
+        -0.28,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        0.536,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.92,
+        0.52,
+        -0.92,
+        0.92,
+        0.552,
+        0.92
+      ]
+    },
+    {
+      "id": "PM_02_Top_Deck",
+      "label": "PM Top Honeycomb Deck (IMAC Aperture)",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Upper deck with real \u00d81036 mm aperture supporting IMAC.",
+      "specs": {},
+      "color_key": "honeycomb_deck",
+      "tex_role": "",
+      "color_hex": "#d3d8e0",
+      "is_shell": true,
+      "dims_mm": [
+        1840.0,
+        1840.0,
+        32.0
+      ],
+      "volume_litres": 81.364,
+      "triangles": 520,
+      "archival_triangles": 520,
+      "stl_file": "cad/stl/PM_02_Top_Deck.stl",
+      "explode_yup": [
+        0.0,
+        0.22,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        1.584,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.92,
+        1.568,
+        -0.92,
+        0.92,
+        1.6,
+        0.92
+      ]
+    },
+    {
+      "id": "PM_03_Corner_Longerons",
+      "label": "PM 4\u00d7 Aluminum Corner Longerons",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Primary corner pillars of I-3K bus.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        1832.0,
+        1832.0,
+        1016.0
+      ],
+      "volume_litres": 16.646,
+      "triangles": 48,
+      "archival_triangles": 48,
+      "stl_file": "cad/stl/PM_03_Corner_Longerons.stl",
+      "explode_yup": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        1.06,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.916,
+        0.552,
+        -0.916,
+        0.916,
+        1.568,
+        0.916
+      ]
+    },
+    {
+      "id": "PM_04_Central_Thrust_Cylinder",
+      "label": "PM Central Thrust Cylinder",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Internal thrust cylinder carrying 440 N LAM & IMAC launch loads.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": true,
+      "dims_mm": [
+        880.0,
+        879.8,
+        1016.0
+      ],
+      "volume_litres": 60.25,
+      "triangles": 1008,
+      "archival_triangles": 1008,
+      "stl_file": "cad/stl/PM_04_Central_Thrust_Cylinder.stl",
+      "explode_yup": [
+        0.0,
+        0.06,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        1.06,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.44,
+        0.552,
+        -0.4399,
+        0.44,
+        1.568,
+        0.4399
+      ]
+    },
+    {
+      "id": "PM_05_Tank_780L_MMH",
+      "label": "PM 780 L Titanium Fuel Tank (MMH)",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (780 L, LPSC) / ESTIMATED (Shape)",
+      "description": "One of two 780-litre Ti-6Al-4V tanks confirmed by ISRO/LPSC storing 1,696.39 kg total MMH + MON-3 propellant. Modeled w/ weld girth ring & polar valve bosses.",
+      "specs": {
+        "Volume": "~782 L (Target 780 L CONFIRMED)",
+        "Material": "Ti-6Al-4V"
+      },
+      "color_key": "titanium",
+      "tex_role": "",
+      "color_hex": "#b7b2a8",
+      "is_shell": false,
+      "dims_mm": [
+        840.0,
+        1804.0,
+        839.8
+      ],
+      "volume_litres": 784.676,
+      "triangles": 9612,
+      "archival_triangles": 9788,
+      "stl_file": "cad/stl/PM_05_Tank_780L_MMH.stl",
+      "explode_yup": [
+        -0.52,
+        0.09,
+        0.0
+      ],
+      "center_yup": [
+        -0.458,
+        1.06,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.878,
+        0.6401,
+        -0.902,
+        -0.038,
+        1.4799,
+        0.902
+      ]
+    },
+    {
+      "id": "PM_06_Tank_780L_MON3",
+      "label": "PM 780 L Titanium Oxidizer Tank (MON-3)",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (780 L, LPSC) / ESTIMATED (Shape)",
+      "description": "One of two 780-litre Ti-6Al-4V tanks confirmed by ISRO/LPSC storing 1,696.39 kg total MMH + MON-3 propellant. Modeled w/ weld girth ring & polar valve bosses.",
+      "specs": {
+        "Volume": "~782 L (Target 780 L CONFIRMED)",
+        "Material": "Ti-6Al-4V"
+      },
+      "color_key": "titanium",
+      "tex_role": "",
+      "color_hex": "#b7b2a8",
+      "is_shell": false,
+      "dims_mm": [
+        840.0,
+        1804.0,
+        839.8
+      ],
+      "volume_litres": 784.676,
+      "triangles": 9612,
+      "archival_triangles": 9788,
+      "stl_file": "cad/stl/PM_06_Tank_780L_MON3.stl",
+      "explode_yup": [
+        0.52,
+        0.09,
+        0.0
+      ],
+      "center_yup": [
+        0.458,
+        1.06,
+        -0.0
+      ],
+      "bbox_yup": [
+        0.038,
+        0.6401,
+        -0.902,
+        0.878,
+        1.4799,
+        0.902
+      ]
+    },
+    {
+      "id": "PM_23_Tank_Saddle_Mounts",
+      "label": "PM Titanium Tank Saddle Cradles & Straps",
+      "group": "02_Propulsion_Module",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Structural floor saddles and equatorial clamping straps securing both 780 L propellant tanks.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        1768.0,
+        656.0,
+        933.9
+      ],
+      "volume_litres": 12.128,
+      "triangles": 4080,
+      "archival_triangles": 4080,
+      "stl_file": "cad/stl/PM_23_Tank_Saddle_Mounts.stl",
+      "explode_yup": [
+        0.0,
+        -0.06,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        1.019,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.884,
+        0.552,
+        -0.328,
+        0.884,
+        1.4859,
+        0.328
+      ]
+    },
+    {
+      "id": "PM_07_Aux_COPV_Lower",
+      "label": "PM Side Pressurant Cylinder (Lower)",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "ESTIMATED (from magenta cylinders in pm_main.jpg)",
+      "description": "Side-mounted auxiliary pressurant bottle observed on the -Pitch/-Yaw face in ISRO's PM CAD view (pm_main.jpg); wrapped in MLI on flight hardware.",
+      "specs": {
+        "Mounting": "External side cradle (-X)"
+      },
+      "color_key": "copv_amber",
+      "tex_role": "",
+      "color_hex": "#d69938",
+      "is_shell": false,
+      "dims_mm": [
+        232.0,
+        716.0,
+        232.0
+      ],
+      "volume_litres": 21.568,
+      "triangles": 9004,
+      "archival_triangles": 9324,
+      "stl_file": "cad/stl/PM_07_Aux_COPV_Lower.stl",
+      "explode_yup": [
+        -0.52,
+        0.0,
+        0.26
+      ],
+      "center_yup": [
+        -1.045,
+        0.85,
+        0.455
+      ],
+      "bbox_yup": [
+        -1.161,
+        0.734,
+        0.097,
+        -0.929,
+        0.966,
+        0.813
+      ]
+    },
+    {
+      "id": "PM_08_Aux_COPV_Upper",
+      "label": "PM Side Pressurant Cylinder (Upper)",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "ESTIMATED (from magenta cylinders in pm_main.jpg)",
+      "description": "Side-mounted auxiliary pressurant bottle observed on the -Pitch/-Yaw face in ISRO's PM CAD view (pm_main.jpg); wrapped in MLI on flight hardware.",
+      "specs": {
+        "Mounting": "External side cradle (-X)"
+      },
+      "color_key": "copv_amber",
+      "tex_role": "",
+      "color_hex": "#d69938",
+      "is_shell": false,
+      "dims_mm": [
+        232.0,
+        716.0,
+        232.0
+      ],
+      "volume_litres": 21.568,
+      "triangles": 9004,
+      "archival_triangles": 9324,
+      "stl_file": "cad/stl/PM_08_Aux_COPV_Upper.stl",
+      "explode_yup": [
+        -0.52,
+        0.0,
+        0.26
+      ],
+      "center_yup": [
+        -1.045,
+        1.25,
+        0.455
+      ],
+      "bbox_yup": [
+        -1.161,
+        1.134,
+        0.097,
+        -0.929,
+        1.366,
+        0.813
+      ]
+    },
+    {
+      "id": "PM_24_Aux_COPV_Brackets",
+      "label": "PM Aux Tank Cradles & Strap Clamps",
+      "group": "02_Propulsion_Module",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Bolted aluminum cradles securing the two external side pressurant cylinders.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        267.5,
+        318.0,
+        640.0
+      ],
+      "volume_litres": 1.301,
+      "triangles": 4080,
+      "archival_triangles": 4080,
+      "stl_file": "cad/stl/PM_24_Aux_COPV_Brackets.stl",
+      "explode_yup": [
+        -0.44,
+        0.0,
+        0.22
+      ],
+      "center_yup": [
+        -1.0312,
+        1.05,
+        0.455
+      ],
+      "bbox_yup": [
+        -1.165,
+        0.73,
+        0.296,
+        -0.8975,
+        1.37,
+        0.614
+      ]
+    },
+    {
+      "id": "PM_25_MLI_Wall_PY",
+      "label": "PM +Y Gold MLI Thermal Wall (OSR Cutout)",
+      "group": "02_Propulsion_Module",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Cutout mm)",
+      "description": "Crinkled gold Kapton multi-layer thermal insulation blanket wrapping the Propulsion Module bus.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        1840.0,
+        24.0,
+        1020.0
+      ],
+      "volume_litres": 36.71,
+      "triangles": 32,
+      "archival_triangles": 32,
+      "stl_file": "cad/stl/PM_25_MLI_Wall_PY.stl",
+      "explode_yup": [
+        0.0,
+        0.0,
+        -0.52
+      ],
+      "center_yup": [
+        0.0,
+        1.06,
+        -0.93
+      ],
+      "bbox_yup": [
+        -0.92,
+        0.55,
+        -0.942,
+        0.92,
+        1.57,
+        -0.918
+      ]
+    },
+    {
+      "id": "PM_26_MLI_Wall_NY",
+      "label": "PM -Y Gold MLI Thermal Wall (SHAPE Face)",
+      "group": "02_Propulsion_Module",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Cutout mm)",
+      "description": "Crinkled gold Kapton multi-layer thermal insulation blanket wrapping the Propulsion Module bus.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        1840.0,
+        24.0,
+        1020.0
+      ],
+      "volume_litres": 45.043,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/PM_26_MLI_Wall_NY.stl",
+      "explode_yup": [
+        0.0,
+        0.0,
+        0.52
+      ],
+      "center_yup": [
+        0.0,
+        1.06,
+        0.93
+      ],
+      "bbox_yup": [
+        -0.92,
+        0.55,
+        0.918,
+        0.92,
+        1.57,
+        0.942
+      ]
+    },
+    {
+      "id": "PM_27_MLI_Wall_PX",
+      "label": "PM +X Gold MLI Thermal Wall",
+      "group": "02_Propulsion_Module",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Cutout mm)",
+      "description": "Crinkled gold Kapton multi-layer thermal insulation blanket wrapping the Propulsion Module bus.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        24.0,
+        1840.0,
+        1020.0
+      ],
+      "volume_litres": 45.043,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/PM_27_MLI_Wall_PX.stl",
+      "explode_yup": [
+        0.52,
+        0.0,
+        0.0
+      ],
+      "center_yup": [
+        0.93,
+        1.06,
+        -0.0
+      ],
+      "bbox_yup": [
+        0.918,
+        0.55,
+        -0.92,
+        0.942,
+        1.57,
+        0.92
+      ]
+    },
+    {
+      "id": "PM_28_MLI_Wall_NX",
+      "label": "PM -X Gold MLI Thermal Wall (Solar Wing Side)",
+      "group": "02_Propulsion_Module",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Cutout mm)",
+      "description": "Crinkled gold Kapton multi-layer thermal insulation blanket wrapping the Propulsion Module bus.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        24.0,
+        1840.0,
+        1020.0
+      ],
+      "volume_litres": 45.043,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/PM_28_MLI_Wall_NX.stl",
+      "explode_yup": [
+        -0.52,
+        0.0,
+        0.0
+      ],
+      "center_yup": [
+        -0.93,
+        1.06,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.942,
+        0.55,
+        -0.92,
+        -0.918,
+        1.57,
+        0.92
+      ]
+    },
+    {
+      "id": "PM_29_Solar_Wing_758W",
+      "label": "PM 758 W Deployable Solar Panel Wing",
+      "group": "02_Propulsion_Module",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (758 W, single wing) / ESTIMATED (Dims)",
+      "description": "Large single-sided GaAs solar wing generating 758 W to power PM cruise avionics and the SHAPE payload.",
+      "specs": {
+        "Power": "758 W (CONFIRMED, ISRO)",
+        "Size": "1650 \u00d7 1380 mm (2.28 m\u00b2)"
+      },
+      "color_key": "solar_pm",
+      "tex_role": "solar_pm",
+      "color_hex": "#211c38",
+      "is_shell": false,
+      "dims_mm": [
+        32.0,
+        1650.0,
+        1380.0
+      ],
+      "volume_litres": 72.864,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/PM_29_Solar_Wing_758W.stl",
+      "explode_yup": [
+        -0.88,
+        0.14,
+        0.0
+      ],
+      "center_yup": [
+        -1.16,
+        1.28,
+        -0.0
+      ],
+      "bbox_yup": [
+        -1.176,
+        0.59,
+        -0.825,
+        -1.144,
+        1.97,
+        0.825
+      ]
+    },
+    {
+      "id": "PM_30_Solar_Hinges_Frame",
+      "label": "PM Solar Wing Hinges & Frame Standoffs",
+      "group": "02_Propulsion_Module",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Deployment hinge knuckles, torsion springs & standoff brackets.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        220.0,
+        1393.0,
+        1360.0
+      ],
+      "volume_litres": 2.954,
+      "triangles": 568,
+      "archival_triangles": 720,
+      "stl_file": "cad/stl/PM_30_Solar_Hinges_Frame.stl",
+      "explode_yup": [
+        -0.66,
+        0.14,
+        0.0
+      ],
+      "center_yup": [
+        -1.04,
+        1.28,
+        0.1525
+      ],
+      "bbox_yup": [
+        -1.15,
+        0.6,
+        -0.544,
+        -0.93,
+        1.96,
+        0.849
+      ]
+    },
+    {
+      "id": "PM_09_Engine_440N_LAM",
+      "label": "PM 440 N LAM Main Engine Bell",
+      "group": "02_Propulsion_Module",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (440 N, LPSC) / ESTIMATED (Dims)",
+      "description": "Primary 440 N Liquid Apogee Motor performing Earth orbit raising and Lunar Orbit Insertion.",
+      "specs": {
+        "Thrust": "440 N (CONFIRMED)"
+      },
+      "color_key": "nozzle_carbon",
+      "tex_role": "",
+      "color_hex": "#212126",
+      "is_shell": false,
+      "dims_mm": [
+        252.0,
+        252.0,
+        305.0
+      ],
+      "volume_litres": 0.806,
+      "triangles": 7792,
+      "archival_triangles": 8604,
+      "stl_file": "cad/stl/PM_09_Engine_440N_LAM.stl",
+      "explode_yup": [
+        0.0,
+        -0.84,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        0.2425,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.126,
+        0.09,
+        -0.126,
+        0.126,
+        0.395,
+        0.126
+      ]
+    },
+    {
+      "id": "PM_10_LAM_Heatshield",
+      "label": "PM 440 N Ceramic Thermal Shield Cone",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "White ceramic radiation shield cone protecting PM bottom deck from LAM plume heating.",
+      "specs": {},
+      "color_key": "ceramic_white",
+      "tex_role": "",
+      "color_hex": "#f2f2ea",
+      "is_shell": false,
+      "dims_mm": [
+        336.0,
+        335.8,
+        130.0
+      ],
+      "volume_litres": 1.473,
+      "triangles": 2268,
+      "archival_triangles": 2268,
+      "stl_file": "cad/stl/PM_10_LAM_Heatshield.stl",
+      "explode_yup": [
+        0.0,
+        -0.68,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        0.46,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.168,
+        0.395,
+        -0.1679,
+        0.168,
+        0.525,
+        0.1679
+      ]
+    },
+    {
+      "id": "PM_11_Thruster_Pods_4x",
+      "label": "PM 4\u00d7 Corner Thruster Mount Pods",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Protective white mounting pods for 22 N corner thrusters.",
+      "specs": {},
+      "color_key": "white_ring",
+      "tex_role": "",
+      "color_hex": "#e8eaef",
+      "is_shell": false,
+      "dims_mm": [
+        1760.0,
+        1760.0,
+        76.0
+      ],
+      "volume_litres": 16.082,
+      "triangles": 48,
+      "archival_triangles": 48,
+      "stl_file": "cad/stl/PM_11_Thruster_Pods_4x.stl",
+      "explode_yup": [
+        0.0,
+        -0.34,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        0.482,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.88,
+        0.444,
+        -0.88,
+        0.88,
+        0.52,
+        0.88
+      ]
+    },
+    {
+      "id": "PM_12_Thrusters_22N_8x",
+      "label": "PM 8\u00d7 22 N AOCS Attitude Thrusters",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (8\u00d722 N, LPSC) / ESTIMATED (Dims)",
+      "description": "Eight 22 N attitude-control thrusters confirmed by LPSC.",
+      "specs": {
+        "Thrust": "22 N each"
+      },
+      "color_key": "nozzle_carbon",
+      "tex_role": "",
+      "color_hex": "#212126",
+      "is_shell": false,
+      "dims_mm": [
+        1702.8,
+        1702.8,
+        89.7
+      ],
+      "volume_litres": 0.221,
+      "triangles": 4080,
+      "archival_triangles": 47568,
+      "stl_file": "cad/stl/PM_12_Thrusters_22N_8x.stl",
+      "explode_yup": [
+        0.0,
+        -0.44,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        0.4085,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.8514,
+        0.3637,
+        -0.8514,
+        0.8514,
+        0.4534,
+        0.8514
+      ]
+    },
+    {
+      "id": "PM_13_Thrusters_22N_Heads",
+      "label": "PM 22 N Injector & Valve Bodies (8\u00d7)",
+      "group": "02_Propulsion_Module",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Injector heads & solenoid valves.",
+      "specs": {},
+      "color_key": "titanium",
+      "tex_role": "",
+      "color_hex": "#b7b2a8",
+      "is_shell": false,
+      "dims_mm": [
+        1619.6,
+        1619.6,
+        40.4
+      ],
+      "volume_litres": 0.189,
+      "triangles": 1792,
+      "archival_triangles": 2304,
+      "stl_file": "cad/stl/PM_13_Thrusters_22N_Heads.stl",
+      "explode_yup": [
+        0.0,
+        -0.39,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        0.4609,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.8098,
+        0.4407,
+        -0.8098,
+        0.8098,
+        0.4811,
+        0.8098
+      ]
+    },
+    {
+      "id": "PM_14_Propellant_Piping",
+      "label": "PM Stainless Propellant Feed Manifold",
+      "group": "02_Propulsion_Module",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "High-pressure SS-316L propellant feedlines routing MMH/MON-3 from 780 L tanks to 440 N LAM & 22 N thrusters.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        1547.9,
+        1188.0,
+        168.0
+      ],
+      "volume_litres": 1.114,
+      "triangles": 2032,
+      "archival_triangles": 28600,
+      "stl_file": "cad/stl/PM_14_Propellant_Piping.stl",
+      "explode_yup": [
+        0.0,
+        -0.18,
+        0.0
+      ],
+      "center_yup": [
+        -0.0001,
+        0.565,
+        -0.18
+      ],
+      "bbox_yup": [
+        -0.774,
+        0.481,
+        -0.774,
+        0.7739,
+        0.649,
+        0.414
+      ]
+    },
+    {
+      "id": "PM_15_SHAPE_Electronics",
+      "label": "SHAPE Payload \u2014 EODS Electronics Unit",
+      "group": "02_Propulsion_Module",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (4.8 kg, ~25 W) / ESTIMATED (Dims)",
+      "description": "Spectro-polarimetry of HAbitable Planet Earth (SHAPE) AOTF electronics unit studying Earth as an exoplanet proxy.",
+      "specs": {
+        "Mass": "4.8 kg total",
+        "Power": "~25 W",
+        "Range": "1.0\u20131.7 \u00b5m NIR"
+      },
+      "color_key": "shape_green",
+      "tex_role": "",
+      "color_hex": "#238e38",
+      "is_shell": false,
+      "dims_mm": [
+        220.0,
+        145.0,
+        118.0
+      ],
+      "volume_litres": 3.764,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/PM_15_SHAPE_Electronics.stl",
+      "explode_yup": [
+        -0.28,
+        0.08,
+        0.56
+      ],
+      "center_yup": [
+        -0.43,
+        1.34,
+        1.01
+      ],
+      "bbox_yup": [
+        -0.54,
+        1.281,
+        0.9375,
+        -0.32,
+        1.399,
+        1.0825
+      ]
+    },
+    {
+      "id": "PM_16_SHAPE_Optics",
+      "label": "SHAPE Payload \u2014 EODS Optics Housing",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (2.6\u00b0 FOV) / ESTIMATED (Dims)",
+      "description": "Compact NIR optical assembly (2\u20134 nm spectral resolution, 2.6\u00b0 FOV).",
+      "specs": {},
+      "color_key": "shape_black",
+      "tex_role": "",
+      "color_hex": "#1c1e23",
+      "is_shell": false,
+      "dims_mm": [
+        170.0,
+        171.0,
+        138.0
+      ],
+      "volume_litres": 3.159,
+      "triangles": 488,
+      "archival_triangles": 516,
+      "stl_file": "cad/stl/PM_16_SHAPE_Optics.stl",
+      "explode_yup": [
+        -0.2,
+        0.08,
+        0.61
+      ],
+      "center_yup": [
+        -0.235,
+        1.34,
+        1.0265
+      ],
+      "bbox_yup": [
+        -0.32,
+        1.271,
+        0.941,
+        -0.15,
+        1.409,
+        1.112
+      ]
+    },
+    {
+      "id": "PM_17_SHAPE_Lens",
+      "label": "SHAPE NIR Optical Entrance Window",
+      "group": "02_Propulsion_Module",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Optical entrance window facing Earth from 100 km lunar orbit.",
+      "specs": {},
+      "color_key": "lens_glass",
+      "tex_role": "",
+      "color_hex": "#14427a",
+      "is_shell": false,
+      "dims_mm": [
+        48.0,
+        10.0,
+        48.0
+      ],
+      "volume_litres": 0.018,
+      "triangles": 332,
+      "archival_triangles": 428,
+      "stl_file": "cad/stl/PM_17_SHAPE_Lens.stl",
+      "explode_yup": [
+        -0.2,
+        0.08,
+        0.66
+      ],
+      "center_yup": [
+        -0.235,
+        1.34,
+        1.117
+      ],
+      "bbox_yup": [
+        -0.259,
+        1.316,
+        1.112,
+        -0.211,
+        1.364,
+        1.122
+      ]
+    },
+    {
+      "id": "PM_18_TTC_Antennas",
+      "label": "PM Twin-Tube S-Band TTC Antennas (\u00d72)",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Side-mounted S-band telemetry & tracking booms.",
+      "specs": {},
+      "color_key": "white_ring",
+      "tex_role": "",
+      "color_hex": "#e8eaef",
+      "is_shell": false,
+      "dims_mm": [
+        2666.0,
+        86.0,
+        120.0
+      ],
+      "volume_litres": 5.72,
+      "triangles": 1016,
+      "archival_triangles": 1304,
+      "stl_file": "cad/stl/PM_18_TTC_Antennas.stl",
+      "explode_yup": [
+        0.0,
+        0.22,
+        0.34
+      ],
+      "center_yup": [
+        0.0,
+        1.49,
+        0.42
+      ],
+      "bbox_yup": [
+        -1.333,
+        1.43,
+        0.377,
+        1.333,
+        1.55,
+        0.463
+      ]
+    },
+    {
+      "id": "PM_19_Star_Sensor",
+      "label": "PM Corner Micro Star Sensor",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Star tracker maintaining inertial attitude during cruise.",
+      "specs": {},
+      "color_key": "steel_dark",
+      "tex_role": "",
+      "color_hex": "#33383f",
+      "is_shell": false,
+      "dims_mm": [
+        218.3,
+        155.9,
+        149.6
+      ],
+      "volume_litres": 2.13,
+      "triangles": 1220,
+      "archival_triangles": 1238,
+      "stl_file": "cad/stl/PM_19_Star_Sensor.stl",
+      "explode_yup": [
+        0.42,
+        0.0,
+        0.26
+      ],
+      "center_yup": [
+        1.0282,
+        0.9488,
+        0.759
+      ],
+      "bbox_yup": [
+        0.919,
+        0.874,
+        0.681,
+        1.1373,
+        1.0236,
+        0.8369
+      ]
+    },
+    {
+      "id": "PM_20_Avionics_Rack",
+      "label": "PM OBC & AOCS Avionics Stack",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "PM On-Board Computer, star-tracker interface, and power distribution electronics.",
+      "specs": {},
+      "color_key": "avionics_blue",
+      "tex_role": "",
+      "color_hex": "#285b9e",
+      "is_shell": false,
+      "dims_mm": [
+        380.0,
+        120.0,
+        260.0
+      ],
+      "volume_litres": 11.856,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/PM_20_Avionics_Rack.stl",
+      "explode_yup": [
+        0.0,
+        0.0,
+        -0.38
+      ],
+      "center_yup": [
+        0.0,
+        0.84,
+        -0.81
+      ],
+      "bbox_yup": [
+        -0.19,
+        0.71,
+        -0.87,
+        0.19,
+        0.97,
+        -0.75
+      ]
+    },
+    {
+      "id": "PM_20b_LiIon_Battery",
+      "label": "PM Li-ion Battery Bank",
+      "group": "02_Propulsion_Module",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Rechargeable Li-ion battery bank supporting PM during eclipses.",
+      "specs": {},
+      "color_key": "battery_green",
+      "tex_role": "",
+      "color_hex": "#267a4f",
+      "is_shell": false,
+      "dims_mm": [
+        340.0,
+        120.0,
+        220.0
+      ],
+      "volume_litres": 8.976,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/PM_20b_LiIon_Battery.stl",
+      "explode_yup": [
+        0.0,
+        0.0,
+        0.38
+      ],
+      "center_yup": [
+        0.0,
+        0.84,
+        0.81
+      ],
+      "bbox_yup": [
+        -0.17,
+        0.73,
+        0.75,
+        0.17,
+        0.95,
+        0.87
+      ]
+    },
+    {
+      "id": "PM_21_OSR_Radiator",
+      "label": "PM L-Shaped Silver OSR Thermal Radiator",
+      "group": "02_Propulsion_Module",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual im_clean_02) / ESTIMATED (Dims)",
+      "description": "Signature L-shaped mirror radiator rejecting heat from internal PM avionics.",
+      "specs": {},
+      "color_key": "white_osr",
+      "tex_role": "osr_mirror",
+      "color_hex": "#e0e5ef",
+      "is_shell": false,
+      "dims_mm": [
+        615.0,
+        16.0,
+        860.0
+      ],
+      "volume_litres": 6.486,
+      "triangles": 32,
+      "archival_triangles": 32,
+      "stl_file": "cad/stl/PM_21_OSR_Radiator.stl",
+      "explode_yup": [
+        0.0,
+        0.0,
+        -0.62
+      ],
+      "center_yup": [
+        0.2725,
+        1.11,
+        -0.944
+      ],
+      "bbox_yup": [
+        -0.035,
+        0.68,
+        -0.952,
+        0.58,
+        1.54,
+        -0.936
+      ]
+    },
+    {
+      "id": "PM_22a_Power_Harness_Red",
+      "label": "PM Red Power Bus Wiring Harness",
+      "group": "02_Propulsion_Module",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Primary DC power bus harness linking PM battery to SHAPE and solar array.",
+      "specs": {},
+      "color_key": "harness_red",
+      "tex_role": "",
+      "color_hex": "#c62621",
+      "is_shell": false,
+      "dims_mm": [
+        698.0,
+        18.0,
+        458.0
+      ],
+      "volume_litres": 0.297,
+      "triangles": 2328,
+      "archival_triangles": 6928,
+      "stl_file": "cad/stl/PM_22a_Power_Harness_Red.stl",
+      "explode_yup": [
+        0.0,
+        0.0,
+        0.42
+      ],
+      "center_yup": [
+        -0.505,
+        1.06,
+        0.948
+      ],
+      "bbox_yup": [
+        -0.854,
+        0.831,
+        0.939,
+        -0.156,
+        1.289,
+        0.957
+      ]
+    },
+    {
+      "id": "PM_22b_Data_Harness_Blue",
+      "label": "PM Blue Telemetry/Data Bus Harness",
+      "group": "02_Propulsion_Module",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Redundant MIL-STD-1553B telemetry/command harness linking OBC & TTC booms.",
+      "specs": {},
+      "color_key": "harness_blue",
+      "tex_role": "",
+      "color_hex": "#266bd1",
+      "is_shell": false,
+      "dims_mm": [
+        864.0,
+        626.0,
+        856.0
+      ],
+      "volume_litres": 0.43,
+      "triangles": 2344,
+      "archival_triangles": 6560,
+      "stl_file": "cad/stl/PM_22b_Data_Harness_Blue.stl",
+      "explode_yup": [
+        0.0,
+        0.0,
+        -0.44
+      ],
+      "center_yup": [
+        0.524,
+        1.07,
+        -0.645
+      ],
+      "bbox_yup": [
+        0.092,
+        0.642,
+        -0.958,
+        0.956,
+        1.498,
+        -0.332
+      ]
+    },
+    {
+      "id": "PM_22c_Pyro_Harness_Orange",
+      "label": "PM Orange Separation/Pyro Harness",
+      "group": "02_Propulsion_Module",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Pyro/valve actuation cables routing to corner 22 N thrusters & IMAC separation.",
+      "specs": {},
+      "color_key": "harness_orange",
+      "tex_role": "",
+      "color_hex": "#e57216",
+      "is_shell": false,
+      "dims_mm": [
+        351.0,
+        207.0,
+        726.0
+      ],
+      "volume_litres": 0.231,
+      "triangles": 1864,
+      "archival_triangles": 5228,
+      "stl_file": "cad/stl/PM_22c_Pyro_Harness_Orange.stl",
+      "explode_yup": [
+        -0.22,
+        -0.1,
+        0.4
+      ],
+      "center_yup": [
+        -0.5975,
+        0.885,
+        0.8605
+      ],
+      "bbox_yup": [
+        -0.773,
+        0.522,
+        0.757,
+        -0.422,
+        1.248,
+        0.964
+      ]
+    },
+    {
+      "id": "IMAC_01_Lower_Cylinder",
+      "label": "IMAC Gold-MLI Structural Cylinder",
+      "group": "03_IMAC_Interstage",
+      "complexity": "general",
+      "accuracy": "ESTIMATED",
+      "description": "Intermodular Adapter Cone lower cylinder wrapped in gold Kapton MLI.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        1110.0,
+        1109.6,
+        740.0
+      ],
+      "volume_litres": 75.323,
+      "triangles": 1008,
+      "archival_triangles": 1008,
+      "stl_file": "cad/stl/IMAC_01_Lower_Cylinder.stl",
+      "explode_yup": [
+        0.0,
+        0.26,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        1.97,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.555,
+        1.6,
+        -0.5548,
+        0.555,
+        2.34,
+        0.5548
+      ]
+    },
+    {
+      "id": "IMAC_02_Upper_Cone",
+      "label": "IMAC Tapered Upper Adapter Cone",
+      "group": "03_IMAC_Interstage",
+      "complexity": "general",
+      "accuracy": "ESTIMATED",
+      "description": "Upper tapered cone mating PM adapter to Vikram white separation ring.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        1110.0,
+        1109.6,
+        320.0
+      ],
+      "volume_litres": 27.178,
+      "triangles": 1764,
+      "archival_triangles": 1764,
+      "stl_file": "cad/stl/IMAC_02_Upper_Cone.stl",
+      "explode_yup": [
+        0.0,
+        0.36,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        2.5,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.555,
+        2.34,
+        -0.5548,
+        0.555,
+        2.66,
+        0.5548
+      ]
+    },
+    {
+      "id": "IMAC_03_Clampband",
+      "label": "IMAC Circumferential Clampband Seam",
+      "group": "03_IMAC_Interstage",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Separation clampband seam clearly visible in acoustic-chamber photo (im_dyn_01.jpg).",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        1152.0,
+        1151.6,
+        26.0
+      ],
+      "volume_litres": 2.571,
+      "triangles": 1008,
+      "archival_triangles": 1008,
+      "stl_file": "cad/stl/IMAC_03_Clampband.stl",
+      "explode_yup": [
+        0.0,
+        0.31,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        2.345,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.576,
+        2.332,
+        -0.5758,
+        0.576,
+        2.358,
+        0.5758
+      ]
+    },
+    {
+      "id": "IMAC_04_Lower_Bolts_24x",
+      "label": "IMAC Base Hex Bolts & Washers (24\u00d7)",
+      "group": "03_IMAC_Interstage",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "24 hex flange bolts securing IMAC to PM upper deck.",
+      "specs": {},
+      "color_key": "steel_bolt",
+      "tex_role": "",
+      "color_hex": "#9ea5b2",
+      "is_shell": false,
+      "dims_mm": [
+        1178.0,
+        1178.0,
+        14.5
+      ],
+      "volume_litres": 0.119,
+      "triangles": 4800,
+      "archival_triangles": 4032,
+      "stl_file": "cad/stl/IMAC_04_Lower_Bolts_24x.stl",
+      "explode_yup": [
+        0.0,
+        0.2,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        1.6073,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.589,
+        1.6,
+        -0.589,
+        0.589,
+        1.6145,
+        0.589
+      ]
+    },
+    {
+      "id": "IMAC_05_Vikram_White_Sep_Ring",
+      "label": "Vikram White Separation Ring (12 Boolean Holes)",
+      "group": "03_IMAC_Interstage",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual lm_clean_01) / ESTIMATED (Dims)",
+      "description": "Machined aluminum separation ring with 12 true circular lightening cutouts.",
+      "specs": {
+        "Outer \u00d8": "870 mm",
+        "Holes": "12 boolean bores"
+      },
+      "color_key": "white_ring",
+      "tex_role": "",
+      "color_hex": "#e8eaef",
+      "is_shell": false,
+      "dims_mm": [
+        916.0,
+        915.8,
+        232.0
+      ],
+      "volume_litres": 26.123,
+      "triangles": 5216,
+      "archival_triangles": 7948,
+      "stl_file": "cad/stl/IMAC_05_Vikram_White_Sep_Ring.stl",
+      "explode_yup": [
+        0.0,
+        0.44,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        2.776,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.458,
+        2.66,
+        -0.4579,
+        0.458,
+        2.892,
+        0.4579
+      ]
+    },
+    {
+      "id": "IMAC_06_Sep_Bolts_24x",
+      "label": "Vikram Separation Ring Bolts (24\u00d7)",
+      "group": "03_IMAC_Interstage",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "24 hex bolts around Vikram separation flange.",
+      "specs": {},
+      "color_key": "steel_bolt",
+      "tex_role": "",
+      "color_hex": "#9ea5b2",
+      "is_shell": false,
+      "dims_mm": [
+        911.9,
+        912.0,
+        12.0
+      ],
+      "volume_litres": 0.059,
+      "triangles": 3744,
+      "archival_triangles": 3168,
+      "stl_file": "cad/stl/IMAC_06_Sep_Bolts_24x.stl",
+      "explode_yup": [
+        0.0,
+        0.47,
+        0.0
+      ],
+      "center_yup": [
+        0.0001,
+        2.692,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.4559,
+        2.686,
+        -0.456,
+        0.456,
+        2.698,
+        0.456
+      ]
+    },
+    {
+      "id": "VIK_01_Bottom_Deck",
+      "label": "Vikram Bottom Structural Thrust Deck",
+      "group": "04_Vikram_Structure_MLI",
+      "complexity": "study",
+      "accuracy": "ESTIMATED (from 2000\u00d72000 envelope)",
+      "description": "Octagonal lower thrust deck transferring landing impact & 4\u00d7800 N engine loads.",
+      "specs": {},
+      "color_key": "white_ring",
+      "tex_role": "",
+      "color_hex": "#e8eaef",
+      "is_shell": false,
+      "dims_mm": [
+        1760.0,
+        1760.0,
+        57.0
+      ],
+      "volume_litres": 107.796,
+      "triangles": 156,
+      "archival_triangles": 156,
+      "stl_file": "cad/stl/VIK_01_Bottom_Deck.stl",
+      "explode_yup": [
+        0.0,
+        0.48,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        2.8975,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.88,
+        2.869,
+        -0.88,
+        0.88,
+        2.926,
+        0.88
+      ]
+    },
+    {
+      "id": "VIK_02_Top_Deck",
+      "label": "Vikram Top Radiator Deck (\u00d8804 mm Bore)",
+      "group": "04_Vikram_Structure_MLI",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "description": "White OSR-coated upper equipment deck with real \u00d8804 mm central tank aperture.",
+      "specs": {},
+      "color_key": "white_osr",
+      "tex_role": "white_osr",
+      "color_hex": "#e0e5ef",
+      "is_shell": true,
+      "dims_mm": [
+        1564.0,
+        1564.0,
+        28.0
+      ],
+      "volume_litres": 51.415,
+      "triangles": 536,
+      "archival_triangles": 536,
+      "stl_file": "cad/stl/VIK_02_Top_Deck.stl",
+      "explode_yup": [
+        0.0,
+        1.18,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        4.072,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.782,
+        4.058,
+        -0.782,
+        0.782,
+        4.086,
+        0.782
+      ]
+    },
+    {
+      "id": "VIK_03_Longerons",
+      "label": "Vikram 4\u00d7 Vertical Structural Longerons",
+      "group": "04_Vikram_Structure_MLI",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Internal aluminum corner pillars.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        1268.0,
+        1268.0,
+        1110.0
+      ],
+      "volume_litres": 8.034,
+      "triangles": 1328,
+      "archival_triangles": 1712,
+      "stl_file": "cad/stl/VIK_03_Longerons.stl",
+      "explode_yup": [
+        0.0,
+        0.72,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        3.503,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.634,
+        2.948,
+        -0.634,
+        0.634,
+        4.058,
+        0.634
+      ]
+    },
+    {
+      "id": "VIK_04_Rover_Bay",
+      "label": "Vikram Internal Hollow Rover Bay",
+      "group": "04_Vikram_Structure_MLI",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (Holds 917\u00d7750\u00d7397 mm) / ESTIMATED (Wall t)",
+      "description": "Shielded rover bay inside the -Y wall protecting Pragyan during launch, cruise & touchdown.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        850.0,
+        1015.0,
+        501.0
+      ],
+      "volume_litres": 58.323,
+      "triangles": 60,
+      "archival_triangles": 60,
+      "stl_file": "cad/stl/VIK_04_Rover_Bay.stl",
+      "explode_yup": [
+        0.0,
+        0.68,
+        0.24
+      ],
+      "center_yup": [
+        0.0,
+        3.1845,
+        0.3525
+      ],
+      "bbox_yup": [
+        -0.425,
+        2.934,
+        -0.155,
+        0.425,
+        3.435,
+        0.86
+      ]
+    },
+    {
+      "id": "VIK_MLI_Wall_PX",
+      "label": "Vikram +X Gold MLI Thermal Wall",
+      "group": "04_Vikram_Structure_MLI",
+      "complexity": "general",
+      "accuracy": "CONFIRMED",
+      "description": "Aluminized Kapton MLI blanket shielding Vikram hull against lunar extremes.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        137.9,
+        1240.0,
+        1168.6
+      ],
+      "volume_litres": 38.368,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/VIK_MLI_Wall_PX.stl",
+      "explode_yup": [
+        0.58,
+        0.74,
+        0.0
+      ],
+      "center_yup": [
+        0.811,
+        3.5017,
+        -0.0
+      ],
+      "bbox_yup": [
+        0.7421,
+        2.9174,
+        -0.62,
+        0.88,
+        4.086,
+        0.62
+      ]
+    },
+    {
+      "id": "VIK_MLI_Wall_PY",
+      "label": "Vikram +Y Gold MLI Thermal Wall",
+      "group": "04_Vikram_Structure_MLI",
+      "complexity": "general",
+      "accuracy": "CONFIRMED",
+      "description": "Aluminized Kapton MLI blanket shielding Vikram hull against lunar extremes.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        1240.0,
+        137.9,
+        1168.6
+      ],
+      "volume_litres": 38.368,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/VIK_MLI_Wall_PY.stl",
+      "explode_yup": [
+        0.0,
+        0.74,
+        -0.58
+      ],
+      "center_yup": [
+        0.0,
+        3.5017,
+        -0.811
+      ],
+      "bbox_yup": [
+        -0.62,
+        2.9174,
+        -0.88,
+        0.62,
+        4.086,
+        -0.7421
+      ]
+    },
+    {
+      "id": "VIK_MLI_Wall_NX",
+      "label": "Vikram -X Gold MLI Thermal Wall",
+      "group": "04_Vikram_Structure_MLI",
+      "complexity": "general",
+      "accuracy": "CONFIRMED",
+      "description": "Aluminized Kapton MLI blanket shielding Vikram hull against lunar extremes.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        137.9,
+        1240.0,
+        1168.6
+      ],
+      "volume_litres": 38.368,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/VIK_MLI_Wall_NX.stl",
+      "explode_yup": [
+        -0.58,
+        0.74,
+        0.0
+      ],
+      "center_yup": [
+        -0.811,
+        3.5017,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.88,
+        2.9174,
+        -0.62,
+        -0.7421,
+        4.086,
+        0.62
+      ]
+    },
+    {
+      "id": "VIK_MLI_Cheek_NY_Left",
+      "label": "Vikram -Y Left Gold MLI Cheek",
+      "group": "04_Vikram_Structure_MLI",
+      "complexity": "general",
+      "accuracy": "CONFIRMED",
+      "description": "Front-left Kapton MLI blanket carrying LHDAC camera pods.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        215.0,
+        137.9,
+        1168.6
+      ],
+      "volume_litres": 5.903,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/VIK_MLI_Cheek_NY_Left.stl",
+      "explode_yup": [
+        -0.36,
+        0.7,
+        0.48
+      ],
+      "center_yup": [
+        -0.5125,
+        3.5017,
+        0.811
+      ],
+      "bbox_yup": [
+        -0.62,
+        2.9174,
+        0.7421,
+        -0.405,
+        4.086,
+        0.88
+      ]
+    },
+    {
+      "id": "VIK_MLI_Cheek_NY_Right",
+      "label": "Vikram -Y Right Gold MLI Cheek",
+      "group": "04_Vikram_Structure_MLI",
+      "complexity": "general",
+      "accuracy": "CONFIRMED",
+      "description": "Front-right Kapton MLI blanket carrying twin optical baffles.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        215.0,
+        137.9,
+        1168.6
+      ],
+      "volume_litres": 5.903,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/VIK_MLI_Cheek_NY_Right.stl",
+      "explode_yup": [
+        0.36,
+        0.7,
+        0.48
+      ],
+      "center_yup": [
+        0.5125,
+        3.5017,
+        0.811
+      ],
+      "bbox_yup": [
+        0.405,
+        2.9174,
+        0.7421,
+        0.62,
+        4.086,
+        0.88
+      ]
+    },
+    {
+      "id": "VIK_MLI_Bay_Header",
+      "label": "Vikram -Y Upper Rover Bay Header",
+      "group": "04_Vikram_Structure_MLI",
+      "complexity": "study",
+      "accuracy": "CONFIRMED",
+      "description": "Upper thermal panel sealing rover bay above Pragyan hatch.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        810.0,
+        89.2,
+        673.4
+      ],
+      "volume_litres": 14.194,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/VIK_MLI_Bay_Header.stl",
+      "explode_yup": [
+        0.0,
+        0.86,
+        0.46
+      ],
+      "center_yup": [
+        0.0,
+        3.7493,
+        0.7887
+      ],
+      "bbox_yup": [
+        -0.405,
+        3.4126,
+        0.7441,
+        0.405,
+        4.086,
+        0.8333
+      ]
+    },
+    {
+      "id": "VIK_MLI_Chamfers_4x",
+      "label": "Vikram 4\u00d7 Diagonal Gold MLI Corner Panels",
+      "group": "04_Vikram_Structure_MLI",
+      "complexity": "general",
+      "accuracy": "CONFIRMED",
+      "description": "Four 45\u00b0 chamfered corner walls mounting legs & sensors.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        1760.0,
+        1760.0,
+        1169.0
+      ],
+      "volume_litres": 44.588,
+      "triangles": 48,
+      "archival_triangles": 48,
+      "stl_file": "cad/stl/VIK_MLI_Chamfers_4x.stl",
+      "explode_yup": [
+        0.0,
+        0.62,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        3.5015,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.88,
+        2.917,
+        -0.88,
+        0.88,
+        4.086,
+        0.88
+      ]
+    },
+    {
+      "id": "VIK_MLI_Central_Dome",
+      "label": "Vikram Central Gold-MLI Tank Dome & Arch",
+      "group": "04_Vikram_Structure_MLI",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual lm_clean_01) / ESTIMATED (Dims)",
+      "description": "Insulated dome cap & curved rollover arch covering the protruding upper 470 L MMH titanium tank.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": true,
+      "dims_mm": [
+        900.6,
+        835.8,
+        616.0
+      ],
+      "volume_litres": 163.441,
+      "triangles": 7620,
+      "archival_triangles": 17022,
+      "stl_file": "cad/stl/VIK_MLI_Central_Dome.stl",
+      "explode_yup": [
+        0.0,
+        1.52,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        4.394,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.4503,
+        4.086,
+        -0.4179,
+        0.4503,
+        4.702,
+        0.4179
+      ]
+    },
+    {
+      "id": "VIK_05_Tank_470L_MMH",
+      "label": "Vikram 470 L Titanium Fuel Tank (MMH, Central)",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (470 L, LPSC) / ESTIMATED (Shape)",
+      "description": "469.6 L Ti-6Al-4V tank storing MMH fuel; upper dome protrudes above top deck.",
+      "specs": {
+        "Volume": "469.6 L (Target 470 L)"
+      },
+      "color_key": "titanium",
+      "tex_role": "",
+      "color_hex": "#b7b2a8",
+      "is_shell": false,
+      "dims_mm": [
+        806.0,
+        805.8,
+        1280.0
+      ],
+      "volume_litres": 469.981,
+      "triangles": 9580,
+      "archival_triangles": 9788,
+      "stl_file": "cad/stl/VIK_05_Tank_470L_MMH.stl",
+      "explode_yup": [
+        0.0,
+        1.08,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        4.035,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.403,
+        3.395,
+        -0.4029,
+        0.403,
+        4.675,
+        0.4029
+      ]
+    },
+    {
+      "id": "VIK_06_Tank_470L_MON3",
+      "label": "Vikram 470 L Titanium Oxidizer Tank (MON-3, Aft)",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (470 L, LPSC) / ESTIMATED (Packaging)",
+      "description": "473.3 L Ti-6Al-4V tank storing MON-3 oxidizer symmetrically aft of the rover bay.",
+      "specs": {
+        "Volume": "473.3 L (Target 470 L)"
+      },
+      "color_key": "titanium",
+      "tex_role": "",
+      "color_hex": "#b7b2a8",
+      "is_shell": false,
+      "dims_mm": [
+        1590.0,
+        695.8,
+        696.0
+      ],
+      "volume_litres": 474.16,
+      "triangles": 9468,
+      "archival_triangles": 9788,
+      "stl_file": "cad/stl/VIK_06_Tank_470L_MON3.stl",
+      "explode_yup": [
+        0.0,
+        0.82,
+        -0.48
+      ],
+      "center_yup": [
+        0.0,
+        3.44,
+        -0.505
+      ],
+      "bbox_yup": [
+        -0.795,
+        3.092,
+        -0.8529,
+        0.795,
+        3.788,
+        -0.1571
+      ]
+    },
+    {
+      "id": "VIK_07_COPV_Helium_2x",
+      "label": "Vikram Helium Pressurant Spheres (COPV \u00d72)",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Two composite-wrapped Helium spheres pressurizing the two 470 L tanks.",
+      "specs": {},
+      "color_key": "copv_amber",
+      "tex_role": "",
+      "color_hex": "#d69938",
+      "is_shell": false,
+      "dims_mm": [
+        1374.0,
+        263.8,
+        294.0
+      ],
+      "volume_litres": 19.381,
+      "triangles": 15492,
+      "archival_triangles": 16132,
+      "stl_file": "cad/stl/VIK_07_COPV_Helium_2x.stl",
+      "explode_yup": [
+        0.0,
+        0.96,
+        0.16
+      ],
+      "center_yup": [
+        0.0,
+        3.685,
+        0.24
+      ],
+      "bbox_yup": [
+        -0.687,
+        3.538,
+        0.1081,
+        0.687,
+        3.832,
+        0.3719
+      ]
+    },
+    {
+      "id": "VIK_08_Engine_800N_PX",
+      "label": "800 N Throttleable Engine #1 (+X)",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (800\u2192360 N, LPSC) / ESTIMATED (Bell mm)",
+      "description": "Variable-thrust bipropellant engine throttling smoothly from 800 N down to 360 N during powered lunar descent.",
+      "specs": {
+        "Thrust": "360\u2013800 N (CONFIRMED)",
+        "Radial Clearance": "14 mm clear of IMAC"
+      },
+      "color_key": "nozzle_carbon",
+      "tex_role": "",
+      "color_hex": "#212126",
+      "is_shell": false,
+      "dims_mm": [
+        264.0,
+        264.0,
+        335.0
+      ],
+      "volume_litres": 1.159,
+      "triangles": 10368,
+      "archival_triangles": 12474,
+      "stl_file": "cad/stl/VIK_08_Engine_800N_PX.stl",
+      "explode_yup": [
+        0.46,
+        0.14,
+        0.0
+      ],
+      "center_yup": [
+        0.58,
+        2.6125,
+        -0.0
+      ],
+      "bbox_yup": [
+        0.448,
+        2.445,
+        -0.132,
+        0.712,
+        2.78,
+        0.132
+      ]
+    },
+    {
+      "id": "VIK_08_Engine_800N_PX_Head",
+      "label": "800 N Throttleable Engine #1 (+X) \u2014 Chamber, Gimbal & 8 Bolts",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Combustion chamber, injector head, thrust gimbal collar, and 8 mounting hex bolts.",
+      "specs": [
+        460,
+        0,
+        240
+      ],
+      "color_key": "titanium",
+      "tex_role": "",
+      "color_hex": "#b7b2a8",
+      "is_shell": false,
+      "dims_mm": [
+        156.0,
+        156.0,
+        116.0
+      ],
+      "volume_litres": 1.318,
+      "triangles": 3218,
+      "archival_triangles": 3218,
+      "stl_file": "cad/stl/VIK_08_Engine_800N_PX_Head.stl",
+      "explode_yup": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "center_yup": [
+        0.58,
+        2.842,
+        -0.0
+      ],
+      "bbox_yup": [
+        0.502,
+        2.784,
+        -0.078,
+        0.658,
+        2.9,
+        0.078
+      ]
+    },
+    {
+      "id": "VIK_09_Engine_800N_NX",
+      "label": "800 N Throttleable Engine #2 (-X)",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (800\u2192360 N, LPSC) / ESTIMATED (Bell mm)",
+      "description": "Variable-thrust bipropellant engine throttling smoothly from 800 N down to 360 N during powered lunar descent.",
+      "specs": {
+        "Thrust": "360\u2013800 N (CONFIRMED)",
+        "Radial Clearance": "14 mm clear of IMAC"
+      },
+      "color_key": "nozzle_carbon",
+      "tex_role": "",
+      "color_hex": "#212126",
+      "is_shell": false,
+      "dims_mm": [
+        264.0,
+        264.0,
+        335.0
+      ],
+      "volume_litres": 1.159,
+      "triangles": 10368,
+      "archival_triangles": 12474,
+      "stl_file": "cad/stl/VIK_09_Engine_800N_NX.stl",
+      "explode_yup": [
+        -0.46,
+        0.14,
+        0.0
+      ],
+      "center_yup": [
+        -0.58,
+        2.6125,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.712,
+        2.445,
+        -0.132,
+        -0.448,
+        2.78,
+        0.132
+      ]
+    },
+    {
+      "id": "VIK_09_Engine_800N_NX_Head",
+      "label": "800 N Throttleable Engine #2 (-X) \u2014 Chamber, Gimbal & 8 Bolts",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Combustion chamber, injector head, thrust gimbal collar, and 8 mounting hex bolts.",
+      "specs": [
+        -460,
+        0,
+        240
+      ],
+      "color_key": "titanium",
+      "tex_role": "",
+      "color_hex": "#b7b2a8",
+      "is_shell": false,
+      "dims_mm": [
+        156.0,
+        156.0,
+        116.0
+      ],
+      "volume_litres": 1.318,
+      "triangles": 3218,
+      "archival_triangles": 3218,
+      "stl_file": "cad/stl/VIK_09_Engine_800N_NX_Head.stl",
+      "explode_yup": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "center_yup": [
+        -0.58,
+        2.842,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.658,
+        2.784,
+        -0.078,
+        -0.502,
+        2.9,
+        0.078
+      ]
+    },
+    {
+      "id": "VIK_10_Engine_800N_PY",
+      "label": "800 N Throttleable Engine #3 (+Y)",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (800\u2192360 N, LPSC) / ESTIMATED (Bell mm)",
+      "description": "Variable-thrust bipropellant engine throttling smoothly from 800 N down to 360 N during powered lunar descent.",
+      "specs": {
+        "Thrust": "360\u2013800 N (CONFIRMED)",
+        "Radial Clearance": "14 mm clear of IMAC"
+      },
+      "color_key": "nozzle_carbon",
+      "tex_role": "",
+      "color_hex": "#212126",
+      "is_shell": false,
+      "dims_mm": [
+        264.0,
+        264.0,
+        335.0
+      ],
+      "volume_litres": 1.159,
+      "triangles": 10368,
+      "archival_triangles": 12474,
+      "stl_file": "cad/stl/VIK_10_Engine_800N_PY.stl",
+      "explode_yup": [
+        0.0,
+        0.14,
+        -0.46
+      ],
+      "center_yup": [
+        0.0,
+        2.6125,
+        -0.58
+      ],
+      "bbox_yup": [
+        -0.132,
+        2.445,
+        -0.712,
+        0.132,
+        2.78,
+        -0.448
+      ]
+    },
+    {
+      "id": "VIK_10_Engine_800N_PY_Head",
+      "label": "800 N Throttleable Engine #3 (+Y) \u2014 Chamber, Gimbal & 8 Bolts",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Combustion chamber, injector head, thrust gimbal collar, and 8 mounting hex bolts.",
+      "specs": [
+        0,
+        460,
+        240
+      ],
+      "color_key": "titanium",
+      "tex_role": "",
+      "color_hex": "#b7b2a8",
+      "is_shell": false,
+      "dims_mm": [
+        156.0,
+        156.0,
+        116.0
+      ],
+      "volume_litres": 1.318,
+      "triangles": 3218,
+      "archival_triangles": 3218,
+      "stl_file": "cad/stl/VIK_10_Engine_800N_PY_Head.stl",
+      "explode_yup": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        2.842,
+        -0.58
+      ],
+      "bbox_yup": [
+        -0.078,
+        2.784,
+        -0.658,
+        0.078,
+        2.9,
+        -0.502
+      ]
+    },
+    {
+      "id": "VIK_11_Engine_800N_NY",
+      "label": "800 N Throttleable Engine #4 (-Y)",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (800\u2192360 N, LPSC) / ESTIMATED (Bell mm)",
+      "description": "Variable-thrust bipropellant engine throttling smoothly from 800 N down to 360 N during powered lunar descent.",
+      "specs": {
+        "Thrust": "360\u2013800 N (CONFIRMED)",
+        "Radial Clearance": "14 mm clear of IMAC"
+      },
+      "color_key": "nozzle_carbon",
+      "tex_role": "",
+      "color_hex": "#212126",
+      "is_shell": false,
+      "dims_mm": [
+        264.0,
+        264.0,
+        335.0
+      ],
+      "volume_litres": 1.159,
+      "triangles": 10368,
+      "archival_triangles": 12474,
+      "stl_file": "cad/stl/VIK_11_Engine_800N_NY.stl",
+      "explode_yup": [
+        0.0,
+        0.14,
+        0.46
+      ],
+      "center_yup": [
+        0.0,
+        2.6125,
+        0.58
+      ],
+      "bbox_yup": [
+        -0.132,
+        2.445,
+        0.448,
+        0.132,
+        2.78,
+        0.712
+      ]
+    },
+    {
+      "id": "VIK_11_Engine_800N_NY_Head",
+      "label": "800 N Throttleable Engine #4 (-Y) \u2014 Chamber, Gimbal & 8 Bolts",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Combustion chamber, injector head, thrust gimbal collar, and 8 mounting hex bolts.",
+      "specs": [
+        0,
+        -460,
+        240
+      ],
+      "color_key": "titanium",
+      "tex_role": "",
+      "color_hex": "#b7b2a8",
+      "is_shell": false,
+      "dims_mm": [
+        156.0,
+        156.0,
+        116.0
+      ],
+      "volume_litres": 1.318,
+      "triangles": 3218,
+      "archival_triangles": 3218,
+      "stl_file": "cad/stl/VIK_11_Engine_800N_NY_Head.stl",
+      "explode_yup": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        2.842,
+        0.58
+      ],
+      "bbox_yup": [
+        -0.078,
+        2.784,
+        0.502,
+        0.078,
+        2.9,
+        0.658
+      ]
+    },
+    {
+      "id": "VIK_12_Thrusters_58N_8x",
+      "label": "Vikram 8\u00d7 58 N Attitude Thrusters",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (8\u00d758 N, LPSC) / ESTIMATED (Dims)",
+      "description": "Eight 58 N reaction-control thrusters maintaining pitch/roll/yaw stability.",
+      "specs": {
+        "Thrust": "58 N each"
+      },
+      "color_key": "nozzle_carbon",
+      "tex_role": "",
+      "color_hex": "#212126",
+      "is_shell": false,
+      "dims_mm": [
+        1708.4,
+        1705.4,
+        105.7
+      ],
+      "volume_litres": 0.36,
+      "triangles": 5840,
+      "archival_triangles": 54224,
+      "stl_file": "cad/stl/VIK_12_Thrusters_58N_8x.stl",
+      "explode_yup": [
+        0.0,
+        0.26,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        2.8378,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.8542,
+        2.785,
+        -0.8527,
+        0.8542,
+        2.8907,
+        0.8527
+      ]
+    },
+    {
+      "id": "VIK_13_Thrusters_58N_Heads",
+      "label": "Vikram 58 N Valve Heads (8\u00d7)",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Titanium injector/solenoid valve heads.",
+      "specs": {},
+      "color_key": "titanium",
+      "tex_role": "",
+      "color_hex": "#b7b2a8",
+      "is_shell": false,
+      "dims_mm": [
+        1626.0,
+        1626.2,
+        46.5
+      ],
+      "volume_litres": 0.308,
+      "triangles": 2112,
+      "archival_triangles": 2720,
+      "stl_file": "cad/stl/VIK_13_Thrusters_58N_Heads.stl",
+      "explode_yup": [
+        0.0,
+        0.32,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        2.9006,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.813,
+        2.8773,
+        -0.8131,
+        0.813,
+        2.9238,
+        0.8131
+      ]
+    },
+    {
+      "id": "VIK_14_Feed_Manifold",
+      "label": "Vikram SS-316L Feed Manifold & Pipes",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Swept stainless feedlines routing MMH/MON-3 to all 4 \u00d7 800 N engines.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        1190.0,
+        1190.0,
+        588.0
+      ],
+      "volume_litres": 2.685,
+      "triangles": 4754,
+      "archival_triangles": 22096,
+      "stl_file": "cad/stl/VIK_14_Feed_Manifold.stl",
+      "explode_yup": [
+        0.0,
+        0.52,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        3.164,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.595,
+        2.87,
+        -0.595,
+        0.595,
+        3.458,
+        0.595
+      ]
+    },
+    {
+      "id": "VIK_15_TFCV_Block",
+      "label": "TFCV Flow Control Valve Block",
+      "group": "05_Vikram_Propulsion",
+      "complexity": "engineering",
+      "accuracy": "CONFIRMED (Component) / ESTIMATED (Dims)",
+      "description": "Throttleable Flow Control Valve modulating thrust from 800 N down to 360 N.",
+      "specs": {},
+      "color_key": "valves_red",
+      "tex_role": "",
+      "color_hex": "#cc2d28",
+      "is_shell": false,
+      "dims_mm": [
+        165.0,
+        165.0,
+        92.0
+      ],
+      "volume_litres": 2.505,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/VIK_15_TFCV_Block.stl",
+      "explode_yup": [
+        0.0,
+        0.48,
+        -0.22
+      ],
+      "center_yup": [
+        0.0,
+        3.045,
+        -0.23
+      ],
+      "bbox_yup": [
+        -0.0825,
+        2.999,
+        -0.3125,
+        0.0825,
+        3.091,
+        -0.1475
+      ]
+    },
+    {
+      "id": "VIK_SP_PX",
+      "label": "Vikram +Pitch (+X) Solar Panel Wing",
+      "group": "06_Vikram_Power_Avionics",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (738 W total, 3 wings) / ESTIMATED (Cutout mm)",
+      "description": "Side-mounted deep-indigo GaAs solar panel (+Pitch face in lm_clean_03.jpg).",
+      "specs": {
+        "Power": "738 W combined"
+      },
+      "color_key": "solar_gaas",
+      "tex_role": "solar_gaas",
+      "color_hex": "#1c1454",
+      "is_shell": true,
+      "dims_mm": [
+        120.2,
+        1540.0,
+        978.2
+      ],
+      "volume_litres": 41.14,
+      "triangles": 32,
+      "archival_triangles": 32,
+      "stl_file": "cad/stl/VIK_SP_PX.stl",
+      "explode_yup": [
+        0.82,
+        0.74,
+        0.0
+      ],
+      "center_yup": [
+        0.934,
+        3.505,
+        -0.0
+      ],
+      "bbox_yup": [
+        0.8739,
+        3.0159,
+        -0.77,
+        0.9941,
+        3.9941,
+        0.77
+      ]
+    },
+    {
+      "id": "VIK_SP_NX",
+      "label": "Vikram -Pitch (-X) Solar Panel Wing",
+      "group": "06_Vikram_Power_Avionics",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (3 wings) / ESTIMATED (Dims)",
+      "description": "Side-mounted GaAs solar panel recessed beneath the RAMBHA-LP stowed boom.",
+      "specs": {},
+      "color_key": "solar_gaas",
+      "tex_role": "solar_gaas",
+      "color_hex": "#1c1454",
+      "is_shell": true,
+      "dims_mm": [
+        114.4,
+        1540.0,
+        918.6
+      ],
+      "volume_litres": 39.67,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/VIK_SP_NX.stl",
+      "explode_yup": [
+        -0.82,
+        0.74,
+        0.0
+      ],
+      "center_yup": [
+        -0.934,
+        3.475,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.9912,
+        3.0157,
+        -0.77,
+        -0.8768,
+        3.9343,
+        0.77
+      ]
+    },
+    {
+      "id": "VIK_SP_PY_Stepped",
+      "label": "Vikram +Yaw (+Y) Stepped/Notched Solar Wing",
+      "group": "06_Vikram_Power_Avionics",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Cutout pattern im_clean_02.jpg) / ESTIMATED (mm)",
+      "description": "Authentic stepped & split +Yaw GaAs solar array contoured around ChaSTE vertical channel and lower corner sensors.",
+      "specs": {},
+      "color_key": "solar_gaas",
+      "tex_role": "solar_gaas",
+      "color_hex": "#1c1454",
+      "is_shell": true,
+      "dims_mm": [
+        1540.0,
+        120.2,
+        978.2
+      ],
+      "volume_litres": 32.32,
+      "triangles": 56,
+      "archival_triangles": 56,
+      "stl_file": "cad/stl/VIK_SP_PY_Stepped.stl",
+      "explode_yup": [
+        0.0,
+        0.74,
+        -0.82
+      ],
+      "center_yup": [
+        0.0,
+        3.505,
+        -0.934
+      ],
+      "bbox_yup": [
+        -0.77,
+        3.0159,
+        -0.9941,
+        0.77,
+        3.9941,
+        -0.8739
+      ]
+    },
+    {
+      "id": "VIK_SP_Standoffs",
+      "label": "Solar Wing Aluminum Standoff Struts",
+      "group": "06_Vikram_Power_Avionics",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Stand-off brackets mounting all solar panels off the gold MLI blankets.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        1848.0,
+        1142.0,
+        712.0
+      ],
+      "volume_litres": 0.52,
+      "triangles": 1824,
+      "archival_triangles": 2352,
+      "stl_file": "cad/stl/VIK_SP_Standoffs.stl",
+      "explode_yup": [
+        0.0,
+        0.68,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        3.475,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.924,
+        3.119,
+        -0.571,
+        0.924,
+        3.831,
+        0.571
+      ]
+    },
+    {
+      "id": "VIK_16_Avionics_OBC",
+      "label": "Vikram Avionics (OBC, LIRAP, TECE, RF)",
+      "group": "06_Vikram_Power_Avionics",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (Systems) / ESTIMATED (Packaging)",
+      "description": "Dual-redundant OBC, LIRAP laser gyro package, TECE throttle control, and X/S-band transponders.",
+      "specs": {},
+      "color_key": "avionics_blue",
+      "tex_role": "",
+      "color_hex": "#285b9e",
+      "is_shell": false,
+      "dims_mm": [
+        1365.0,
+        310.0,
+        205.0
+      ],
+      "volume_litres": 27.326,
+      "triangles": 24,
+      "archival_triangles": 24,
+      "stl_file": "cad/stl/VIK_16_Avionics_OBC.stl",
+      "explode_yup": [
+        0.0,
+        0.66,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        3.2,
+        -0.045
+      ],
+      "bbox_yup": [
+        -0.6825,
+        3.0975,
+        -0.2,
+        0.6825,
+        3.3025,
+        0.11
+      ]
+    },
+    {
+      "id": "VIK_17_LiIon_Batteries",
+      "label": "Vikram Li-ion Battery Modules (\u00d72)",
+      "group": "06_Vikram_Power_Avionics",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (Type) / ESTIMATED (Packaging)",
+      "description": "Space-grade Lithium-ion batteries powering descent & surface ops.",
+      "specs": {},
+      "color_key": "battery_green",
+      "tex_role": "",
+      "color_hex": "#267a4f",
+      "is_shell": false,
+      "dims_mm": [
+        1355.0,
+        290.0,
+        185.0
+      ],
+      "volume_litres": 21.996,
+      "triangles": 24,
+      "archival_triangles": 24,
+      "stl_file": "cad/stl/VIK_17_LiIon_Batteries.stl",
+      "explode_yup": [
+        0.0,
+        0.62,
+        0.24
+      ],
+      "center_yup": [
+        0.0,
+        3.16,
+        0.42
+      ],
+      "bbox_yup": [
+        -0.6775,
+        3.0675,
+        0.275,
+        0.6775,
+        3.2525,
+        0.565
+      ]
+    },
+    {
+      "id": "VIK_18_Reaction_Wheels",
+      "label": "Vikram 4\u00d7 Pyramidal Reaction Wheels",
+      "group": "06_Vikram_Power_Avionics",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (CAD label) / ESTIMATED (Dims)",
+      "description": "Four reaction wheels for fine-pointing attitude stabilization.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        1137.2,
+        936.8,
+        159.4
+      ],
+      "volume_litres": 10.553,
+      "triangles": 2000,
+      "archival_triangles": 2000,
+      "stl_file": "cad/stl/VIK_18_Reaction_Wheels.stl",
+      "explode_yup": [
+        0.0,
+        0.96,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        3.911,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.5686,
+        3.8313,
+        -0.4684,
+        0.5686,
+        3.9907,
+        0.4684
+      ]
+    },
+    {
+      "id": "VIK_19_RW_Stators",
+      "label": "Reaction Wheel Copper Stators (4\u00d7)",
+      "group": "06_Vikram_Power_Avionics",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Brushless-DC stator coils.",
+      "specs": {},
+      "color_key": "copper_antenna",
+      "tex_role": "",
+      "color_hex": "#cc6b23",
+      "is_shell": false,
+      "dims_mm": [
+        1131.4,
+        937.8,
+        123.4
+      ],
+      "volume_litres": 1.481,
+      "triangles": 4032,
+      "archival_triangles": 4032,
+      "stl_file": "cad/stl/VIK_19_RW_Stators.stl",
+      "explode_yup": [
+        0.0,
+        0.99,
+        0.0
+      ],
+      "center_yup": [
+        0.0,
+        3.911,
+        -0.0
+      ],
+      "bbox_yup": [
+        -0.5657,
+        3.8493,
+        -0.4689,
+        0.5657,
+        3.9727,
+        0.4689
+      ]
+    },
+    {
+      "id": "VIK_20a_Harness_Power_Red",
+      "label": "Vikram Red Power Bus Harness",
+      "group": "06_Vikram_Power_Avionics",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "High-current DC power cables linking Li-ion batteries to OBC & RWs.",
+      "specs": {},
+      "color_key": "harness_red",
+      "tex_role": "",
+      "color_hex": "#c62621",
+      "is_shell": false,
+      "dims_mm": [
+        136.0,
+        651.0,
+        652.0
+      ],
+      "volume_litres": 0.29,
+      "triangles": 2344,
+      "archival_triangles": 6560,
+      "stl_file": "cad/stl/VIK_20a_Harness_Power_Red.stl",
+      "explode_yup": [
+        -0.18,
+        0.74,
+        0.0
+      ],
+      "center_yup": [
+        -0.515,
+        3.548,
+        -0.0375
+      ],
+      "bbox_yup": [
+        -0.583,
+        3.222,
+        -0.363,
+        -0.447,
+        3.874,
+        0.288
+      ]
+    },
+    {
+      "id": "VIK_20b_Harness_Data_Blue",
+      "label": "Vikram Blue Data/MIL-STD Bus Harness",
+      "group": "06_Vikram_Power_Avionics",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Redundant telemetry & command bus linking OBC to sensors & star trackers.",
+      "specs": {},
+      "color_key": "harness_blue",
+      "tex_role": "",
+      "color_hex": "#266bd1",
+      "is_shell": false,
+      "dims_mm": [
+        136.0,
+        651.0,
+        652.0
+      ],
+      "volume_litres": 0.29,
+      "triangles": 2344,
+      "archival_triangles": 6560,
+      "stl_file": "cad/stl/VIK_20b_Harness_Data_Blue.stl",
+      "explode_yup": [
+        0.18,
+        0.74,
+        0.0
+      ],
+      "center_yup": [
+        0.515,
+        3.548,
+        -0.0375
+      ],
+      "bbox_yup": [
+        0.447,
+        3.222,
+        -0.363,
+        0.583,
+        3.874,
+        0.288
+      ]
+    },
+    {
+      "id": "VIK_20c_Harness_Sensor_Yellow",
+      "label": "Vikram Yellow Sensor/RF Coax Harness",
+      "group": "06_Vikram_Power_Avionics",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Shielded RF coax & sensor signal harness across equipment bays.",
+      "specs": {},
+      "color_key": "harness_yellow",
+      "tex_role": "",
+      "color_hex": "#eac61e",
+      "is_shell": false,
+      "dims_mm": [
+        1163.9,
+        114.0,
+        174.0
+      ],
+      "volume_litres": 0.191,
+      "triangles": 3786,
+      "archival_triangles": 3066,
+      "stl_file": "cad/stl/VIK_20c_Harness_Sensor_Yellow.stl",
+      "explode_yup": [
+        0.0,
+        0.62,
+        -0.18
+      ],
+      "center_yup": [
+        -0.0001,
+        3.18,
+        -0.21
+      ],
+      "bbox_yup": [
+        -0.582,
+        3.093,
+        -0.267,
+        0.5819,
+        3.267,
+        -0.153
+      ]
+    },
+    {
+      "id": "LEG_FL_01_Upper_Strut",
+      "label": "Landing Leg FL \u2014 Primary Strut & Boot",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (4 legs) / ESTIMATED (Dims)",
+      "description": "Reinforced telescoping main shock leg (Front-Left (-X,-Y)) wrapped in gold MLI boot.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": false,
+      "dims_mm": [
+        447.3,
+        447.3,
+        511.3
+      ],
+      "volume_litres": 5.594,
+      "triangles": 494,
+      "archival_triangles": 516,
+      "stl_file": "cad/stl/LEG_FL_01_Upper_Strut.stl",
+      "explode_yup": [
+        -0.62,
+        0.42,
+        0.62
+      ],
+      "center_yup": [
+        -0.8603,
+        2.8283,
+        0.8603
+      ],
+      "bbox_yup": [
+        -1.0839,
+        2.5727,
+        0.6366,
+        -0.6366,
+        3.084,
+        1.0839
+      ]
+    },
+    {
+      "id": "LEG_FL_02_Damper_Hydraulic",
+      "label": "Landing Leg FL \u2014 Hydraulic Damper Barrel",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.",
+      "specs": {},
+      "color_key": "olive_damper",
+      "tex_role": "",
+      "color_hex": "#47603d",
+      "is_shell": false,
+      "dims_mm": [
+        174.9,
+        174.8,
+        185.7
+      ],
+      "volume_litres": 1.557,
+      "triangles": 1004,
+      "archival_triangles": 1004,
+      "stl_file": "cad/stl/LEG_FL_02_Damper_Hydraulic.stl",
+      "explode_yup": [
+        -0.74,
+        0.34,
+        0.74
+      ],
+      "center_yup": [
+        -1.0543,
+        2.5869,
+        1.0543
+      ],
+      "bbox_yup": [
+        -1.1417,
+        2.494,
+        0.9669,
+        -0.9668,
+        2.6797,
+        1.1417
+      ]
+    },
+    {
+      "id": "LEG_FL_02b_Chrome_Piston",
+      "label": "Landing Leg FL \u2014 Chrome Hydraulic Piston Shaft",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        237.1,
+        237.1,
+        327.2
+      ],
+      "volume_litres": 0.669,
+      "triangles": 600,
+      "archival_triangles": 772,
+      "stl_file": "cad/stl/LEG_FL_02b_Chrome_Piston.stl",
+      "explode_yup": [
+        -0.8,
+        0.24,
+        0.8
+      ],
+      "center_yup": [
+        -1.1781,
+        2.4025,
+        1.1781
+      ],
+      "bbox_yup": [
+        -1.2966,
+        2.2389,
+        1.0595,
+        -1.0595,
+        2.5661,
+        1.2966
+      ]
+    },
+    {
+      "id": "LEG_FL_03_Coil_Spring",
+      "label": "Landing Leg FL \u2014 Helical Shock Spring & Retainer Seats",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED (Engineering Detail)",
+      "description": "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
+      "specs": {},
+      "color_key": "spring_steel",
+      "tex_role": "",
+      "color_hex": "#848e9e",
+      "is_shell": false,
+      "dims_mm": [
+        195.6,
+        195.7,
+        221.7
+      ],
+      "volume_litres": 0.483,
+      "triangles": 7172,
+      "archival_triangles": 10828,
+      "stl_file": "cad/stl/LEG_FL_03_Coil_Spring.stl",
+      "explode_yup": [
+        -0.89,
+        0.28,
+        0.89
+      ],
+      "center_yup": [
+        -1.1409,
+        2.4594,
+        1.1408
+      ],
+      "bbox_yup": [
+        -1.2387,
+        2.3486,
+        1.043,
+        -1.0431,
+        2.5703,
+        1.2387
+      ]
+    },
+    {
+      "id": "LEG_FL_04_VBraces",
+      "label": "Landing Leg FL \u2014 White V-Brace Struts",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "description": "Triangulated twin white tubular V-braces absorbing lateral touchdown loads.",
+      "specs": {},
+      "color_key": "white_strut",
+      "tex_role": "",
+      "color_hex": "#e8eaef",
+      "is_shell": false,
+      "dims_mm": [
+        685.9,
+        685.9,
+        391.6
+      ],
+      "volume_litres": 3.497,
+      "triangles": 1080,
+      "archival_triangles": 1392,
+      "stl_file": "cad/stl/LEG_FL_04_VBraces.stl",
+      "explode_yup": [
+        -0.56,
+        0.28,
+        0.56
+      ],
+      "center_yup": [
+        -0.7716,
+        2.7401,
+        0.7716
+      ],
+      "bbox_yup": [
+        -1.1146,
+        2.5443,
+        0.4287,
+        -0.4287,
+        2.9359,
+        1.1146
+      ]
+    },
+    {
+      "id": "LEG_FL_05_Clevis_Fasteners",
+      "label": "Landing Leg FL \u2014 Clevis Pins & Hex Bolts",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED (Engineering Detail)",
+      "description": "Machined pivot joints, clevis pins, and hex locking nuts securing leg struts.",
+      "specs": {},
+      "color_key": "steel_bolt",
+      "tex_role": "",
+      "color_hex": "#9ea5b2",
+      "is_shell": false,
+      "dims_mm": [
+        716.9,
+        716.9,
+        516.8
+      ],
+      "volume_litres": 0.433,
+      "triangles": 3368,
+      "archival_triangles": 32328,
+      "stl_file": "cad/stl/LEG_FL_05_Clevis_Fasteners.stl",
+      "explode_yup": [
+        -0.66,
+        0.38,
+        0.66
+      ],
+      "center_yup": [
+        -0.7665,
+        2.8076,
+        0.7665
+      ],
+      "bbox_yup": [
+        -1.1249,
+        2.5492,
+        0.408,
+        -0.408,
+        3.066,
+        1.1249
+      ]
+    },
+    {
+      "id": "FP_FL_01_Drum",
+      "label": "Footpad FL \u2014 Crushable Honeycomb Drum",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (\u00d8330 mm)",
+      "description": "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.",
+      "specs": {},
+      "color_key": "copper_footpad",
+      "tex_role": "copper_footpad",
+      "color_hex": "#93421c",
+      "is_shell": false,
+      "dims_mm": [
+        330.0,
+        329.8,
+        152.0
+      ],
+      "volume_litres": 9.703,
+      "triangles": 2012,
+      "archival_triangles": 2012,
+      "stl_file": "cad/stl/FP_FL_01_Drum.stl",
+      "explode_yup": [
+        -0.92,
+        0.04,
+        0.92
+      ],
+      "center_yup": [
+        -1.28,
+        2.146,
+        1.28
+      ],
+      "bbox_yup": [
+        -1.445,
+        2.07,
+        1.1151,
+        -1.115,
+        2.222,
+        1.4449
+      ]
+    },
+    {
+      "id": "FP_FL_02_Spider_Cap",
+      "label": "Footpad FL \u2014 Steel Spider-Rib Cap & Swivel",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.",
+      "specs": {},
+      "color_key": "steel_dark",
+      "tex_role": "",
+      "color_hex": "#33383f",
+      "is_shell": false,
+      "dims_mm": [
+        338.0,
+        337.8,
+        61.0
+      ],
+      "volume_litres": 0.827,
+      "triangles": 4312,
+      "archival_triangles": 6226,
+      "stl_file": "cad/stl/FP_FL_02_Spider_Cap.stl",
+      "explode_yup": [
+        -0.92,
+        0.12,
+        0.92
+      ],
+      "center_yup": [
+        -1.28,
+        2.2475,
+        1.28
+      ],
+      "bbox_yup": [
+        -1.449,
+        2.217,
+        1.1111,
+        -1.111,
+        2.278,
+        1.4489
+      ]
+    },
+    {
+      "id": "LEG_FR_01_Upper_Strut",
+      "label": "Landing Leg FR \u2014 Primary Strut & Boot",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (4 legs) / ESTIMATED (Dims)",
+      "description": "Reinforced telescoping main shock leg (Front-Right (+X,-Y)) wrapped in gold MLI boot.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": false,
+      "dims_mm": [
+        447.3,
+        447.3,
+        511.3
+      ],
+      "volume_litres": 5.594,
+      "triangles": 496,
+      "archival_triangles": 516,
+      "stl_file": "cad/stl/LEG_FR_01_Upper_Strut.stl",
+      "explode_yup": [
+        0.62,
+        0.42,
+        0.62
+      ],
+      "center_yup": [
+        0.8603,
+        2.8283,
+        0.8603
+      ],
+      "bbox_yup": [
+        0.6366,
+        2.5727,
+        0.6366,
+        1.0839,
+        3.084,
+        1.0839
+      ]
+    },
+    {
+      "id": "LEG_FR_02_Damper_Hydraulic",
+      "label": "Landing Leg FR \u2014 Hydraulic Damper Barrel",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.",
+      "specs": {},
+      "color_key": "olive_damper",
+      "tex_role": "",
+      "color_hex": "#47603d",
+      "is_shell": false,
+      "dims_mm": [
+        174.9,
+        174.8,
+        185.7
+      ],
+      "volume_litres": 1.557,
+      "triangles": 1004,
+      "archival_triangles": 1004,
+      "stl_file": "cad/stl/LEG_FR_02_Damper_Hydraulic.stl",
+      "explode_yup": [
+        0.74,
+        0.34,
+        0.74
+      ],
+      "center_yup": [
+        1.0543,
+        2.5869,
+        1.0543
+      ],
+      "bbox_yup": [
+        0.9668,
+        2.494,
+        0.9669,
+        1.1417,
+        2.6797,
+        1.1417
+      ]
+    },
+    {
+      "id": "LEG_FR_02b_Chrome_Piston",
+      "label": "Landing Leg FR \u2014 Chrome Hydraulic Piston Shaft",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        237.1,
+        237.1,
+        327.2
+      ],
+      "volume_litres": 0.669,
+      "triangles": 600,
+      "archival_triangles": 772,
+      "stl_file": "cad/stl/LEG_FR_02b_Chrome_Piston.stl",
+      "explode_yup": [
+        0.8,
+        0.24,
+        0.8
+      ],
+      "center_yup": [
+        1.1781,
+        2.4025,
+        1.1781
+      ],
+      "bbox_yup": [
+        1.0595,
+        2.2389,
+        1.0595,
+        1.2966,
+        2.5661,
+        1.2966
+      ]
+    },
+    {
+      "id": "LEG_FR_03_Coil_Spring",
+      "label": "Landing Leg FR \u2014 Helical Shock Spring & Retainer Seats",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED (Engineering Detail)",
+      "description": "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
+      "specs": {},
+      "color_key": "spring_steel",
+      "tex_role": "",
+      "color_hex": "#848e9e",
+      "is_shell": false,
+      "dims_mm": [
+        195.6,
+        195.7,
+        221.7
+      ],
+      "volume_litres": 0.483,
+      "triangles": 7172,
+      "archival_triangles": 10828,
+      "stl_file": "cad/stl/LEG_FR_03_Coil_Spring.stl",
+      "explode_yup": [
+        0.89,
+        0.28,
+        0.89
+      ],
+      "center_yup": [
+        1.1409,
+        2.4594,
+        1.1408
+      ],
+      "bbox_yup": [
+        1.0431,
+        2.3486,
+        1.043,
+        1.2387,
+        2.5703,
+        1.2387
+      ]
+    },
+    {
+      "id": "LEG_FR_04_VBraces",
+      "label": "Landing Leg FR \u2014 White V-Brace Struts",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "description": "Triangulated twin white tubular V-braces absorbing lateral touchdown loads.",
+      "specs": {},
+      "color_key": "white_strut",
+      "tex_role": "",
+      "color_hex": "#e8eaef",
+      "is_shell": false,
+      "dims_mm": [
+        695.8,
+        695.8,
+        391.0
+      ],
+      "volume_litres": 3.344,
+      "triangles": 1080,
+      "archival_triangles": 1392,
+      "stl_file": "cad/stl/LEG_FR_04_VBraces.stl",
+      "explode_yup": [
+        0.56,
+        0.28,
+        0.56
+      ],
+      "center_yup": [
+        0.7754,
+        2.7401,
+        0.7754
+      ],
+      "bbox_yup": [
+        0.4275,
+        2.5446,
+        0.4275,
+        1.1233,
+        2.9356,
+        1.1233
+      ]
+    },
+    {
+      "id": "LEG_FR_05_Clevis_Fasteners",
+      "label": "Landing Leg FR \u2014 Clevis Pins & Hex Bolts",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED (Engineering Detail)",
+      "description": "Machined pivot joints, clevis pins, and hex locking nuts securing leg struts.",
+      "specs": {},
+      "color_key": "steel_bolt",
+      "tex_role": "",
+      "color_hex": "#9ea5b2",
+      "is_shell": false,
+      "dims_mm": [
+        716.9,
+        716.9,
+        516.8
+      ],
+      "volume_litres": 0.433,
+      "triangles": 3368,
+      "archival_triangles": 32328,
+      "stl_file": "cad/stl/LEG_FR_05_Clevis_Fasteners.stl",
+      "explode_yup": [
+        0.66,
+        0.38,
+        0.66
+      ],
+      "center_yup": [
+        0.7665,
+        2.8076,
+        0.7665
+      ],
+      "bbox_yup": [
+        0.408,
+        2.5492,
+        0.408,
+        1.1249,
+        3.066,
+        1.1249
+      ]
+    },
+    {
+      "id": "FP_FR_01_Drum",
+      "label": "Footpad FR \u2014 Crushable Honeycomb Drum",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (\u00d8330 mm)",
+      "description": "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.",
+      "specs": {},
+      "color_key": "copper_footpad",
+      "tex_role": "copper_footpad",
+      "color_hex": "#93421c",
+      "is_shell": false,
+      "dims_mm": [
+        330.0,
+        329.8,
+        152.0
+      ],
+      "volume_litres": 9.703,
+      "triangles": 2012,
+      "archival_triangles": 2012,
+      "stl_file": "cad/stl/FP_FR_01_Drum.stl",
+      "explode_yup": [
+        0.92,
+        0.04,
+        0.92
+      ],
+      "center_yup": [
+        1.28,
+        2.146,
+        1.28
+      ],
+      "bbox_yup": [
+        1.115,
+        2.07,
+        1.1151,
+        1.445,
+        2.222,
+        1.4449
+      ]
+    },
+    {
+      "id": "FP_FR_02_Spider_Cap",
+      "label": "Footpad FR \u2014 Steel Spider-Rib Cap & Swivel",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.",
+      "specs": {},
+      "color_key": "steel_dark",
+      "tex_role": "",
+      "color_hex": "#33383f",
+      "is_shell": false,
+      "dims_mm": [
+        338.0,
+        337.8,
+        61.0
+      ],
+      "volume_litres": 0.827,
+      "triangles": 4312,
+      "archival_triangles": 6226,
+      "stl_file": "cad/stl/FP_FR_02_Spider_Cap.stl",
+      "explode_yup": [
+        0.92,
+        0.12,
+        0.92
+      ],
+      "center_yup": [
+        1.28,
+        2.2475,
+        1.28
+      ],
+      "bbox_yup": [
+        1.111,
+        2.217,
+        1.1111,
+        1.449,
+        2.278,
+        1.4489
+      ]
+    },
+    {
+      "id": "LEG_RL_01_Upper_Strut",
+      "label": "Landing Leg RL \u2014 Primary Strut & Boot",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (4 legs) / ESTIMATED (Dims)",
+      "description": "Reinforced telescoping main shock leg (Rear-Left (-X,+Y)) wrapped in gold MLI boot.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": false,
+      "dims_mm": [
+        447.3,
+        447.3,
+        511.3
+      ],
+      "volume_litres": 5.594,
+      "triangles": 494,
+      "archival_triangles": 516,
+      "stl_file": "cad/stl/LEG_RL_01_Upper_Strut.stl",
+      "explode_yup": [
+        -0.62,
+        0.42,
+        -0.62
+      ],
+      "center_yup": [
+        -0.8603,
+        2.8283,
+        -0.8603
+      ],
+      "bbox_yup": [
+        -1.0839,
+        2.5727,
+        -1.0839,
+        -0.6366,
+        3.084,
+        -0.6366
+      ]
+    },
+    {
+      "id": "LEG_RL_02_Damper_Hydraulic",
+      "label": "Landing Leg RL \u2014 Hydraulic Damper Barrel",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.",
+      "specs": {},
+      "color_key": "olive_damper",
+      "tex_role": "",
+      "color_hex": "#47603d",
+      "is_shell": false,
+      "dims_mm": [
+        174.9,
+        174.8,
+        185.7
+      ],
+      "volume_litres": 1.557,
+      "triangles": 1004,
+      "archival_triangles": 1004,
+      "stl_file": "cad/stl/LEG_RL_02_Damper_Hydraulic.stl",
+      "explode_yup": [
+        -0.74,
+        0.34,
+        -0.74
+      ],
+      "center_yup": [
+        -1.0543,
+        2.5869,
+        -1.0543
+      ],
+      "bbox_yup": [
+        -1.1417,
+        2.494,
+        -1.1417,
+        -0.9668,
+        2.6797,
+        -0.9669
+      ]
+    },
+    {
+      "id": "LEG_RL_02b_Chrome_Piston",
+      "label": "Landing Leg RL \u2014 Chrome Hydraulic Piston Shaft",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        237.1,
+        237.1,
+        327.2
+      ],
+      "volume_litres": 0.669,
+      "triangles": 600,
+      "archival_triangles": 772,
+      "stl_file": "cad/stl/LEG_RL_02b_Chrome_Piston.stl",
+      "explode_yup": [
+        -0.8,
+        0.24,
+        -0.8
+      ],
+      "center_yup": [
+        -1.1781,
+        2.4025,
+        -1.1781
+      ],
+      "bbox_yup": [
+        -1.2966,
+        2.2389,
+        -1.2966,
+        -1.0595,
+        2.5661,
+        -1.0595
+      ]
+    },
+    {
+      "id": "LEG_RL_03_Coil_Spring",
+      "label": "Landing Leg RL \u2014 Helical Shock Spring & Retainer Seats",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED (Engineering Detail)",
+      "description": "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
+      "specs": {},
+      "color_key": "spring_steel",
+      "tex_role": "",
+      "color_hex": "#848e9e",
+      "is_shell": false,
+      "dims_mm": [
+        195.6,
+        195.7,
+        221.7
+      ],
+      "volume_litres": 0.483,
+      "triangles": 7172,
+      "archival_triangles": 10828,
+      "stl_file": "cad/stl/LEG_RL_03_Coil_Spring.stl",
+      "explode_yup": [
+        -0.89,
+        0.28,
+        -0.89
+      ],
+      "center_yup": [
+        -1.1409,
+        2.4594,
+        -1.1408
+      ],
+      "bbox_yup": [
+        -1.2387,
+        2.3486,
+        -1.2387,
+        -1.0431,
+        2.5703,
+        -1.043
+      ]
+    },
+    {
+      "id": "LEG_RL_04_VBraces",
+      "label": "Landing Leg RL \u2014 White V-Brace Struts",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "description": "Triangulated twin white tubular V-braces absorbing lateral touchdown loads.",
+      "specs": {},
+      "color_key": "white_strut",
+      "tex_role": "",
+      "color_hex": "#e8eaef",
+      "is_shell": false,
+      "dims_mm": [
+        695.8,
+        695.8,
+        391.0
+      ],
+      "volume_litres": 3.344,
+      "triangles": 1080,
+      "archival_triangles": 1392,
+      "stl_file": "cad/stl/LEG_RL_04_VBraces.stl",
+      "explode_yup": [
+        -0.56,
+        0.28,
+        -0.56
+      ],
+      "center_yup": [
+        -0.7754,
+        2.7401,
+        -0.7754
+      ],
+      "bbox_yup": [
+        -1.1233,
+        2.5446,
+        -1.1233,
+        -0.4275,
+        2.9356,
+        -0.4275
+      ]
+    },
+    {
+      "id": "LEG_RL_05_Clevis_Fasteners",
+      "label": "Landing Leg RL \u2014 Clevis Pins & Hex Bolts",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED (Engineering Detail)",
+      "description": "Machined pivot joints, clevis pins, and hex locking nuts securing leg struts.",
+      "specs": {},
+      "color_key": "steel_bolt",
+      "tex_role": "",
+      "color_hex": "#9ea5b2",
+      "is_shell": false,
+      "dims_mm": [
+        716.9,
+        716.9,
+        516.8
+      ],
+      "volume_litres": 0.433,
+      "triangles": 3368,
+      "archival_triangles": 32328,
+      "stl_file": "cad/stl/LEG_RL_05_Clevis_Fasteners.stl",
+      "explode_yup": [
+        -0.66,
+        0.38,
+        -0.66
+      ],
+      "center_yup": [
+        -0.7665,
+        2.8076,
+        -0.7665
+      ],
+      "bbox_yup": [
+        -1.1249,
+        2.5492,
+        -1.1249,
+        -0.408,
+        3.066,
+        -0.408
+      ]
+    },
+    {
+      "id": "FP_RL_01_Drum",
+      "label": "Footpad RL \u2014 Crushable Honeycomb Drum",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (\u00d8330 mm)",
+      "description": "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.",
+      "specs": {},
+      "color_key": "copper_footpad",
+      "tex_role": "copper_footpad",
+      "color_hex": "#93421c",
+      "is_shell": false,
+      "dims_mm": [
+        330.0,
+        329.8,
+        152.0
+      ],
+      "volume_litres": 9.703,
+      "triangles": 2012,
+      "archival_triangles": 2012,
+      "stl_file": "cad/stl/FP_RL_01_Drum.stl",
+      "explode_yup": [
+        -0.92,
+        0.04,
+        -0.92
+      ],
+      "center_yup": [
+        -1.28,
+        2.146,
+        -1.28
+      ],
+      "bbox_yup": [
+        -1.445,
+        2.07,
+        -1.4449,
+        -1.115,
+        2.222,
+        -1.1151
+      ]
+    },
+    {
+      "id": "FP_RL_02_Spider_Cap",
+      "label": "Footpad RL \u2014 Steel Spider-Rib Cap & Swivel",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.",
+      "specs": {},
+      "color_key": "steel_dark",
+      "tex_role": "",
+      "color_hex": "#33383f",
+      "is_shell": false,
+      "dims_mm": [
+        338.0,
+        337.8,
+        61.0
+      ],
+      "volume_litres": 0.827,
+      "triangles": 4312,
+      "archival_triangles": 6226,
+      "stl_file": "cad/stl/FP_RL_02_Spider_Cap.stl",
+      "explode_yup": [
+        -0.92,
+        0.12,
+        -0.92
+      ],
+      "center_yup": [
+        -1.28,
+        2.2475,
+        -1.28
+      ],
+      "bbox_yup": [
+        -1.449,
+        2.217,
+        -1.4489,
+        -1.111,
+        2.278,
+        -1.1111
+      ]
+    },
+    {
+      "id": "LEG_RR_01_Upper_Strut",
+      "label": "Landing Leg RR \u2014 Primary Strut & Boot",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (4 legs) / ESTIMATED (Dims)",
+      "description": "Reinforced telescoping main shock leg (Rear-Right (+X,+Y)) wrapped in gold MLI boot.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": false,
+      "dims_mm": [
+        447.3,
+        447.3,
+        511.3
+      ],
+      "volume_litres": 5.594,
+      "triangles": 496,
+      "archival_triangles": 518,
+      "stl_file": "cad/stl/LEG_RR_01_Upper_Strut.stl",
+      "explode_yup": [
+        0.62,
+        0.42,
+        -0.62
+      ],
+      "center_yup": [
+        0.8603,
+        2.8283,
+        -0.8603
+      ],
+      "bbox_yup": [
+        0.6366,
+        2.5727,
+        -1.0839,
+        1.0839,
+        3.084,
+        -0.6366
+      ]
+    },
+    {
+      "id": "LEG_RR_02_Damper_Hydraulic",
+      "label": "Landing Leg RR \u2014 Hydraulic Damper Barrel",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Stepped hydraulic damper barrel with crushable honeycomb energy-absorber housing & threaded preload collar.",
+      "specs": {},
+      "color_key": "olive_damper",
+      "tex_role": "",
+      "color_hex": "#47603d",
+      "is_shell": false,
+      "dims_mm": [
+        174.9,
+        174.8,
+        185.7
+      ],
+      "volume_litres": 1.557,
+      "triangles": 1004,
+      "archival_triangles": 1004,
+      "stl_file": "cad/stl/LEG_RR_02_Damper_Hydraulic.stl",
+      "explode_yup": [
+        0.74,
+        0.34,
+        -0.74
+      ],
+      "center_yup": [
+        1.0543,
+        2.5869,
+        -1.0543
+      ],
+      "bbox_yup": [
+        0.9668,
+        2.494,
+        -1.1417,
+        1.1417,
+        2.6797,
+        -0.9669
+      ]
+    },
+    {
+      "id": "LEG_RR_02b_Chrome_Piston",
+      "label": "Landing Leg RR \u2014 Chrome Hydraulic Piston Shaft",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "study",
+      "accuracy": "ESTIMATED",
+      "description": "Precision hardened chrome piston shaft telescoping cleanly inside the upper damper barrel & lower coil spring.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        237.1,
+        237.1,
+        327.2
+      ],
+      "volume_litres": 0.669,
+      "triangles": 600,
+      "archival_triangles": 772,
+      "stl_file": "cad/stl/LEG_RR_02b_Chrome_Piston.stl",
+      "explode_yup": [
+        0.8,
+        0.24,
+        -0.8
+      ],
+      "center_yup": [
+        1.1781,
+        2.4025,
+        -1.1781
+      ],
+      "bbox_yup": [
+        1.0595,
+        2.2389,
+        -1.2966,
+        1.2966,
+        2.5661,
+        -1.0595
+      ]
+    },
+    {
+      "id": "LEG_RR_03_Coil_Spring",
+      "label": "Landing Leg RR \u2014 Helical Shock Spring & Retainer Seats",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED (Engineering Detail)",
+      "description": "Smooth helical spring with machined upper & lower retainer seats mounted concentric around the chrome piston rod.",
+      "specs": {},
+      "color_key": "spring_steel",
+      "tex_role": "",
+      "color_hex": "#848e9e",
+      "is_shell": false,
+      "dims_mm": [
+        195.6,
+        195.7,
+        221.7
+      ],
+      "volume_litres": 0.483,
+      "triangles": 7172,
+      "archival_triangles": 10828,
+      "stl_file": "cad/stl/LEG_RR_03_Coil_Spring.stl",
+      "explode_yup": [
+        0.89,
+        0.28,
+        -0.89
+      ],
+      "center_yup": [
+        1.1409,
+        2.4594,
+        -1.1408
+      ],
+      "bbox_yup": [
+        1.0431,
+        2.3486,
+        -1.2387,
+        1.2387,
+        2.5703,
+        -1.043
+      ]
+    },
+    {
+      "id": "LEG_RR_04_VBraces",
+      "label": "Landing Leg RR \u2014 White V-Brace Struts",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "description": "Triangulated twin white tubular V-braces absorbing lateral touchdown loads.",
+      "specs": {},
+      "color_key": "white_strut",
+      "tex_role": "",
+      "color_hex": "#e8eaef",
+      "is_shell": false,
+      "dims_mm": [
+        685.9,
+        685.9,
+        391.6
+      ],
+      "volume_litres": 3.497,
+      "triangles": 1080,
+      "archival_triangles": 1392,
+      "stl_file": "cad/stl/LEG_RR_04_VBraces.stl",
+      "explode_yup": [
+        0.56,
+        0.28,
+        -0.56
+      ],
+      "center_yup": [
+        0.7716,
+        2.7401,
+        -0.7716
+      ],
+      "bbox_yup": [
+        0.4287,
+        2.5443,
+        -1.1146,
+        1.1146,
+        2.9359,
+        -0.4287
+      ]
+    },
+    {
+      "id": "LEG_RR_05_Clevis_Fasteners",
+      "label": "Landing Leg RR \u2014 Clevis Pins & Hex Bolts",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED (Engineering Detail)",
+      "description": "Machined pivot joints, clevis pins, and hex locking nuts securing leg struts.",
+      "specs": {},
+      "color_key": "steel_bolt",
+      "tex_role": "",
+      "color_hex": "#9ea5b2",
+      "is_shell": false,
+      "dims_mm": [
+        716.9,
+        716.9,
+        516.8
+      ],
+      "volume_litres": 0.433,
+      "triangles": 3368,
+      "archival_triangles": 32328,
+      "stl_file": "cad/stl/LEG_RR_05_Clevis_Fasteners.stl",
+      "explode_yup": [
+        0.66,
+        0.38,
+        -0.66
+      ],
+      "center_yup": [
+        0.7665,
+        2.8076,
+        -0.7665
+      ],
+      "bbox_yup": [
+        0.408,
+        2.5492,
+        -1.1249,
+        1.1249,
+        3.066,
+        -0.408
+      ]
+    },
+    {
+      "id": "FP_RR_01_Drum",
+      "label": "Footpad RR \u2014 Crushable Honeycomb Drum",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (\u00d8330 mm)",
+      "description": "Cylindrical copper-amber crushable honeycomb footpad absorbing terminal lunar impact.",
+      "specs": {},
+      "color_key": "copper_footpad",
+      "tex_role": "copper_footpad",
+      "color_hex": "#93421c",
+      "is_shell": false,
+      "dims_mm": [
+        330.0,
+        329.8,
+        152.0
+      ],
+      "volume_litres": 9.703,
+      "triangles": 2012,
+      "archival_triangles": 2012,
+      "stl_file": "cad/stl/FP_RR_01_Drum.stl",
+      "explode_yup": [
+        0.92,
+        0.04,
+        -0.92
+      ],
+      "center_yup": [
+        1.28,
+        2.146,
+        -1.28
+      ],
+      "bbox_yup": [
+        1.115,
+        2.07,
+        -1.4449,
+        1.445,
+        2.222,
+        -1.1151
+      ]
+    },
+    {
+      "id": "FP_RR_02_Spider_Cap",
+      "label": "Footpad RR \u2014 Steel Spider-Rib Cap & Swivel",
+      "group": "07_Vikram_Landing_Gear",
+      "complexity": "engineering",
+      "accuracy": "ESTIMATED",
+      "description": "Radial stiffening spider-web cap, ball-socket swivel knuckle & touchdown sensor stud.",
+      "specs": {},
+      "color_key": "steel_dark",
+      "tex_role": "",
+      "color_hex": "#33383f",
+      "is_shell": false,
+      "dims_mm": [
+        338.0,
+        337.8,
+        61.0
+      ],
+      "volume_litres": 0.827,
+      "triangles": 4312,
+      "archival_triangles": 6226,
+      "stl_file": "cad/stl/FP_RR_02_Spider_Cap.stl",
+      "explode_yup": [
+        0.92,
+        0.12,
+        -0.92
+      ],
+      "center_yup": [
+        1.28,
+        2.2475,
+        -1.28
+      ],
+      "bbox_yup": [
+        1.111,
+        2.217,
+        -1.4489,
+        1.449,
+        2.278,
+        -1.1111
+      ]
+    },
+    {
+      "id": "SENS_01_Tripod_Mast",
+      "label": "Top Tripod Mast & Elevated RF Platform",
+      "group": "08_Vikram_Sensors_Payloads",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "description": "Elevated triangular mast supporting 3 omni TTC antennas and NASA's LRA.",
+      "specs": {},
+      "color_key": "gold_bright",
+      "tex_role": "",
+      "color_hex": "#f9cc2d",
+      "is_shell": false,
+      "dims_mm": [
+        720.4,
+        426.1,
+        541.6
+      ],
+      "volume_litres": 2.24,
+      "triangles": 700,
+      "archival_triangles": 880,
+      "stl_file": "cad/stl/SENS_01_Tripod_Mast.stl",
+      "explode_yup": [
+        0.12,
+        1.68,
+        0.24
+      ],
+      "center_yup": [
+        0.0853,
+        4.3492,
+        0.5379
+      ],
+      "bbox_yup": [
+        -0.2749,
+        4.0784,
+        0.3248,
+        0.4455,
+        4.62,
+        0.7509
+      ]
+    },
+    {
+      "id": "SENS_02_Omni_Antennas_3x",
+      "label": "3\u00d7 White Cylindrical S-Band/TTC Radomes",
+      "group": "08_Vikram_Sensors_Payloads",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (Visual lm_clean_01) / ESTIMATED (Dims)",
+      "description": "Three vertical omnidirectional RF antennas providing redundant Earth/Orbiter relay links.",
+      "specs": {},
+      "color_key": "ceramic_white",
+      "tex_role": "",
+      "color_hex": "#f2f2ea",
+      "is_shell": false,
+      "dims_mm": [
+        251.0,
+        84.0,
+        215.0
+      ],
+      "volume_litres": 0.95,
+      "triangles": 996,
+      "archival_triangles": 1284,
+      "stl_file": "cad/stl/SENS_02_Omni_Antennas_3x.stl",
+      "explode_yup": [
+        0.12,
+        1.92,
+        0.24
+      ],
+      "center_yup": [
+        0.1265,
+        4.7275,
+        0.56
+      ],
+      "bbox_yup": [
+        0.001,
+        4.62,
+        0.518,
+        0.252,
+        4.835,
+        0.602
+      ]
+    },
+    {
+      "id": "SENS_03_MGA_Dishes_3x",
+      "label": "X/S-Band Medium-Gain Dish Antennas (\u00d73)",
+      "group": "08_Vikram_Sensors_Payloads",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (Visual) / ESTIMATED (Dims)",
+      "description": "Three angled parabolic dishes flanking the central dome for direct-to-Earth telemetry.",
+      "specs": {},
+      "color_key": "copper_antenna",
+      "tex_role": "",
+      "color_hex": "#cc6b23",
+      "is_shell": false,
+      "dims_mm": [
+        1181.7,
+        777.6,
+        167.1
+      ],
+      "volume_litres": 1.324,
+      "triangles": 3986,
+      "archival_triangles": 24834,
+      "stl_file": "cad/stl/SENS_03_MGA_Dishes_3x.stl",
+      "explode_yup": [
+        -0.18,
+        1.52,
+        -0.18
+      ],
+      "center_yup": [
+        -0.0146,
+        4.1696,
+        -0.0367
+      ],
+      "bbox_yup": [
+        -0.6055,
+        4.086,
+        -0.4255,
+        0.5762,
+        4.2531,
+        0.3521
+      ]
+    },
+    {
+      "id": "SENS_04_LDV",
+      "label": "Laser Doppler Velocimeter (LDV)",
+      "group": "08_Vikram_Sensors_Payloads",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (New Ch-3 sensor, ISRO) / ESTIMATED (Dims)",
+      "description": "3-beam laser sensor measuring real-time 3-axis velocity relative to lunar terrain during descent.",
+      "specs": {},
+      "color_key": "ceramic_white",
+      "tex_role": "",
+      "color_hex": "#f2f2ea",
+      "is_shell": false,
+      "dims_mm": [
+        387.0,
+        387.0,
+        316.0
+      ],
+      "volume_litres": 14.485,
+      "triangles": 28,
+      "archival_triangles": 28,
+      "stl_file": "cad/stl/SENS_04_LDV.stl",
+      "explode_yup": [
+        -0.78,
+        0.92,
+        -0.78
+      ],
+      "center_yup": [
+        -0.77,
+        3.875,
+        -0.77
+      ],
+      "bbox_yup": [
+        -0.9635,
+        3.717,
+        -0.9635,
+        -0.5765,
+        4.033,
+        -0.5765
+      ]
+    },
+    {
+      "id": "SENS_05_LASA",
+      "label": "Laser Altimeter (LASA)",
+      "group": "08_Vikram_Sensors_Payloads",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (ISRO) / ESTIMATED (Dims)",
+      "description": "Downward laser altimeter measuring precise height above the Moon during terminal descent.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": false,
+      "dims_mm": [
+        310.0,
+        310.0,
+        250.2
+      ],
+      "volume_litres": 6.435,
+      "triangles": 284,
+      "archival_triangles": 284,
+      "stl_file": "cad/stl/SENS_05_LASA.stl",
+      "explode_yup": [
+        -0.78,
+        0.46,
+        -0.78
+      ],
+      "center_yup": [
+        -0.815,
+        3.21,
+        -0.815
+      ],
+      "bbox_yup": [
+        -0.97,
+        3.0849,
+        -0.97,
+        -0.66,
+        3.3351,
+        -0.66
+      ]
+    },
+    {
+      "id": "SENS_06_KaRA",
+      "label": "Ka-Band Radar Altimeter (KaRA)",
+      "group": "08_Vikram_Sensors_Payloads",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (ISRO) / ESTIMATED (Dims)",
+      "description": "Ka-band radar altimeter measuring slant range and altitude from orbit through braking.",
+      "specs": {},
+      "color_key": "ceramic_white",
+      "tex_role": "",
+      "color_hex": "#f2f2ea",
+      "is_shell": false,
+      "dims_mm": [
+        420.4,
+        420.4,
+        326.4
+      ],
+      "volume_litres": 18.713,
+      "triangles": 28,
+      "archival_triangles": 28,
+      "stl_file": "cad/stl/SENS_06_KaRA.stl",
+      "explode_yup": [
+        0.78,
+        0.92,
+        -0.78
+      ],
+      "center_yup": [
+        0.78,
+        3.855,
+        -0.78
+      ],
+      "bbox_yup": [
+        0.5698,
+        3.6918,
+        -0.9902,
+        0.9902,
+        4.0182,
+        -0.5698
+      ]
+    },
+    {
+      "id": "SENS_07_LHDAC_Cameras",
+      "label": "LHDAC Hazard Avoidance & LI Cameras",
+      "group": "08_Vikram_Sensors_Payloads",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (ISRO) / ESTIMATED (Dims)",
+      "description": "Optical cameras scanning craters/boulders in real time for autonomous hazard avoidance.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        1311.0,
+        173.3,
+        617.4
+      ],
+      "volume_litres": 4.641,
+      "triangles": 1036,
+      "archival_triangles": 1036,
+      "stl_file": "cad/stl/SENS_07_LHDAC_Cameras.stl",
+      "explode_yup": [
+        0.0,
+        0.76,
+        0.76
+      ],
+      "center_yup": [
+        0.0365,
+        3.5612,
+        0.8684
+      ],
+      "bbox_yup": [
+        -0.619,
+        3.2525,
+        0.7817,
+        0.692,
+        3.8699,
+        0.955
+      ]
+    },
+    {
+      "id": "SENS_08_LHVC_Star_Sensors",
+      "label": "LHVC Mast, LPDC & Dual Star Sensors",
+      "group": "08_Vikram_Sensors_Payloads",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (ISRO) / ESTIMATED (Dims)",
+      "description": "Horizontal velocity camera boom & micro star trackers providing inertial orientation.",
+      "specs": {},
+      "color_key": "ceramic_white",
+      "tex_role": "",
+      "color_hex": "#f2f2ea",
+      "is_shell": false,
+      "dims_mm": [
+        1114.0,
+        1274.0,
+        368.0
+      ],
+      "volume_litres": 9.759,
+      "triangles": 3268,
+      "archival_triangles": 3476,
+      "stl_file": "cad/stl/SENS_08_LHVC_Star_Sensors.stl",
+      "explode_yup": [
+        0.42,
+        1.22,
+        -0.18
+      ],
+      "center_yup": [
+        0.078,
+        4.111,
+        -0.458
+      ],
+      "bbox_yup": [
+        -0.479,
+        3.927,
+        -1.095,
+        0.635,
+        4.295,
+        0.179
+      ]
+    },
+    {
+      "id": "PAY_01_RAMBHA_LP",
+      "label": "RAMBHA-LP Langmuir Probe & 1 m Boom",
+      "group": "08_Vikram_Sensors_Payloads",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (\u00d850 mm, 1 m boom, SPL/ISRO)",
+      "description": "Plasma density sensor on deployable 1-meter CFRP boom clearing the lander's plasma sheath.",
+      "specs": {
+        "Probe": "\u00d850 mm metallic sphere",
+        "Boom": "~1000 mm CFRP"
+      },
+      "color_key": "cfrp_dark",
+      "tex_role": "",
+      "color_hex": "#282d35",
+      "is_shell": false,
+      "dims_mm": [
+        90.0,
+        1090.0,
+        92.0
+      ],
+      "volume_litres": 1.135,
+      "triangles": 4494,
+      "archival_triangles": 8150,
+      "stl_file": "cad/stl/PAY_01_RAMBHA_LP.stl",
+      "explode_yup": [
+        -0.98,
+        1.12,
+        0.24
+      ],
+      "center_yup": [
+        -0.771,
+        4.041,
+        0.059
+      ],
+      "bbox_yup": [
+        -0.816,
+        3.995,
+        -0.486,
+        -0.726,
+        4.087,
+        0.604
+      ]
+    },
+    {
+      "id": "PAY_02_ChaSTE",
+      "label": "ChaSTE Thermal Conductivity Probe",
+      "group": "08_Vikram_Sensors_Payloads",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (10 RTDs, ~10 cm depth, ISRO)",
+      "description": "Controlled penetration probe measuring temperature profile & thermal conductivity of South Polar lunar regolith.",
+      "specs": {
+        "Sensors": "10 RTD bands",
+        "Penetration": "~10 cm"
+      },
+      "color_key": "copper_antenna",
+      "tex_role": "",
+      "color_hex": "#cc6b23",
+      "is_shell": false,
+      "dims_mm": [
+        130.0,
+        118.0,
+        760.0
+      ],
+      "volume_litres": 6.226,
+      "triangles": 1606,
+      "archival_triangles": 2256,
+      "stl_file": "cad/stl/PAY_02_ChaSTE.stl",
+      "explode_yup": [
+        0.0,
+        0.42,
+        -0.94
+      ],
+      "center_yup": [
+        0.0,
+        3.255,
+        -0.938
+      ],
+      "bbox_yup": [
+        -0.065,
+        2.875,
+        -0.997,
+        0.065,
+        3.635,
+        -0.879
+      ]
+    },
+    {
+      "id": "PAY_03_ILSA",
+      "label": "ILSA Lunar MEMS Seismometer",
+      "group": "08_Vikram_Sensors_Payloads",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (3-axis MEMS, LEOS/ISRO) / ESTIMATED (Dims)",
+      "description": "Triple-axis MEMS seismometer dropped onto lunar regolith beside the ramp to measure moonquakes.",
+      "specs": {},
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": false,
+      "dims_mm": [
+        260.0,
+        121.0,
+        260.0
+      ],
+      "volume_litres": 7.06,
+      "triangles": 1020,
+      "archival_triangles": 1020,
+      "stl_file": "cad/stl/PAY_03_ILSA.stl",
+      "explode_yup": [
+        0.0,
+        0.74,
+        1.08
+      ],
+      "center_yup": [
+        0.0,
+        3.59,
+        0.9375
+      ],
+      "bbox_yup": [
+        -0.13,
+        3.46,
+        0.877,
+        0.13,
+        3.72,
+        0.998
+      ]
+    },
+    {
+      "id": "PAY_04_NASA_LRA",
+      "label": "NASA Laser Retroreflector Array (LRA)",
+      "group": "08_Vikram_Sensors_Payloads",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (51.1\u00d716.5 mm, 8 corner-cubes, NASA GSFC)",
+      "description": "Passive NASA gold hemispherical dome housing eight 1.27 cm corner-cube prisms for decades of laser ranging.",
+      "specs": {
+        "Diameter": "51.1 mm",
+        "Height": "16.5 mm"
+      },
+      "color_key": "gold_bright",
+      "tex_role": "",
+      "color_hex": "#f9cc2d",
+      "is_shell": false,
+      "dims_mm": [
+        52.0,
+        52.0,
+        26.0
+      ],
+      "volume_litres": 0.037,
+      "triangles": 4162,
+      "archival_triangles": 4228,
+      "stl_file": "cad/stl/PAY_04_NASA_LRA.stl",
+      "explode_yup": [
+        0.16,
+        2.06,
+        0.34
+      ],
+      "center_yup": [
+        0.126,
+        4.633,
+        0.618
+      ],
+      "bbox_yup": [
+        0.1,
+        4.62,
+        0.592,
+        0.152,
+        4.646,
+        0.644
+      ]
+    },
+    {
+      "id": "RAMP_01_Seg1_Inner",
+      "label": "Rover Ramp Segment 1 (Cutout Bridge Deck)",
+      "group": "09_Ramp_Pragyan_Rover",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual rover_views.jpg) / ESTIMATED (mm)",
+      "description": "Inner deployable bridge ramp with wheel guide rails and weight-saving cutouts.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        788.0,
+        900.0,
+        66.0
+      ],
+      "volume_litres": 16.834,
+      "triangles": 100,
+      "archival_triangles": 100,
+      "stl_file": "cad/stl/RAMP_01_Seg1_Inner.stl",
+      "explode_yup": [
+        0.0,
+        0.46,
+        0.68
+      ],
+      "center_yup": [
+        0.0,
+        2.961,
+        0.39
+      ],
+      "bbox_yup": [
+        -0.394,
+        2.928,
+        -0.06,
+        0.394,
+        2.994,
+        0.84
+      ]
+    },
+    {
+      "id": "RAMP_02_Seg2_Outer_Door",
+      "label": "Rover Ramp Segment 2 (Outer India/ISRO Door)",
+      "group": "09_Ramp_Pragyan_Rover",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (Visual lm_clean_01.jpg) / ESTIMATED (mm)",
+      "description": "Outer hinged door displaying optical calibration checkerboards, Tricolor national plaque & ISRO emblem.",
+      "specs": {},
+      "color_key": "ramp_black",
+      "tex_role": "ramp_door",
+      "color_hex": "#191c21",
+      "is_shell": true,
+      "dims_mm": [
+        812.0,
+        36.0,
+        1100.0
+      ],
+      "volume_litres": 25.438,
+      "triangles": 80,
+      "archival_triangles": 80,
+      "stl_file": "cad/stl/RAMP_02_Seg2_Outer_Door.stl",
+      "explode_yup": [
+        0.0,
+        0.62,
+        0.86
+      ],
+      "center_yup": [
+        0.0,
+        3.515,
+        0.882
+      ],
+      "bbox_yup": [
+        -0.406,
+        2.965,
+        0.864,
+        0.406,
+        4.065,
+        0.9
+      ]
+    },
+    {
+      "id": "PRAG_01_Chassis_Payloads",
+      "label": "Pragyan Rover Chassis, NavCams, APXS & LIBS",
+      "group": "09_Ramp_Pragyan_Rover",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (917\u00d7750\u00d7397 mm, 26 kg, ISRO)",
+      "description": "Six-wheeled 26 kg robotic rover housing twin 1 MP stereo NavCams, APXS, and LIBS spectrometers.",
+      "specs": {
+        "Dimensions": "917 \u00d7 750 \u00d7 397 mm",
+        "Mass": "26 kg"
+      },
+      "color_key": "gold_mli",
+      "tex_role": "gold_mli",
+      "color_hex": "#efba21",
+      "is_shell": false,
+      "dims_mm": [
+        578.0,
+        915.0,
+        275.0
+      ],
+      "volume_litres": 90.393,
+      "triangles": 462,
+      "archival_triangles": 566,
+      "stl_file": "cad/stl/PRAG_01_Chassis_Payloads.stl",
+      "explode_yup": [
+        0.0,
+        0.56,
+        0.98
+      ],
+      "center_yup": [
+        0.0,
+        3.2415,
+        0.3605
+      ],
+      "bbox_yup": [
+        -0.289,
+        3.104,
+        -0.097,
+        0.289,
+        3.379,
+        0.818
+      ]
+    },
+    {
+      "id": "PRAG_02_Solar_Panel_50W",
+      "label": "Pragyan 50 W Deployable Solar Panel",
+      "group": "09_Ramp_Pragyan_Rover",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (50 W, ISRO)",
+      "description": "Single-wing 50 W GaAs solar panel hinging upright after egress to catch low South Polar sunlight.",
+      "specs": {
+        "Power": "50 W peak"
+      },
+      "color_key": "solar_gaas",
+      "tex_role": "solar_gaas",
+      "color_hex": "#1c1454",
+      "is_shell": false,
+      "dims_mm": [
+        505.0,
+        650.0,
+        18.0
+      ],
+      "volume_litres": 5.909,
+      "triangles": 12,
+      "archival_triangles": 12,
+      "stl_file": "cad/stl/PRAG_02_Solar_Panel_50W.stl",
+      "explode_yup": [
+        0.0,
+        0.84,
+        0.98
+      ],
+      "center_yup": [
+        0.0,
+        3.34,
+        0.35
+      ],
+      "bbox_yup": [
+        -0.2525,
+        3.331,
+        0.025,
+        0.2525,
+        3.349,
+        0.675
+      ]
+    },
+    {
+      "id": "PRAG_03_Rocker_Bogie",
+      "label": "Pragyan Rocker-Bogie Suspension Linkage",
+      "group": "09_Ramp_Pragyan_Rover",
+      "complexity": "study",
+      "accuracy": "CONFIRMED (Type, ISRO) / ESTIMATED (Dims)",
+      "description": "Passive rocker-bogie differential suspension keeping all 6 wheels grounded over lunar rocks.",
+      "specs": {},
+      "color_key": "alu_silver",
+      "tex_role": "",
+      "color_hex": "#c1c6d1",
+      "is_shell": false,
+      "dims_mm": [
+        688.0,
+        740.6,
+        205.6
+      ],
+      "volume_litres": 0.966,
+      "triangles": 1692,
+      "archival_triangles": 33452,
+      "stl_file": "cad/stl/PRAG_03_Rocker_Bogie.stl",
+      "explode_yup": [
+        0.0,
+        0.42,
+        0.98
+      ],
+      "center_yup": [
+        0.0,
+        3.1362,
+        0.3653
+      ],
+      "bbox_yup": [
+        -0.344,
+        3.0334,
+        -0.005,
+        0.344,
+        3.239,
+        0.7356
+      ]
+    },
+    {
+      "id": "PRAG_04_Wheels_6x",
+      "label": "Pragyan 6\u00d7 Spoked Gold Titanium Wheels",
+      "group": "09_Ramp_Pragyan_Rover",
+      "complexity": "general",
+      "accuracy": "CONFIRMED (6 wheels, ISRO) / ESTIMATED (\u00d8180 mm)",
+      "description": "Six independently driven BLDC spoked metallic-gold lunar wheels.",
+      "specs": {
+        "Wheel \u00d8": "~180 mm (EST.)"
+      },
+      "color_key": "wheel_gold",
+      "tex_role": "",
+      "color_hex": "#dba328",
+      "is_shell": false,
+      "dims_mm": [
+        746.0,
+        910.0,
+        180.0
+      ],
+      "volume_litres": 3.542,
+      "triangles": 7968,
+      "archival_triangles": 12504,
+      "stl_file": "cad/stl/PRAG_04_Wheels_6x.stl",
+      "explode_yup": [
+        0.0,
+        0.32,
+        0.98
+      ],
+      "center_yup": [
+        0.0,
+        3.044,
+        0.365
+      ],
+      "bbox_yup": [
+        -0.373,
+        2.954,
+        -0.09,
+        0.373,
+        3.134,
+        0.82
+      ]
+    }
+  ],
+  "web_opt_glb_mb": 6.06
+}

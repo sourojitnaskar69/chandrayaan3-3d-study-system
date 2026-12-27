@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Chandrayaan-3 3D Study System — Vikram, Pragyan &amp; Propulsion Module</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="badge">ISRO · CHANDRAYAAN-3</span>
+        <div class="titles">
+          <h1 id="t-title">Vikram, Pragyan &amp; Propulsion Module — 3D Study System</h1>
+          <span class="sub" id="t-subtitle">FreeCAD 26.3 B-Rep · 134 Separated Parts · Open Source</span>
+        </div>
+      </div>
+      <div class="topbar-controls">
+        <div class="seg" id="langSwitch" title="Language / भाषा / ভাষা">
+          <button data-lang="en" class="active">EN</button>
+          <button data-lang="hi">हिन्दी</button>
+          <button data-lang="bn">বাংলা</button>
+        </div>
+        <button id="btnMenuLeft" class="icon-btn mobile-only" aria-label="Parts">☰</button>
+        <button id="btnMenuRight" class="icon-btn mobile-only" aria-label="Inspector">ℹ</button>
+      </div>
+    </header>
+
+    <!-- Primary Tab Navigation -->
+    <nav class="tabbar">
+      <button data-tab="explore" class="active" id="tab-explore">🛰 3D Explorer</button>
+      <button data-tab="animate" id="tab-animate">▶ Mission Animations</button>
+      <button data-tab="sim" id="tab-sim">🚀 Moon Landing Simulator</button>
+      <button data-tab="tutor" id="tab-tutor">🤖 AI Tutor &amp; Quiz</button>
+    </nav>
+
+    <!-- Mode Toolbar: 3 Complexity Modes + Nested 4 Visual Modes -->
+    <section class="modebar" id="modebar">
+      <div class="mode-group">
+        <span class="mode-lbl" id="lbl-complexity">Complexity:</span>
+        <div class="seg" id="compSwitch">
+          <button data-comp="general" id="btn-comp-general">General</button>
+          <button data-comp="study" class="active" id="btn-comp-study">Study</button>
+          <button data-comp="engineering" id="btn-comp-engineering">Engineering</button>
+        </div>
+      </div>
+      <div class="mode-group">
+        <span class="mode-lbl" id="lbl-view">View Style:</span>
+        <div class="seg" id="viewSwitch">
+          <button data-style="drawing" id="btn-style-drawing">Drawing</button>
+          <button data-style="stl" id="btn-style-stl">3D / STL</button>
+          <button data-style="cad" id="btn-style-cad">Colored CAD</button>
+          <button data-style="real" class="active" id="btn-style-real">Real Explainer</button>
+        </div>
+      </div>
+      <div class="mode-group actions-compact">
+        <button id="btnCutaway" class="chip">Cutaway</button>
+        <button id="btnPullMode" class="chip">Pull Part</button>
+        <button id="btnMeasure" class="chip" style="display:none;">Measure</button>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <!-- Left Drawer: Parts Tree -->
+      <aside class="drawer left" id="leftDrawer">
+        <input id="partSearch" class="search" type="search" placeholder="Search parts (ChaSTE, spring, bolt, 780L...)" />
+        <div class="row-actions">
+          <button id="btnShowAll" class="sm">Show All</button>
+          <button id="btnSnapAll" class="sm">Snap Pulled Back</button>
+        </div>
+        <div class="parts-count" id="partsCount">Loading CAD assembly…</div>
+        <div id="partsTree"></div>
+      </aside>
+
+      <!-- Main 3D Viewport -->
+      <main class="viewport" id="viewport">
+        <canvas id="canvas3d"></canvas>
+
+        <!-- Loading overlay -->
+        <div class="loading" id="loadingOverlay">
+          <div class="spinner"></div>
+          <div id="loadingText">Loading FreeCAD 26.3 PBR Model (134 parts)…</div>
+        </div>
+
+        <!-- Floating HUD -->
+        <div class="hud-top" id="hudTop">
+          <span id="hudHint">Orbit: Drag · Zoom: Scroll/Pinch · Pan: Right/2-Finger · Tap Part or <b>i</b></span>
+        </div>
+
+        <!-- Floating Measurement / Caliper Readout -->
+        <div class="caliper-hud" id="caliperHud" style="display:none;"></div>
+
+        <!-- Floating Animation Overlay -->
+        <div class="float-panel" id="animPanel" style="display:none;">
+          <div class="fp-title" id="animTitle">Mission Sequence Animations</div>
+          <div class="btn-col">
+            <button data-anim="launch" class="active">1. Full Integrated Stack (Launch)</button>
+            <button data-anim="separate">2. LVA Drop &amp; PM–Vikram Separation</button>
+            <button data-anim="descent">3. Powered Descent &amp; Touchdown</button>
+            <button data-anim="deploy">4. Ramp Unfold + Pragyan + Payloads</button>
+          </div>
+          <div class="anim-caption" id="animCaption"></div>
+          <div class="row-actions" style="margin-top:8px;">
+            <button id="btnAnimPlay" class="sm active">▶ Play / Pause</button>
+            <button id="btnAnimReset" class="sm">↺ Reset</button>
+          </div>
+        </div>
+
+        <!-- Floating Moon Landing Simulator Overlay -->
+        <div class="float-panel sim-panel" id="simPanel" style="display:none;">
+          <div class="fp-title" id="simTitle">Moon Landing Simulator (1.62 m/s²)</div>
+          <div class="sim-canvas-wrap"><canvas id="simCanvas2d" width="320" height="190"></canvas></div>
+          <div class="sim-telemetry">
+            <div><label>Altitude</label><b id="simAlt">120.0 m</b></div>
+            <div><label>Vert. Vel</label><b id="simVy">-12.0 m/s</b></div>
+            <div><label>Horiz. Vel</label><b id="simVx">8.0 m/s</b></div>
+            <div><label>Fuel</label><b id="simFuel">100%</b></div>
+            <div><label>Tilt</label><b id="simTilt">0°</b></div>
+            <div><label>Thrust</label><b id="simThrust">0 N</b></div>
+          </div>
+          <div class="sim-status" id="simStatus">Press Start — land softly (&lt; 3 m/s) inside the green pad!</div>
+          <div class="sim-controls">
+            <label>Throttle (4× 360–800 N): <span id="simThrLbl">60%</span></label>
+            <input type="range" id="simThrottle" min="0" max="100" value="60" />
+            <div class="row-actions">
+              <button id="btnTiltL" class="sm">◄ Tilt Left</button>
+              <button id="btnBurn" class="sm active">🔥 Burn</button>
+              <button id="btnTiltR" class="sm">Tilt Right ►</button>
+            </div>
+            <div class="row-actions" style="margin-top:6px;">
+              <button id="btnSimStart" class="sm primary">Start / Reset</button>
+            </div>
+          </div>
+          <p class="sim-note" id="simSimplified">
+            <b>Simplified Physics Notice:</b> 2D planar motion, uniform Moon gravity (1.62 m/s²), constant Isp (~315 s est.), rigid ground, no lunar dust plume interaction. Uses real LPSC throttle band (360–800 N/engine).
+          </p>
+        </div>
+
+        <!-- Floating AI Tutor & Quiz Overlay -->
+        <div class="float-panel tutor-panel" id="tutorPanel" style="display:none;">
+          <div class="tutor-tabs">
+            <button data-ttab="chat" class="active">AI Tutor</button>
+            <button data-ttab="quiz">Quiz</button>
+          </div>
+          <div id="tutorChatPane">
+            <div class="chat-log" id="chatLog"></div>
+            <div class="chat-input-row">
+              <input id="chatInput" type="text" placeholder="Ask about Vikram, ChaSTE, 800N engines, Pragyan…" />
+              <button id="btnChatSend" class="sm primary">Ask</button>
+            </div>
+            <details class="proxy-cfg">
+              <summary>Serverless Proxy Settings (no API key in frontend!)</summary>
+              <input id="proxyUrl" type="url" placeholder="https://your-worker.workers.dev/api/tutor" />
+              <button id="btnSaveProxy" class="sm" style="margin-top:4px;">Save Proxy URL</button>
+              <p class="tiny">Deploy <code>proxy/cloudflare-worker.js</code> or <code>proxy/api/tutor.js</code> with <code>GEMINI_API_KEY</code> stored in server env vars only.</p>
+            </details>
+          </div>
+          <div id="tutorQuizPane" style="display:none;"></div>
+        </div>
+
+        <!-- Camera Preset Strip -->
+        <div class="cam-strip" id="camStrip">
+          <button data-cam="front">Front (-Y)</button>
+          <button data-cam="back">Back (+Y)</button>
+          <button data-cam="left">Left (-X)</button>
+          <button data-cam="right">Right (+X)</button>
+          <button data-cam="top">Top (+Z)</button>
+          <button data-cam="bottom">Bottom (-Z)</button>
+          <button data-cam="leg">Suspension</button>
+          <button data-cam="iso" class="active">Iso</button>
+        </div>
+      </main>
+
+      <!-- Right Drawer: Part Inspector (opened via tap or `i` button) -->
+      <aside class="drawer right" id="rightDrawer">
+        <div id="inspectorBody"></div>
+      </aside>
+    </div>
+
+    <!-- Bottom Explode Bar ("Take apart" 0–100% + "Reassemble all") -->
+    <footer class="bottombar">
+      <div class="explode-box">
+        <label for="explodeSlider" id="lbl-takeapart">Take apart</label>
+        <input id="explodeSlider" type="range" min="0" max="100" value="0" />
+        <span id="explodePct" class="pct">0%</span>
+        <button id="btnReassemble" class="primary sm">Reassemble all</button>
+      </div>
+      <div class="footer-meta">
+        <a href="cad/step/Chandrayaan3_Final.step" download class="dl-link" title="Download STEP">STEP</a>
+        <a href="models/chandrayaan3_final_pbr.glb" download class="dl-link" title="Download PBR GLB">GLB</a>
+        <span class="ver" id="lbl-footer-note">MIT + CC-BY-4.0 · Camera zoom &amp; scale stay fixed during explode</span>
+      </div>
+    </footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
