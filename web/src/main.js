@@ -33,7 +33,7 @@ const state = {
 };
 
 const COMP_RANK = { general: 1, study: 2, engineering: 3 };
-const COMP_EXPLODE_SCALE = { general: 0.62, study: 1.0, engineering: 1.38 };
+const COMP_EXPLODE_SCALE = { general: 0.72, study: 1.0, engineering: 1.32 };
 const GROUND_Y = 2.07; // Confirmed CAD ground plane Y in meters (Y-up)
 
 // Exact Y-up hinge/pivot constants (from FreeCAD B-Rep bounding boxes)
@@ -264,7 +264,7 @@ window.addEventListener('resize', onResize);
 // ── Load Manifest & GLB ───────────────────────────────────────────────────────
 async function loadAssembly() {
   try {
-    const ASSET_VER = '1.1.1';
+    const ASSET_VER = '1.2.0';
     const mResp = await fetch(`./data/parts_manifest.json?v=${ASSET_VER}`, { cache: 'no-store' });
     manifest = await mResp.json();
     manifest.parts.forEach((p) => partById.set(p.id, p));

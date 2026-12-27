@@ -2,7 +2,7 @@
   "stage": 4,
   "parts_count": 135,
   "all_valid_brep": true,
-  "total_triangles": 707252,
+  "total_triangles": 715782,
   "complexity_counts": {
     "general": 49,
     "study": 50,
@@ -670,8 +670,8 @@
       "description": "Crinkled gold Kapton multi-layer thermal insulation blanket wrapping the Propulsion Module bus.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 36.71,
-      "triangles": 32,
+      "volume_litres": 39.96,
+      "triangles": 128,
       "explode": [
         0,
         520,
@@ -679,17 +679,17 @@
       ],
       "is_shell": true,
       "bbox_mm": [
-        -920.0,
-        918.0,
-        550.0,
-        920.0,
-        942.0,
-        1570.0
+        -937.0,
+        914.0,
+        543.0,
+        937.0,
+        946.0,
+        1577.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_25_MLI_Wall_PY.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_25_MLI_Wall_PY.json",
-      "web_tris": 32
+      "web_tris": 128
     },
     {
       "id": "PM_26_MLI_Wall_NY",
@@ -707,8 +707,8 @@
       "description": "Crinkled gold Kapton multi-layer thermal insulation blanket wrapping the Propulsion Module bus.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 45.043,
-      "triangles": 12,
+      "volume_litres": 48.039,
+      "triangles": 108,
       "explode": [
         0,
         -520,
@@ -716,17 +716,17 @@
       ],
       "is_shell": true,
       "bbox_mm": [
-        -920.0,
-        -942.0,
-        550.0,
-        920.0,
-        -918.0,
-        1570.0
+        -937.0,
+        -946.0,
+        543.0,
+        937.0,
+        -914.0,
+        1577.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_26_MLI_Wall_NY.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_26_MLI_Wall_NY.json",
-      "web_tris": 12
+      "web_tris": 108
     },
     {
       "id": "PM_27_MLI_Wall_PX",
@@ -744,8 +744,8 @@
       "description": "Crinkled gold Kapton multi-layer thermal insulation blanket wrapping the Propulsion Module bus.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 45.043,
-      "triangles": 12,
+      "volume_litres": 48.039,
+      "triangles": 108,
       "explode": [
         520,
         0,
@@ -753,17 +753,17 @@
       ],
       "is_shell": true,
       "bbox_mm": [
-        918.0,
-        -920.0,
-        550.0,
-        942.0,
-        920.0,
-        1570.0
+        914.0,
+        -937.0,
+        543.0,
+        946.0,
+        937.0,
+        1577.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_27_MLI_Wall_PX.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_27_MLI_Wall_PX.json",
-      "web_tris": 12
+      "web_tris": 108
     },
     {
       "id": "PM_28_MLI_Wall_NX",
@@ -781,8 +781,8 @@
       "description": "Crinkled gold Kapton multi-layer thermal insulation blanket wrapping the Propulsion Module bus.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 45.043,
-      "triangles": 12,
+      "volume_litres": 48.039,
+      "triangles": 108,
       "explode": [
         -520,
         0,
@@ -790,17 +790,17 @@
       ],
       "is_shell": true,
       "bbox_mm": [
-        -942.0,
-        -920.0,
-        550.0,
-        -918.0,
-        920.0,
-        1570.0
+        -946.0,
+        -937.0,
+        543.0,
+        -914.0,
+        937.0,
+        1577.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_28_MLI_Wall_NX.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_28_MLI_Wall_NX.json",
-      "web_tris": 12
+      "web_tris": 108
     },
     {
       "id": "PM_29_Solar_Wing_758W",
@@ -821,8 +821,8 @@
         "Size": "1650 \u00d7 1380 mm (2.28 m\u00b2)"
       },
       "valid_brep": true,
-      "volume_litres": 72.864,
-      "triangles": 12,
+      "volume_litres": 57.737,
+      "triangles": 348,
       "explode": [
         -880,
         0,
@@ -833,14 +833,14 @@
         -1176.0,
         -825.0,
         590.0,
-        -1144.0,
+        -1140.0,
         825.0,
         1970.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_29_Solar_Wing_758W.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_29_Solar_Wing_758W.json",
-      "web_tris": 12
+      "web_tris": 348
     },
     {
       "id": "PM_30_Solar_Hinges_Frame",
@@ -1125,8 +1125,8 @@
         "Range": "1.0\u20131.7 \u00b5m NIR"
       },
       "valid_brep": true,
-      "volume_litres": 3.764,
-      "triangles": 12,
+      "volume_litres": 4.077,
+      "triangles": 448,
       "explode": [
         -280,
         -560,
@@ -1134,17 +1134,17 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        -540.0,
-        -1082.5,
-        1281.0,
-        -320.0,
-        -937.5,
-        1399.0
+        -570.0,
+        -1090.0,
+        1269.0,
+        -306.0,
+        -936.0,
+        1411.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_15_SHAPE_Electronics.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_15_SHAPE_Electronics.json",
-      "web_tris": 12
+      "web_tris": 232
     },
     {
       "id": "PM_16_SHAPE_Optics",
@@ -1310,8 +1310,8 @@
       "description": "PM On-Board Computer, star-tracker interface, and power distribution electronics.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 11.856,
-      "triangles": 12,
+      "volume_litres": 13.011,
+      "triangles": 872,
       "explode": [
         0,
         380,
@@ -1319,17 +1319,17 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        -190.0,
-        750.0,
-        710.0,
-        190.0,
-        870.0,
-        970.0
+        -212.0,
+        722.0,
+        697.0,
+        212.0,
+        873.0,
+        983.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_20_Avionics_Rack.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_20_Avionics_Rack.json",
-      "web_tris": 12
+      "web_tris": 368
     },
     {
       "id": "PM_20b_LiIon_Battery",
@@ -1347,8 +1347,8 @@
       "description": "Rechargeable Li-ion battery bank supporting PM during eclipses.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 8.976,
-      "triangles": 12,
+      "volume_litres": 9.869,
+      "triangles": 428,
       "explode": [
         0,
         -380,
@@ -1356,17 +1356,17 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        -170.0,
-        -870.0,
-        730.0,
-        170.0,
-        -750.0,
-        950.0
+        -188.0,
+        -873.0,
+        718.0,
+        188.0,
+        -726.0,
+        962.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PM_20b_LiIon_Battery.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PM_20b_LiIon_Battery.json",
-      "web_tris": 12
+      "web_tris": 210
     },
     {
       "id": "PM_21_OSR_Radiator",
@@ -2753,8 +2753,8 @@
       "description": "Throttleable Flow Control Valve modulating thrust from 800 N down to 360 N.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 2.505,
-      "triangles": 12,
+      "volume_litres": 2.53,
+      "triangles": 1036,
       "explode": [
         0,
         220,
@@ -2762,17 +2762,17 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        -82.5,
-        147.5,
-        2999.0,
-        82.5,
-        312.5,
-        3091.0
+        -98.0,
+        132.0,
+        2997.0,
+        98.0,
+        328.0,
+        3128.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_15_TFCV_Block.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_15_TFCV_Block.json",
-      "web_tris": 12
+      "web_tris": 244
     },
     {
       "id": "VIK_SP_PX",
@@ -2940,8 +2940,8 @@
       "description": "Dual-redundant OBC, LIRAP laser gyro package, TECE throttle control, and X/S-band transponders.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 27.326,
-      "triangles": 24,
+      "volume_litres": 25.671,
+      "triangles": 1160,
       "explode": [
         0,
         0,
@@ -2949,17 +2949,17 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        -682.5,
-        -110.0,
-        3097.5,
-        682.5,
-        200.0,
-        3302.5
+        -693.0,
+        -123.0,
+        3099.0,
+        693.0,
+        213.0,
+        3332.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_16_Avionics_OBC.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_16_Avionics_OBC.json",
-      "web_tris": 24
+      "web_tris": 584
     },
     {
       "id": "VIK_17_LiIon_Batteries",
@@ -2977,8 +2977,8 @@
       "description": "Space-grade Lithium-ion batteries powering descent & surface ops.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 21.996,
-      "triangles": 24,
+      "volume_litres": 20.738,
+      "triangles": 816,
       "explode": [
         0,
         -240,
@@ -2986,17 +2986,17 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        -677.5,
-        -565.0,
-        3067.5,
-        677.5,
-        -275.0,
-        3252.5
+        -687.0,
+        -574.0,
+        3069.0,
+        687.0,
+        -266.0,
+        3274.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\VIK_17_LiIon_Batteries.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\VIK_17_LiIon_Batteries.json",
-      "web_tris": 24
+      "web_tris": 456
     },
     {
       "id": "VIK_18_Reaction_Wheels",
@@ -4494,8 +4494,8 @@
       "description": "3-beam laser sensor measuring real-time 3-axis velocity relative to lunar terrain during descent.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 14.485,
-      "triangles": 28,
+      "volume_litres": 4.316,
+      "triangles": 1732,
       "explode": [
         -780,
         780,
@@ -4503,17 +4503,17 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        -963.5,
-        576.5,
-        3717.0,
-        -576.5,
-        963.5,
-        4033.0
+        -853.4,
+        583.6,
+        3766.9,
+        -583.6,
+        853.4,
+        3973.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\SENS_04_LDV.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\SENS_04_LDV.json",
-      "web_tris": 28
+      "web_tris": 500
     },
     {
       "id": "SENS_05_LASA",
@@ -4568,8 +4568,8 @@
       "description": "Ka-band radar altimeter measuring slant range and altitude from orbit through braking.",
       "specs": {},
       "valid_brep": true,
-      "volume_litres": 18.713,
-      "triangles": 28,
+      "volume_litres": 5.543,
+      "triangles": 1342,
       "explode": [
         780,
         780,
@@ -4577,17 +4577,17 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        569.8,
-        569.8,
-        3691.8,
-        990.2,
-        990.2,
-        4018.2
+        586.3,
+        586.3,
+        3738.6,
+        870.1,
+        870.1,
+        3959.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\SENS_06_KaRA.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\SENS_06_KaRA.json",
-      "web_tris": 28
+      "web_tris": 280
     },
     {
       "id": "SENS_07_LHDAC_Cameras",
@@ -4995,8 +4995,8 @@
         "Power": "50 W peak"
       },
       "valid_brep": true,
-      "volume_litres": 5.909,
-      "triangles": 12,
+      "volume_litres": 5.18,
+      "triangles": 140,
       "explode": [
         0,
         -980,
@@ -5004,17 +5004,17 @@
       ],
       "is_shell": false,
       "bbox_mm": [
-        -252.5,
-        -675.0,
-        3331.0,
-        252.5,
-        -25.0,
-        3349.0
+        -257.0,
+        -677.0,
+        3324.0,
+        257.0,
+        -23.0,
+        3351.0
       ],
       "mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\final_meshes\\PRAG_02_Solar_Panel_50W.json",
       "dep_tf": null,
       "web_mesh_json": "I:\\Vikram_Pragyan_3D_Study_System\\cad\\web_meshes\\PRAG_02_Solar_Panel_50W.json",
-      "web_tris": 12
+      "web_tris": 140
     },
     {
       "id": "PRAG_03_Rocker_Bogie",
@@ -5093,5 +5093,5 @@
       "web_tris": 5160
     }
   ],
-  "web_total_triangles": 122112
+  "web_total_triangles": 125682
 }

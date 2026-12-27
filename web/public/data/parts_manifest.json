@@ -4,10 +4,10 @@
   "units": "meters (Y-up in Three.js/GLB) | mm (FreeCAD/STEP/STL)",
   "vikram_landed_ground_y": 2.07,
   "total_parts": 135,
-  "web_glb_mb": 6.79,
-  "web_opt_glb_mb": 6.79,
-  "web_triangles": 122112,
-  "web_vertices": 147196,
+  "web_glb_mb": 6.98,
+  "web_opt_glb_mb": 6.98,
+  "web_triangles": 125682,
+  "web_vertices": 152678,
   "groups": {
     "01_LVA_Adapter": "LVM3 Payload Adapter (LVA)",
     "02_Propulsion_Module": "Propulsion Module & SHAPE",
@@ -45,7 +45,7 @@
       "stl_file": "cad/stl/LVA_01_Lower_White_Ring.stl",
       "explode_yup": [
         0.0,
-        -0.68,
+        -2.55,
         0.0
       ],
       "center_yup": [
@@ -87,7 +87,7 @@
       "stl_file": "cad/stl/LVA_02_Copper_Barrel.stl",
       "explode_yup": [
         0.0,
-        -0.48,
+        -1.95,
         0.0
       ],
       "center_yup": [
@@ -127,7 +127,7 @@
       "stl_file": "cad/stl/LVA_03_Stiffening_Ribs_18x.stl",
       "explode_yup": [
         0.0,
-        -0.42,
+        -1.95,
         0.0
       ],
       "center_yup": [
@@ -167,7 +167,7 @@
       "stl_file": "cad/stl/LVA_04_Upper_Clampband_Ring.stl",
       "explode_yup": [
         0.0,
-        -0.28,
+        -1.35,
         0.0
       ],
       "center_yup": [
@@ -207,7 +207,7 @@
       "stl_file": "cad/stl/LVA_05_Lower_Bolts_24x.stl",
       "explode_yup": [
         0.0,
-        -0.76,
+        -2.95,
         0.0
       ],
       "center_yup": [
@@ -247,7 +247,7 @@
       "stl_file": "cad/stl/LVA_06_Upper_Bolts_24x.stl",
       "explode_yup": [
         0.0,
-        -0.24,
+        -1.1,
         0.0
       ],
       "center_yup": [
@@ -286,9 +286,9 @@
       "archival_triangles": 16188,
       "stl_file": "cad/stl/LVA_07_Umbilical_Harness.stl",
       "explode_yup": [
-        -0.34,
-        -0.36,
-        0.18
+        1.35,
+        -1.85,
+        0.95
       ],
       "center_yup": [
         -0.6375,
@@ -329,7 +329,7 @@
       "stl_file": "cad/stl/PM_01_Bottom_Deck.stl",
       "explode_yup": [
         0.0,
-        -0.28,
+        -0.95,
         0.0
       ],
       "center_yup": [
@@ -369,7 +369,7 @@
       "stl_file": "cad/stl/PM_02_Top_Deck.stl",
       "explode_yup": [
         0.0,
-        0.22,
+        0.35,
         0.0
       ],
       "center_yup": [
@@ -409,7 +409,7 @@
       "stl_file": "cad/stl/PM_03_Corner_Longerons.stl",
       "explode_yup": [
         0.0,
-        0.0,
+        -0.35,
         0.0
       ],
       "center_yup": [
@@ -449,7 +449,7 @@
       "stl_file": "cad/stl/PM_04_Central_Thrust_Cylinder.stl",
       "explode_yup": [
         0.0,
-        0.06,
+        -0.15,
         0.0
       ],
       "center_yup": [
@@ -491,8 +491,8 @@
       "archival_triangles": 9788,
       "stl_file": "cad/stl/PM_05_Tank_780L_MMH.stl",
       "explode_yup": [
-        -0.52,
-        0.09,
+        -1.55,
+        -0.25,
         0.0
       ],
       "center_yup": [
@@ -534,8 +534,8 @@
       "archival_triangles": 9788,
       "stl_file": "cad/stl/PM_06_Tank_780L_MON3.stl",
       "explode_yup": [
-        0.52,
-        0.09,
+        1.55,
+        -0.25,
         0.0
       ],
       "center_yup": [
@@ -575,7 +575,7 @@
       "stl_file": "cad/stl/PM_23_Tank_Saddle_Mounts.stl",
       "explode_yup": [
         0.0,
-        -0.06,
+        -0.62,
         0.0
       ],
       "center_yup": [
@@ -616,9 +616,9 @@
       "archival_triangles": 9324,
       "stl_file": "cad/stl/PM_07_Aux_COPV_Lower.stl",
       "explode_yup": [
-        -0.52,
-        0.0,
-        0.26
+        -2.35,
+        -0.45,
+        0.95
       ],
       "center_yup": [
         -1.045,
@@ -658,9 +658,9 @@
       "archival_triangles": 9324,
       "stl_file": "cad/stl/PM_08_Aux_COPV_Upper.stl",
       "explode_yup": [
-        -0.52,
-        0.0,
-        0.26
+        -2.35,
+        -0.05,
+        0.95
       ],
       "center_yup": [
         -1.045,
@@ -698,9 +698,9 @@
       "archival_triangles": 4080,
       "stl_file": "cad/stl/PM_24_Aux_COPV_Brackets.stl",
       "explode_yup": [
-        -0.44,
-        0.0,
-        0.22
+        -2.05,
+        -0.25,
+        0.85
       ],
       "center_yup": [
         -1.0312,
@@ -729,18 +729,18 @@
       "color_hex": "#efba21",
       "is_shell": true,
       "dims_mm": [
-        1840.0,
-        24.0,
-        1020.0
+        1874.0,
+        32.0,
+        1034.0
       ],
-      "volume_litres": 36.71,
-      "triangles": 32,
-      "archival_triangles": 32,
+      "volume_litres": 39.96,
+      "triangles": 128,
+      "archival_triangles": 128,
       "stl_file": "cad/stl/PM_25_MLI_Wall_PY.stl",
       "explode_yup": [
         0.0,
-        0.0,
-        -0.52
+        -0.25,
+        -2.55
       ],
       "center_yup": [
         0.0,
@@ -748,12 +748,12 @@
         -0.93
       ],
       "bbox_yup": [
-        -0.92,
-        0.55,
-        -0.942,
-        0.92,
-        1.57,
-        -0.918
+        -0.937,
+        0.543,
+        -0.946,
+        0.937,
+        1.577,
+        -0.914
       ]
     },
     {
@@ -769,18 +769,18 @@
       "color_hex": "#efba21",
       "is_shell": true,
       "dims_mm": [
-        1840.0,
-        24.0,
-        1020.0
+        1874.0,
+        32.0,
+        1034.0
       ],
-      "volume_litres": 45.043,
-      "triangles": 12,
-      "archival_triangles": 12,
+      "volume_litres": 48.039,
+      "triangles": 108,
+      "archival_triangles": 108,
       "stl_file": "cad/stl/PM_26_MLI_Wall_NY.stl",
       "explode_yup": [
         0.0,
-        0.0,
-        0.52
+        -0.25,
+        2.55
       ],
       "center_yup": [
         0.0,
@@ -788,12 +788,12 @@
         0.93
       ],
       "bbox_yup": [
-        -0.92,
-        0.55,
-        0.918,
-        0.92,
-        1.57,
-        0.942
+        -0.937,
+        0.543,
+        0.914,
+        0.937,
+        1.577,
+        0.946
       ]
     },
     {
@@ -809,17 +809,17 @@
       "color_hex": "#efba21",
       "is_shell": true,
       "dims_mm": [
-        24.0,
-        1840.0,
-        1020.0
+        32.0,
+        1874.0,
+        1034.0
       ],
-      "volume_litres": 45.043,
-      "triangles": 12,
-      "archival_triangles": 12,
+      "volume_litres": 48.039,
+      "triangles": 108,
+      "archival_triangles": 108,
       "stl_file": "cad/stl/PM_27_MLI_Wall_PX.stl",
       "explode_yup": [
-        0.52,
-        0.0,
+        2.55,
+        -0.25,
         0.0
       ],
       "center_yup": [
@@ -828,12 +828,12 @@
         -0.0
       ],
       "bbox_yup": [
-        0.918,
-        0.55,
-        -0.92,
-        0.942,
-        1.57,
-        0.92
+        0.914,
+        0.543,
+        -0.937,
+        0.946,
+        1.577,
+        0.937
       ]
     },
     {
@@ -849,17 +849,17 @@
       "color_hex": "#efba21",
       "is_shell": true,
       "dims_mm": [
-        24.0,
-        1840.0,
-        1020.0
+        32.0,
+        1874.0,
+        1034.0
       ],
-      "volume_litres": 45.043,
-      "triangles": 12,
-      "archival_triangles": 12,
+      "volume_litres": 48.039,
+      "triangles": 108,
+      "archival_triangles": 108,
       "stl_file": "cad/stl/PM_28_MLI_Wall_NX.stl",
       "explode_yup": [
-        -0.52,
-        0.0,
+        -2.65,
+        -0.25,
         0.0
       ],
       "center_yup": [
@@ -868,12 +868,12 @@
         -0.0
       ],
       "bbox_yup": [
-        -0.942,
-        0.55,
-        -0.92,
-        -0.918,
-        1.57,
-        0.92
+        -0.946,
+        0.543,
+        -0.937,
+        -0.914,
+        1.577,
+        0.937
       ]
     },
     {
@@ -892,21 +892,21 @@
       "color_hex": "#211c38",
       "is_shell": false,
       "dims_mm": [
-        32.0,
+        36.0,
         1650.0,
         1380.0
       ],
-      "volume_litres": 72.864,
-      "triangles": 12,
-      "archival_triangles": 12,
+      "volume_litres": 57.737,
+      "triangles": 348,
+      "archival_triangles": 348,
       "stl_file": "cad/stl/PM_29_Solar_Wing_758W.stl",
       "explode_yup": [
-        -0.88,
-        0.14,
+        -3.65,
+        -0.05,
         0.0
       ],
       "center_yup": [
-        -1.16,
+        -1.158,
         1.28,
         -0.0
       ],
@@ -914,7 +914,7 @@
         -1.176,
         0.59,
         -0.825,
-        -1.144,
+        -1.14,
         1.97,
         0.825
       ]
@@ -941,8 +941,8 @@
       "archival_triangles": 720,
       "stl_file": "cad/stl/PM_30_Solar_Hinges_Frame.stl",
       "explode_yup": [
-        -0.66,
-        0.14,
+        -3.05,
+        -0.1,
         0.0
       ],
       "center_yup": [
@@ -984,7 +984,7 @@
       "stl_file": "cad/stl/PM_09_Engine_440N_LAM.stl",
       "explode_yup": [
         0.0,
-        -0.84,
+        -2.25,
         0.0
       ],
       "center_yup": [
@@ -1024,7 +1024,7 @@
       "stl_file": "cad/stl/PM_10_LAM_Heatshield.stl",
       "explode_yup": [
         0.0,
-        -0.68,
+        -1.65,
         0.0
       ],
       "center_yup": [
@@ -1064,7 +1064,7 @@
       "stl_file": "cad/stl/PM_11_Thruster_Pods_4x.stl",
       "explode_yup": [
         0.0,
-        -0.34,
+        -1.25,
         0.0
       ],
       "center_yup": [
@@ -1106,7 +1106,7 @@
       "stl_file": "cad/stl/PM_12_Thrusters_22N_8x.stl",
       "explode_yup": [
         0.0,
-        -0.44,
+        -1.7,
         0.0
       ],
       "center_yup": [
@@ -1146,7 +1146,7 @@
       "stl_file": "cad/stl/PM_13_Thrusters_22N_Heads.stl",
       "explode_yup": [
         0.0,
-        -0.39,
+        -1.48,
         0.0
       ],
       "center_yup": [
@@ -1186,7 +1186,7 @@
       "stl_file": "cad/stl/PM_14_Propellant_Piping.stl",
       "explode_yup": [
         0.0,
-        -0.18,
+        -0.82,
         0.0
       ],
       "center_yup": [
@@ -1220,31 +1220,31 @@
       "color_hex": "#238e38",
       "is_shell": false,
       "dims_mm": [
-        220.0,
-        145.0,
-        118.0
+        264.0,
+        154.0,
+        142.0
       ],
-      "volume_litres": 3.764,
-      "triangles": 12,
-      "archival_triangles": 12,
+      "volume_litres": 4.077,
+      "triangles": 232,
+      "archival_triangles": 448,
       "stl_file": "cad/stl/PM_15_SHAPE_Electronics.stl",
       "explode_yup": [
-        -0.28,
-        0.08,
-        0.56
+        -0.95,
+        -0.05,
+        3.15
       ],
       "center_yup": [
-        -0.43,
+        -0.438,
         1.34,
-        1.01
+        1.013
       ],
       "bbox_yup": [
-        -0.54,
-        1.281,
-        0.9375,
-        -0.32,
-        1.399,
-        1.0825
+        -0.57,
+        1.269,
+        0.936,
+        -0.306,
+        1.411,
+        1.09
       ]
     },
     {
@@ -1269,9 +1269,9 @@
       "archival_triangles": 516,
       "stl_file": "cad/stl/PM_16_SHAPE_Optics.stl",
       "explode_yup": [
-        -0.2,
-        0.08,
-        0.61
+        -0.45,
+        -0.05,
+        3.35
       ],
       "center_yup": [
         -0.235,
@@ -1309,9 +1309,9 @@
       "archival_triangles": 428,
       "stl_file": "cad/stl/PM_17_SHAPE_Lens.stl",
       "explode_yup": [
-        -0.2,
-        0.08,
-        0.66
+        -0.45,
+        -0.05,
+        3.7
       ],
       "center_yup": [
         -0.235,
@@ -1350,8 +1350,8 @@
       "stl_file": "cad/stl/PM_18_TTC_Antennas.stl",
       "explode_yup": [
         0.0,
-        0.22,
-        0.34
+        0.15,
+        2.95
       ],
       "center_yup": [
         0.0,
@@ -1389,9 +1389,9 @@
       "archival_triangles": 1238,
       "stl_file": "cad/stl/PM_19_Star_Sensor.stl",
       "explode_yup": [
-        0.42,
-        0.0,
-        0.26
+        2.95,
+        -0.35,
+        1.25
       ],
       "center_yup": [
         1.0282,
@@ -1420,31 +1420,31 @@
       "color_hex": "#285b9e",
       "is_shell": false,
       "dims_mm": [
-        380.0,
-        120.0,
-        260.0
+        424.0,
+        151.0,
+        286.0
       ],
-      "volume_litres": 11.856,
-      "triangles": 12,
-      "archival_triangles": 12,
+      "volume_litres": 13.011,
+      "triangles": 368,
+      "archival_triangles": 872,
       "stl_file": "cad/stl/PM_20_Avionics_Rack.stl",
       "explode_yup": [
         0.0,
-        0.0,
-        -0.38
+        -0.25,
+        -1.45
       ],
       "center_yup": [
         0.0,
         0.84,
-        -0.81
+        -0.7975
       ],
       "bbox_yup": [
-        -0.19,
-        0.71,
-        -0.87,
-        0.19,
-        0.97,
-        -0.75
+        -0.212,
+        0.697,
+        -0.873,
+        0.212,
+        0.983,
+        -0.722
       ]
     },
     {
@@ -1460,31 +1460,31 @@
       "color_hex": "#267a4f",
       "is_shell": false,
       "dims_mm": [
-        340.0,
-        120.0,
-        220.0
+        376.0,
+        147.0,
+        244.0
       ],
-      "volume_litres": 8.976,
-      "triangles": 12,
-      "archival_triangles": 12,
+      "volume_litres": 9.869,
+      "triangles": 210,
+      "archival_triangles": 428,
       "stl_file": "cad/stl/PM_20b_LiIon_Battery.stl",
       "explode_yup": [
         0.0,
-        0.0,
-        0.38
+        -0.25,
+        1.45
       ],
       "center_yup": [
         0.0,
         0.84,
-        0.81
+        0.7995
       ],
       "bbox_yup": [
-        -0.17,
-        0.73,
-        0.75,
-        0.17,
-        0.95,
-        0.87
+        -0.188,
+        0.718,
+        0.726,
+        0.188,
+        0.962,
+        0.873
       ]
     },
     {
@@ -1510,8 +1510,8 @@
       "stl_file": "cad/stl/PM_21_OSR_Radiator.stl",
       "explode_yup": [
         0.0,
-        0.0,
-        -0.62
+        -0.15,
+        -3.15
       ],
       "center_yup": [
         0.2725,
@@ -1549,9 +1549,9 @@
       "archival_triangles": 6928,
       "stl_file": "cad/stl/PM_22a_Power_Harness_Red.stl",
       "explode_yup": [
-        0.0,
-        0.0,
-        0.42
+        -0.55,
+        -0.4,
+        1.95
       ],
       "center_yup": [
         -0.505,
@@ -1589,9 +1589,9 @@
       "archival_triangles": 6560,
       "stl_file": "cad/stl/PM_22b_Data_Harness_Blue.stl",
       "explode_yup": [
-        0.0,
-        0.0,
-        -0.44
+        0.55,
+        0.05,
+        -2.05
       ],
       "center_yup": [
         0.044,
@@ -1629,9 +1629,9 @@
       "archival_triangles": 5228,
       "stl_file": "cad/stl/PM_22c_Pyro_Harness_Orange.stl",
       "explode_yup": [
-        -0.22,
-        -0.1,
-        0.4
+        -1.65,
+        -0.55,
+        1.85
       ],
       "center_yup": [
         -0.5975,
@@ -1670,7 +1670,7 @@
       "stl_file": "cad/stl/IMAC_01_Lower_Cylinder.stl",
       "explode_yup": [
         0.0,
-        0.26,
+        0.85,
         0.0
       ],
       "center_yup": [
@@ -1710,7 +1710,7 @@
       "stl_file": "cad/stl/IMAC_02_Upper_Cone.stl",
       "explode_yup": [
         0.0,
-        0.36,
+        1.42,
         0.0
       ],
       "center_yup": [
@@ -1750,7 +1750,7 @@
       "stl_file": "cad/stl/IMAC_03_Clampband.stl",
       "explode_yup": [
         0.0,
-        0.31,
+        1.15,
         0.0
       ],
       "center_yup": [
@@ -1790,7 +1790,7 @@
       "stl_file": "cad/stl/IMAC_04_Lower_Bolts_24x.stl",
       "explode_yup": [
         0.0,
-        0.2,
+        0.58,
         0.0
       ],
       "center_yup": [
@@ -1833,7 +1833,7 @@
       "stl_file": "cad/stl/IMAC_05_Vikram_White_Sep_Ring.stl",
       "explode_yup": [
         0.0,
-        0.44,
+        1.78,
         0.0
       ],
       "center_yup": [
@@ -1873,7 +1873,7 @@
       "stl_file": "cad/stl/IMAC_06_Sep_Bolts_24x.stl",
       "explode_yup": [
         0.0,
-        0.47,
+        2.02,
         0.0
       ],
       "center_yup": [
@@ -1913,7 +1913,7 @@
       "stl_file": "cad/stl/VIK_01_Bottom_Deck.stl",
       "explode_yup": [
         0.0,
-        0.48,
+        2.18,
         0.0
       ],
       "center_yup": [
@@ -1953,7 +1953,7 @@
       "stl_file": "cad/stl/VIK_02_Top_Deck.stl",
       "explode_yup": [
         0.0,
-        1.18,
+        3.55,
         0.0
       ],
       "center_yup": [
@@ -1993,7 +1993,7 @@
       "stl_file": "cad/stl/VIK_03_Longerons.stl",
       "explode_yup": [
         0.0,
-        0.72,
+        2.75,
         0.0
       ],
       "center_yup": [
@@ -2033,8 +2033,8 @@
       "stl_file": "cad/stl/VIK_04_Rover_Bay.stl",
       "explode_yup": [
         0.0,
-        0.68,
-        0.24
+        2.65,
+        1.15
       ],
       "center_yup": [
         0.0,
@@ -2072,8 +2072,8 @@
       "archival_triangles": 12,
       "stl_file": "cad/stl/VIK_MLI_Wall_PX.stl",
       "explode_yup": [
-        0.58,
-        0.74,
+        2.55,
+        2.75,
         0.0
       ],
       "center_yup": [
@@ -2113,8 +2113,8 @@
       "stl_file": "cad/stl/VIK_MLI_Wall_PY.stl",
       "explode_yup": [
         0.0,
-        0.74,
-        -0.58
+        2.75,
+        -2.55
       ],
       "center_yup": [
         0.0,
@@ -2152,8 +2152,8 @@
       "archival_triangles": 12,
       "stl_file": "cad/stl/VIK_MLI_Wall_NX.stl",
       "explode_yup": [
-        -0.58,
-        0.74,
+        -2.55,
+        2.75,
         0.0
       ],
       "center_yup": [
@@ -2192,9 +2192,9 @@
       "archival_triangles": 12,
       "stl_file": "cad/stl/VIK_MLI_Cheek_NY_Left.stl",
       "explode_yup": [
-        -0.36,
-        0.7,
-        0.48
+        -1.55,
+        2.7,
+        2.05
       ],
       "center_yup": [
         -0.5125,
@@ -2232,9 +2232,9 @@
       "archival_triangles": 12,
       "stl_file": "cad/stl/VIK_MLI_Cheek_NY_Right.stl",
       "explode_yup": [
-        0.36,
-        0.7,
-        0.48
+        1.55,
+        2.7,
+        2.05
       ],
       "center_yup": [
         0.5125,
@@ -2273,8 +2273,8 @@
       "stl_file": "cad/stl/VIK_MLI_Bay_Header.stl",
       "explode_yup": [
         0.0,
-        0.86,
-        0.46
+        3.25,
+        2.25
       ],
       "center_yup": [
         0.0,
@@ -2313,7 +2313,7 @@
       "stl_file": "cad/stl/VIK_MLI_Chamfers_4x.stl",
       "explode_yup": [
         0.0,
-        0.62,
+        2.45,
         0.0
       ],
       "center_yup": [
@@ -2353,7 +2353,7 @@
       "stl_file": "cad/stl/VIK_MLI_Central_Dome.stl",
       "explode_yup": [
         0.0,
-        1.52,
+        4.45,
         0.0
       ],
       "center_yup": [
@@ -2395,7 +2395,7 @@
       "stl_file": "cad/stl/VIK_05_Tank_470L_MMH.stl",
       "explode_yup": [
         0.0,
-        1.08,
+        3.95,
         0.0
       ],
       "center_yup": [
@@ -2437,8 +2437,8 @@
       "stl_file": "cad/stl/VIK_06_Tank_470L_MON3.stl",
       "explode_yup": [
         0.0,
-        0.82,
-        -0.48
+        2.85,
+        -1.65
       ],
       "center_yup": [
         0.0,
@@ -2477,8 +2477,8 @@
       "stl_file": "cad/stl/VIK_07_COPV_Helium_2x.stl",
       "explode_yup": [
         0.0,
-        0.96,
-        0.16
+        3.05,
+        0.85
       ],
       "center_yup": [
         0.0,
@@ -2519,8 +2519,8 @@
       "archival_triangles": 12474,
       "stl_file": "cad/stl/VIK_08_Engine_800N_PX.stl",
       "explode_yup": [
-        0.46,
-        0.14,
+        1.35,
+        1.25,
         0.0
       ],
       "center_yup": [
@@ -2563,8 +2563,8 @@
       "archival_triangles": 3218,
       "stl_file": "cad/stl/VIK_08_Engine_800N_PX_Head.stl",
       "explode_yup": [
-        0.0,
-        0.0,
+        1.35,
+        1.65,
         0.0
       ],
       "center_yup": [
@@ -2606,8 +2606,8 @@
       "archival_triangles": 12474,
       "stl_file": "cad/stl/VIK_09_Engine_800N_NX.stl",
       "explode_yup": [
-        -0.46,
-        0.14,
+        -1.35,
+        1.25,
         0.0
       ],
       "center_yup": [
@@ -2650,8 +2650,8 @@
       "archival_triangles": 3218,
       "stl_file": "cad/stl/VIK_09_Engine_800N_NX_Head.stl",
       "explode_yup": [
-        0.0,
-        0.0,
+        -1.35,
+        1.65,
         0.0
       ],
       "center_yup": [
@@ -2694,8 +2694,8 @@
       "stl_file": "cad/stl/VIK_10_Engine_800N_PY.stl",
       "explode_yup": [
         0.0,
-        0.14,
-        -0.46
+        1.25,
+        -1.35
       ],
       "center_yup": [
         0.0,
@@ -2738,8 +2738,8 @@
       "stl_file": "cad/stl/VIK_10_Engine_800N_PY_Head.stl",
       "explode_yup": [
         0.0,
-        0.0,
-        0.0
+        1.65,
+        -1.35
       ],
       "center_yup": [
         0.0,
@@ -2781,8 +2781,8 @@
       "stl_file": "cad/stl/VIK_11_Engine_800N_NY.stl",
       "explode_yup": [
         0.0,
-        0.14,
-        0.46
+        1.25,
+        1.35
       ],
       "center_yup": [
         0.0,
@@ -2825,8 +2825,8 @@
       "stl_file": "cad/stl/VIK_11_Engine_800N_NY_Head.stl",
       "explode_yup": [
         0.0,
-        0.0,
-        0.0
+        1.65,
+        1.35
       ],
       "center_yup": [
         0.0,
@@ -2867,7 +2867,7 @@
       "stl_file": "cad/stl/VIK_12_Thrusters_58N_8x.stl",
       "explode_yup": [
         0.0,
-        0.26,
+        1.55,
         0.0
       ],
       "center_yup": [
@@ -2907,7 +2907,7 @@
       "stl_file": "cad/stl/VIK_13_Thrusters_58N_Heads.stl",
       "explode_yup": [
         0.0,
-        0.32,
+        1.82,
         0.0
       ],
       "center_yup": [
@@ -2947,7 +2947,7 @@
       "stl_file": "cad/stl/VIK_14_Feed_Manifold.stl",
       "explode_yup": [
         0.0,
-        0.52,
+        2.4,
         0.0
       ],
       "center_yup": [
@@ -2977,31 +2977,31 @@
       "color_hex": "#cc2d28",
       "is_shell": false,
       "dims_mm": [
-        165.0,
-        165.0,
-        92.0
+        196.0,
+        196.0,
+        131.0
       ],
-      "volume_litres": 2.505,
-      "triangles": 12,
-      "archival_triangles": 12,
+      "volume_litres": 2.53,
+      "triangles": 244,
+      "archival_triangles": 1036,
       "stl_file": "cad/stl/VIK_15_TFCV_Block.stl",
       "explode_yup": [
         0.0,
-        0.48,
-        -0.22
+        2.45,
+        -0.78
       ],
       "center_yup": [
         0.0,
-        3.045,
+        3.0625,
         -0.23
       ],
       "bbox_yup": [
-        -0.0825,
-        2.999,
-        -0.3125,
-        0.0825,
-        3.091,
-        -0.1475
+        -0.098,
+        2.997,
+        -0.328,
+        0.098,
+        3.128,
+        -0.132
       ]
     },
     {
@@ -3028,8 +3028,8 @@
       "archival_triangles": 32,
       "stl_file": "cad/stl/VIK_SP_PX.stl",
       "explode_yup": [
-        0.82,
-        0.74,
+        3.45,
+        2.75,
         0.0
       ],
       "center_yup": [
@@ -3068,8 +3068,8 @@
       "archival_triangles": 12,
       "stl_file": "cad/stl/VIK_SP_NX.stl",
       "explode_yup": [
-        -0.82,
-        0.74,
+        -3.45,
+        2.75,
         0.0
       ],
       "center_yup": [
@@ -3109,8 +3109,8 @@
       "stl_file": "cad/stl/VIK_SP_PY_Stepped.stl",
       "explode_yup": [
         0.0,
-        0.74,
-        -0.82
+        2.75,
+        -3.45
       ],
       "center_yup": [
         0.0,
@@ -3149,7 +3149,7 @@
       "stl_file": "cad/stl/VIK_SP_Standoffs.stl",
       "explode_yup": [
         0.0,
-        0.68,
+        2.75,
         0.0
       ],
       "center_yup": [
@@ -3179,31 +3179,31 @@
       "color_hex": "#285b9e",
       "is_shell": false,
       "dims_mm": [
-        1365.0,
-        310.0,
-        205.0
+        1386.0,
+        336.0,
+        233.0
       ],
-      "volume_litres": 27.326,
-      "triangles": 24,
-      "archival_triangles": 24,
+      "volume_litres": 25.671,
+      "triangles": 584,
+      "archival_triangles": 1160,
       "stl_file": "cad/stl/VIK_16_Avionics_OBC.stl",
       "explode_yup": [
         0.0,
-        0.66,
-        0.0
+        2.75,
+        -0.35
       ],
       "center_yup": [
         0.0,
-        3.2,
+        3.2155,
         -0.045
       ],
       "bbox_yup": [
-        -0.6825,
-        3.0975,
-        -0.2,
-        0.6825,
-        3.3025,
-        0.11
+        -0.693,
+        3.099,
+        -0.213,
+        0.693,
+        3.332,
+        0.123
       ]
     },
     {
@@ -3219,31 +3219,31 @@
       "color_hex": "#267a4f",
       "is_shell": false,
       "dims_mm": [
-        1355.0,
-        290.0,
-        185.0
+        1374.0,
+        308.0,
+        205.0
       ],
-      "volume_litres": 21.996,
-      "triangles": 24,
-      "archival_triangles": 24,
+      "volume_litres": 20.738,
+      "triangles": 456,
+      "archival_triangles": 816,
       "stl_file": "cad/stl/VIK_17_LiIon_Batteries.stl",
       "explode_yup": [
         0.0,
-        0.62,
-        0.24
+        2.55,
+        0.65
       ],
       "center_yup": [
         0.0,
-        3.16,
+        3.1715,
         0.42
       ],
       "bbox_yup": [
-        -0.6775,
-        3.0675,
-        0.275,
-        0.6775,
-        3.2525,
-        0.565
+        -0.687,
+        3.069,
+        0.266,
+        0.687,
+        3.274,
+        0.574
       ]
     },
     {
@@ -3269,7 +3269,7 @@
       "stl_file": "cad/stl/VIK_18_Reaction_Wheels.stl",
       "explode_yup": [
         0.0,
-        0.96,
+        3.3,
         0.0
       ],
       "center_yup": [
@@ -3309,7 +3309,7 @@
       "stl_file": "cad/stl/VIK_19_RW_Stators.stl",
       "explode_yup": [
         0.0,
-        0.99,
+        3.46,
         0.0
       ],
       "center_yup": [
@@ -3348,9 +3348,9 @@
       "archival_triangles": 6560,
       "stl_file": "cad/stl/VIK_20a_Harness_Power_Red.stl",
       "explode_yup": [
-        -0.18,
-        0.74,
-        0.0
+        -0.95,
+        2.85,
+        0.25
       ],
       "center_yup": [
         -0.515,
@@ -3388,9 +3388,9 @@
       "archival_triangles": 6560,
       "stl_file": "cad/stl/VIK_20b_Harness_Data_Blue.stl",
       "explode_yup": [
-        0.18,
-        0.74,
-        0.0
+        0.95,
+        2.85,
+        0.25
       ],
       "center_yup": [
         0.515,
@@ -3429,8 +3429,8 @@
       "stl_file": "cad/stl/VIK_20c_Harness_Sensor_Yellow.stl",
       "explode_yup": [
         0.0,
-        0.62,
-        -0.18
+        2.9,
+        -0.95
       ],
       "center_yup": [
         -0.0001,
@@ -3468,9 +3468,9 @@
       "archival_triangles": 516,
       "stl_file": "cad/stl/LEG_FL_01_Upper_Strut.stl",
       "explode_yup": [
-        -0.62,
-        0.42,
-        0.62
+        -1.95,
+        1.95,
+        1.95
       ],
       "center_yup": [
         -0.8603,
@@ -3508,9 +3508,9 @@
       "archival_triangles": 1508,
       "stl_file": "cad/stl/LEG_FL_02_Damper_Hydraulic.stl",
       "explode_yup": [
-        -0.74,
-        0.34,
-        0.74
+        -2.35,
+        1.72,
+        2.35
       ],
       "center_yup": [
         -1.053,
@@ -3548,9 +3548,9 @@
       "archival_triangles": 756,
       "stl_file": "cad/stl/LEG_FL_02b_Chrome_Piston.stl",
       "explode_yup": [
-        -0.8,
-        0.24,
-        0.8
+        -2.98,
+        1.44,
+        2.98
       ],
       "center_yup": [
         -1.1785,
@@ -3588,9 +3588,9 @@
       "archival_triangles": 2000,
       "stl_file": "cad/stl/LEG_FL_03_Coil_Spring.stl",
       "explode_yup": [
-        -0.86,
-        0.27,
-        0.86
+        -2.68,
+        1.58,
+        2.68
       ],
       "center_yup": [
         -1.129,
@@ -3628,9 +3628,9 @@
       "archival_triangles": 1392,
       "stl_file": "cad/stl/LEG_FL_04_VBraces.stl",
       "explode_yup": [
-        -0.56,
-        0.28,
-        0.56
+        -1.35,
+        1.55,
+        1.35
       ],
       "center_yup": [
         -0.7716,
@@ -3668,9 +3668,9 @@
       "archival_triangles": 32328,
       "stl_file": "cad/stl/LEG_FL_05_Clevis_Fasteners.stl",
       "explode_yup": [
-        -0.66,
-        0.38,
-        0.66
+        -1.65,
+        1.85,
+        1.65
       ],
       "center_yup": [
         -0.7665,
@@ -3708,9 +3708,9 @@
       "archival_triangles": 752,
       "stl_file": "cad/stl/FP_FL_01_Drum.stl",
       "explode_yup": [
-        -0.92,
-        0.04,
-        0.92
+        -3.62,
+        1.02,
+        3.62
       ],
       "center_yup": [
         -1.28,
@@ -3748,9 +3748,9 @@
       "archival_triangles": 7072,
       "stl_file": "cad/stl/FP_FL_02_Spider_Cap.stl",
       "explode_yup": [
-        -0.92,
-        0.125,
-        0.92
+        -3.32,
+        1.28,
+        3.32
       ],
       "center_yup": [
         -1.28,
@@ -3788,9 +3788,9 @@
       "archival_triangles": 516,
       "stl_file": "cad/stl/LEG_FR_01_Upper_Strut.stl",
       "explode_yup": [
-        0.62,
-        0.42,
-        0.62
+        1.95,
+        1.95,
+        1.95
       ],
       "center_yup": [
         0.8603,
@@ -3828,9 +3828,9 @@
       "archival_triangles": 1508,
       "stl_file": "cad/stl/LEG_FR_02_Damper_Hydraulic.stl",
       "explode_yup": [
-        0.74,
-        0.34,
-        0.74
+        2.35,
+        1.72,
+        2.35
       ],
       "center_yup": [
         1.053,
@@ -3868,9 +3868,9 @@
       "archival_triangles": 756,
       "stl_file": "cad/stl/LEG_FR_02b_Chrome_Piston.stl",
       "explode_yup": [
-        0.8,
-        0.24,
-        0.8
+        2.98,
+        1.44,
+        2.98
       ],
       "center_yup": [
         1.1785,
@@ -3908,9 +3908,9 @@
       "archival_triangles": 2000,
       "stl_file": "cad/stl/LEG_FR_03_Coil_Spring.stl",
       "explode_yup": [
-        0.86,
-        0.27,
-        0.86
+        2.68,
+        1.58,
+        2.68
       ],
       "center_yup": [
         1.129,
@@ -3948,9 +3948,9 @@
       "archival_triangles": 1392,
       "stl_file": "cad/stl/LEG_FR_04_VBraces.stl",
       "explode_yup": [
-        0.56,
-        0.28,
-        0.56
+        1.35,
+        1.55,
+        1.35
       ],
       "center_yup": [
         0.7754,
@@ -3988,9 +3988,9 @@
       "archival_triangles": 32328,
       "stl_file": "cad/stl/LEG_FR_05_Clevis_Fasteners.stl",
       "explode_yup": [
-        0.66,
-        0.38,
-        0.66
+        1.65,
+        1.85,
+        1.65
       ],
       "center_yup": [
         0.7665,
@@ -4028,9 +4028,9 @@
       "archival_triangles": 752,
       "stl_file": "cad/stl/FP_FR_01_Drum.stl",
       "explode_yup": [
-        0.92,
-        0.04,
-        0.92
+        3.62,
+        1.02,
+        3.62
       ],
       "center_yup": [
         1.28,
@@ -4068,9 +4068,9 @@
       "archival_triangles": 7072,
       "stl_file": "cad/stl/FP_FR_02_Spider_Cap.stl",
       "explode_yup": [
-        0.92,
-        0.125,
-        0.92
+        3.32,
+        1.28,
+        3.32
       ],
       "center_yup": [
         1.28,
@@ -4108,9 +4108,9 @@
       "archival_triangles": 516,
       "stl_file": "cad/stl/LEG_RL_01_Upper_Strut.stl",
       "explode_yup": [
-        -0.62,
-        0.42,
-        -0.62
+        -1.95,
+        1.95,
+        -1.95
       ],
       "center_yup": [
         -0.8603,
@@ -4148,9 +4148,9 @@
       "archival_triangles": 1508,
       "stl_file": "cad/stl/LEG_RL_02_Damper_Hydraulic.stl",
       "explode_yup": [
-        -0.74,
-        0.34,
-        -0.74
+        -2.35,
+        1.72,
+        -2.35
       ],
       "center_yup": [
         -1.053,
@@ -4188,9 +4188,9 @@
       "archival_triangles": 756,
       "stl_file": "cad/stl/LEG_RL_02b_Chrome_Piston.stl",
       "explode_yup": [
-        -0.8,
-        0.24,
-        -0.8
+        -2.98,
+        1.44,
+        -2.98
       ],
       "center_yup": [
         -1.1785,
@@ -4228,9 +4228,9 @@
       "archival_triangles": 2000,
       "stl_file": "cad/stl/LEG_RL_03_Coil_Spring.stl",
       "explode_yup": [
-        -0.86,
-        0.27,
-        -0.86
+        -2.68,
+        1.58,
+        -2.68
       ],
       "center_yup": [
         -1.129,
@@ -4268,9 +4268,9 @@
       "archival_triangles": 1392,
       "stl_file": "cad/stl/LEG_RL_04_VBraces.stl",
       "explode_yup": [
-        -0.56,
-        0.28,
-        -0.56
+        -1.35,
+        1.55,
+        -1.35
       ],
       "center_yup": [
         -0.7754,
@@ -4308,9 +4308,9 @@
       "archival_triangles": 32328,
       "stl_file": "cad/stl/LEG_RL_05_Clevis_Fasteners.stl",
       "explode_yup": [
-        -0.66,
-        0.38,
-        -0.66
+        -1.65,
+        1.85,
+        -1.65
       ],
       "center_yup": [
         -0.7665,
@@ -4348,9 +4348,9 @@
       "archival_triangles": 752,
       "stl_file": "cad/stl/FP_RL_01_Drum.stl",
       "explode_yup": [
-        -0.92,
-        0.04,
-        -0.92
+        -3.62,
+        1.02,
+        -3.62
       ],
       "center_yup": [
         -1.28,
@@ -4388,9 +4388,9 @@
       "archival_triangles": 7072,
       "stl_file": "cad/stl/FP_RL_02_Spider_Cap.stl",
       "explode_yup": [
-        -0.92,
-        0.125,
-        -0.92
+        -3.32,
+        1.28,
+        -3.32
       ],
       "center_yup": [
         -1.28,
@@ -4428,9 +4428,9 @@
       "archival_triangles": 518,
       "stl_file": "cad/stl/LEG_RR_01_Upper_Strut.stl",
       "explode_yup": [
-        0.62,
-        0.42,
-        -0.62
+        1.95,
+        1.95,
+        -1.95
       ],
       "center_yup": [
         0.8603,
@@ -4468,9 +4468,9 @@
       "archival_triangles": 1508,
       "stl_file": "cad/stl/LEG_RR_02_Damper_Hydraulic.stl",
       "explode_yup": [
-        0.74,
-        0.34,
-        -0.74
+        2.35,
+        1.72,
+        -2.35
       ],
       "center_yup": [
         1.053,
@@ -4508,9 +4508,9 @@
       "archival_triangles": 756,
       "stl_file": "cad/stl/LEG_RR_02b_Chrome_Piston.stl",
       "explode_yup": [
-        0.8,
-        0.24,
-        -0.8
+        2.98,
+        1.44,
+        -2.98
       ],
       "center_yup": [
         1.1785,
@@ -4548,9 +4548,9 @@
       "archival_triangles": 2000,
       "stl_file": "cad/stl/LEG_RR_03_Coil_Spring.stl",
       "explode_yup": [
-        0.86,
-        0.27,
-        -0.86
+        2.68,
+        1.58,
+        -2.68
       ],
       "center_yup": [
         1.129,
@@ -4588,9 +4588,9 @@
       "archival_triangles": 1392,
       "stl_file": "cad/stl/LEG_RR_04_VBraces.stl",
       "explode_yup": [
-        0.56,
-        0.28,
-        -0.56
+        1.35,
+        1.55,
+        -1.35
       ],
       "center_yup": [
         0.7716,
@@ -4628,9 +4628,9 @@
       "archival_triangles": 32328,
       "stl_file": "cad/stl/LEG_RR_05_Clevis_Fasteners.stl",
       "explode_yup": [
-        0.66,
-        0.38,
-        -0.66
+        1.65,
+        1.85,
+        -1.65
       ],
       "center_yup": [
         0.7665,
@@ -4668,9 +4668,9 @@
       "archival_triangles": 752,
       "stl_file": "cad/stl/FP_RR_01_Drum.stl",
       "explode_yup": [
-        0.92,
-        0.04,
-        -0.92
+        3.62,
+        1.02,
+        -3.62
       ],
       "center_yup": [
         1.28,
@@ -4708,9 +4708,9 @@
       "archival_triangles": 7072,
       "stl_file": "cad/stl/FP_RR_02_Spider_Cap.stl",
       "explode_yup": [
-        0.92,
-        0.125,
-        -0.92
+        3.32,
+        1.28,
+        -3.32
       ],
       "center_yup": [
         1.28,
@@ -4748,9 +4748,9 @@
       "archival_triangles": 880,
       "stl_file": "cad/stl/SENS_01_Tripod_Mast.stl",
       "explode_yup": [
-        0.12,
-        1.68,
-        0.24
+        0.45,
+        4.75,
+        0.85
       ],
       "center_yup": [
         0.0853,
@@ -4788,9 +4788,9 @@
       "archival_triangles": 1284,
       "stl_file": "cad/stl/SENS_02_Omni_Antennas_3x.stl",
       "explode_yup": [
-        0.12,
-        1.92,
-        0.24
+        0.45,
+        5.25,
+        0.85
       ],
       "center_yup": [
         0.1265,
@@ -4828,9 +4828,9 @@
       "archival_triangles": 24834,
       "stl_file": "cad/stl/SENS_03_MGA_Dishes_3x.stl",
       "explode_yup": [
-        -0.18,
-        1.52,
-        -0.18
+        -0.55,
+        4.25,
+        -0.55
       ],
       "center_yup": [
         -0.0146,
@@ -4859,31 +4859,31 @@
       "color_hex": "#f2f2ea",
       "is_shell": false,
       "dims_mm": [
-        387.0,
-        387.0,
-        316.0
+        269.8,
+        269.8,
+        206.1
       ],
-      "volume_litres": 14.485,
-      "triangles": 28,
-      "archival_triangles": 28,
+      "volume_litres": 4.316,
+      "triangles": 500,
+      "archival_triangles": 1732,
       "stl_file": "cad/stl/SENS_04_LDV.stl",
       "explode_yup": [
-        -0.78,
-        0.92,
-        -0.78
+        -2.85,
+        3.05,
+        -2.85
       ],
       "center_yup": [
-        -0.77,
-        3.875,
-        -0.77
+        -0.7185,
+        3.8699,
+        -0.7185
       ],
       "bbox_yup": [
-        -0.9635,
-        3.717,
-        -0.9635,
-        -0.5765,
-        4.033,
-        -0.5765
+        -0.8534,
+        3.7669,
+        -0.8534,
+        -0.5836,
+        3.973,
+        -0.5836
       ]
     },
     {
@@ -4908,9 +4908,9 @@
       "archival_triangles": 284,
       "stl_file": "cad/stl/SENS_05_LASA.stl",
       "explode_yup": [
-        -0.78,
-        0.46,
-        -0.78
+        -2.65,
+        2.15,
+        -2.65
       ],
       "center_yup": [
         -0.815,
@@ -4939,31 +4939,31 @@
       "color_hex": "#f2f2ea",
       "is_shell": false,
       "dims_mm": [
-        420.4,
-        420.4,
-        326.4
+        283.8,
+        283.8,
+        220.4
       ],
-      "volume_litres": 18.713,
-      "triangles": 28,
-      "archival_triangles": 28,
+      "volume_litres": 5.543,
+      "triangles": 280,
+      "archival_triangles": 1342,
       "stl_file": "cad/stl/SENS_06_KaRA.stl",
       "explode_yup": [
-        0.78,
-        0.92,
-        -0.78
+        2.85,
+        3.05,
+        -2.85
       ],
       "center_yup": [
-        0.78,
-        3.855,
-        -0.78
+        0.7282,
+        3.8488,
+        -0.7282
       ],
       "bbox_yup": [
-        0.5698,
-        3.6918,
-        -0.9902,
-        0.9902,
-        4.0182,
-        -0.5698
+        0.5863,
+        3.7386,
+        -0.8701,
+        0.8701,
+        3.959,
+        -0.5863
       ]
     },
     {
@@ -4989,8 +4989,8 @@
       "stl_file": "cad/stl/SENS_07_LHDAC_Cameras.stl",
       "explode_yup": [
         0.0,
-        0.76,
-        0.76
+        2.85,
+        2.85
       ],
       "center_yup": [
         0.0365,
@@ -5028,9 +5028,9 @@
       "archival_triangles": 3476,
       "stl_file": "cad/stl/SENS_08_LHVC_Star_Sensors.stl",
       "explode_yup": [
-        0.42,
-        1.22,
-        -0.18
+        1.35,
+        3.95,
+        -0.65
       ],
       "center_yup": [
         0.078,
@@ -5071,9 +5071,9 @@
       "archival_triangles": 8150,
       "stl_file": "cad/stl/PAY_01_RAMBHA_LP.stl",
       "explode_yup": [
-        -0.98,
-        1.12,
-        0.24
+        -3.15,
+        3.65,
+        0.85
       ],
       "center_yup": [
         -0.771,
@@ -5115,8 +5115,8 @@
       "stl_file": "cad/stl/PAY_02_ChaSTE.stl",
       "explode_yup": [
         0.0,
-        0.42,
-        -0.94
+        2.45,
+        -3.95
       ],
       "center_yup": [
         0.0,
@@ -5155,8 +5155,8 @@
       "stl_file": "cad/stl/PAY_03_ILSA.stl",
       "explode_yup": [
         0.0,
-        0.74,
-        1.08
+        2.85,
+        3.15
       ],
       "center_yup": [
         0.0,
@@ -5199,9 +5199,9 @@
       "archival_triangles": 3958,
       "stl_file": "cad/stl/PAY_04_NASA_LRA.stl",
       "explode_yup": [
-        0.52,
-        1.48,
-        0.52
+        1.85,
+        4.15,
+        1.85
       ],
       "center_yup": [
         0.52,
@@ -5243,9 +5243,9 @@
       "archival_triangles": 896,
       "stl_file": "cad/stl/PAY_04b_LRA_Prisms_8x.stl",
       "explode_yup": [
-        0.52,
-        1.56,
-        0.52
+        1.85,
+        4.55,
+        1.85
       ],
       "center_yup": [
         0.5205,
@@ -5284,8 +5284,8 @@
       "stl_file": "cad/stl/RAMP_01_Seg1_Inner.stl",
       "explode_yup": [
         0.0,
-        0.46,
-        0.68
+        1.95,
+        2.15
       ],
       "center_yup": [
         0.0,
@@ -5324,8 +5324,8 @@
       "stl_file": "cad/stl/RAMP_02_Seg2_Outer_Door.stl",
       "explode_yup": [
         0.0,
-        0.62,
-        0.86
+        2.55,
+        3.25
       ],
       "center_yup": [
         0.0,
@@ -5367,8 +5367,8 @@
       "stl_file": "cad/stl/PRAG_01_Chassis_Payloads.stl",
       "explode_yup": [
         0.0,
-        0.56,
-        0.98
+        2.75,
+        3.65
       ],
       "center_yup": [
         0.0,
@@ -5399,31 +5399,31 @@
       "color_hex": "#1c1454",
       "is_shell": false,
       "dims_mm": [
-        505.0,
-        650.0,
-        18.0
+        514.0,
+        654.0,
+        27.0
       ],
-      "volume_litres": 5.909,
-      "triangles": 12,
-      "archival_triangles": 12,
+      "volume_litres": 5.18,
+      "triangles": 140,
+      "archival_triangles": 140,
       "stl_file": "cad/stl/PRAG_02_Solar_Panel_50W.stl",
       "explode_yup": [
         0.0,
-        0.84,
-        0.98
+        3.4,
+        3.65
       ],
       "center_yup": [
         0.0,
-        3.34,
+        3.3375,
         0.35
       ],
       "bbox_yup": [
-        -0.2525,
-        3.331,
-        0.025,
-        0.2525,
-        3.349,
-        0.675
+        -0.257,
+        3.324,
+        0.023,
+        0.257,
+        3.351,
+        0.677
       ]
     },
     {
@@ -5449,8 +5449,8 @@
       "stl_file": "cad/stl/PRAG_03_Rocker_Bogie.stl",
       "explode_yup": [
         0.0,
-        0.42,
-        0.98
+        2.25,
+        3.65
       ],
       "center_yup": [
         0.0,
@@ -5491,8 +5491,8 @@
       "stl_file": "cad/stl/PRAG_04_Wheels_6x.stl",
       "explode_yup": [
         0.0,
-        0.32,
-        0.98
+        1.85,
+        3.65
       ],
       "center_yup": [
         0.0,

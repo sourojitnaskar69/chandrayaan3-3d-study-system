@@ -371,13 +371,28 @@ def build_all():
         ("PM_28_MLI_Wall_NX", "PM -X Gold MLI Thermal Wall (Solar Wing Side)",
          B(24, PM_W, 1020, -PM_HW - 10, 0, 1060), (-520, 0, 0)),
     ]
+    pm_skins_framed = []
     for sid, slbl, sshp, sev in pm_skins:
+        if sid in ("PM_25_MLI_Wall_PY", "PM_26_MLI_Wall_NY"):
+            yy = PM_HW + 10 if "PY" in sid else -PM_HW - 10
+            sshp = sshp.fuse(B(PM_W + 10, 32, 34, 0, yy, 560)).fuse(B(PM_W + 10, 32, 34, 0, yy, 1560))
+            sshp = sshp.fuse(B(34, 32, 1020, -PM_HW, yy, 1060)).fuse(B(34, 32, 1020, PM_HW, yy, 1060))
+        else:
+            xx = PM_HW + 10 if "PX" in sid else -PM_HW - 10
+            sshp = sshp.fuse(B(32, PM_W + 10, 34, xx, 0, 560)).fuse(B(32, PM_W + 10, 34, xx, 0, 1560))
+            sshp = sshp.fuse(B(32, 34, 1020, xx, -PM_HW, 1060)).fuse(B(32, 34, 1020, xx, PM_HW, 1060))
+        pm_skins_framed.append((sid, slbl, sshp, sev))
+    for sid, slbl, sshp, sev in pm_skins_framed:
         add("02_Propulsion_Module", sid, slbl, sshp, "gold_mli", "CONFIRMED (Visual) / ESTIMATED (Cutout mm)",
             "general", "Crinkled gold Kapton multi-layer thermal insulation blanket wrapping the Propulsion Module bus.",
             explode=sev, shell=True, tex_role="gold_mli", defl=24.0)
 
     # PM GIANT 758 W SINGLE-SIDED SOLAR WING (im_clean_01.jpg!)
-    pm_sp_frame = B(32, 1650, 1380, -PM_HW - 240, 0, 1280)
+    pm_sp_frame = B(24, 1620, 1350, -PM_HW - 240, 0, 1280)
+    for rz_sp in (615, 1280, 1945):
+        pm_sp_frame = pm_sp_frame.fuse(B(36, 1650, 32, -PM_HW - 238, 0, rz_sp))
+    for ry_sp in (-810, -270, 270, 810):
+        pm_sp_frame = pm_sp_frame.fuse(B(36, 30, 1380, -PM_HW - 238, ry_sp, 1280))
     pm_sp_hinges = [B(220, 48, 42, -PM_HW - 120, sy, 1020) for sy in (-520, 0, 520)]
     add("02_Propulsion_Module", "PM_29_Solar_Wing_758W", "PM 758 W Deployable Solar Panel Wing",
         pm_sp_frame, "solar_pm", "CONFIRMED (758 W, single wing) / ESTIMATED (Dims)", "general",
@@ -426,7 +441,10 @@ def build_all():
 
     # SHAPE Payload mounted cleanly on -Y exterior wall outside gold MLI
     add("02_Propulsion_Module", "PM_15_SHAPE_Electronics", "SHAPE Payload — EODS Electronics Unit",
-        B(220, 145, 118, -430, -PM_HW - 90, 1340), "shape_green", "CONFIRMED (4.8 kg, ~25 W) / ESTIMATED (Dims)", "general",
+        (B(220, 145, 118, -430, -PM_HW - 90, 1340)
+        .fuse(B(248, 20, 142, -430, -PM_HW - 26, 1340))
+        .fuse(Part.makeCompound([B(12, 152, 108, -510 + k * 32, -PM_HW - 94, 1340) for k in range(6)]))
+        .fuse(Part.makeCylinder(18, 30, V(-540, -PM_HW - 90, 1340), V(-1, 0, 0)))), "shape_green", "CONFIRMED (4.8 kg, ~25 W) / ESTIMATED (Dims)", "general",
         "Spectro-polarimetry of HAbitable Planet Earth (SHAPE) AOTF electronics unit studying Earth as an exoplanet proxy.",
         {"Mass": "4.8 kg total", "Power": "~25 W", "Range": "1.0–1.7 µm NIR"}, (-280, -560, 80))
     add("02_Propulsion_Module", "PM_16_SHAPE_Optics", "SHAPE Payload — EODS Optics Housing",
@@ -450,10 +468,17 @@ def build_all():
 
     # Relocated PM Avionics & Batteries cleanly centered at X=0 in narrow Y pockets (zero tank collision!)
     add("02_Propulsion_Module", "PM_20_Avionics_Rack", "PM OBC & AOCS Avionics Stack",
-        B(380, 120, 260, 0, PM_HW - 110, 840), "avionics_blue", "ESTIMATED", "study",
+        (B(380, 120, 260, 0, PM_HW - 110, 840)
+        .fuse(B(424, 18, 286, 0, PM_HW - 56, 840))
+        .fuse(Part.makeCompound([B(14, 138, 236, -155 + k * 52, PM_HW - 118, 840) for k in range(7)]))
+        .fuse(Part.makeCylinder(20, 28, V(-120, PM_HW - 170, 920), V(0, -1, 0)))
+        .fuse(Part.makeCylinder(20, 28, V(120, PM_HW - 170, 920), V(0, -1, 0)))), "avionics_blue", "ESTIMATED", "study",
         "PM On-Board Computer, star-tracker interface, and power distribution electronics.", explode=(0, 380, 0))
     add("02_Propulsion_Module", "PM_20b_LiIon_Battery", "PM Li-ion Battery Bank",
-        B(340, 120, 220, 0, -PM_HW + 110, 840), "battery_green", "ESTIMATED", "study",
+        (B(340, 120, 220, 0, -PM_HW + 110, 840)
+        .fuse(B(376, 18, 244, 0, -PM_HW + 56, 840))
+        .fuse(Part.makeCompound([B(54, 128, 198, -110 + k * 74, -PM_HW + 114, 840) for k in range(4)]))
+        .fuse(Part.makeCylinder(18, 24, V(0, -PM_HW + 170, 910), V(0, 1, 0)))), "battery_green", "ESTIMATED", "study",
         "Rechargeable Li-ion battery bank supporting PM during eclipses.", explode=(0, -380, 0))
     add("02_Propulsion_Module", "PM_21_OSR_Radiator", "PM L-Shaped Silver OSR Thermal Radiator",
         B(290, 16, 860, 110, PM_HW + 24, 1110).fuse(B(380, 16, 480, 390, PM_HW + 24, 1300)),
@@ -621,7 +646,10 @@ def build_all():
         Part.makeCompound(vp).fuse(HC(235, 212, 24, 2993)), "alu_silver", "ESTIMATED", "engineering",
         "Swept stainless feedlines routing MMH/MON-3 to all 4 × 800 N engines.", explode=(0, 0, 520), defl=22.0)
     add("05_Vikram_Propulsion", "VIK_15_TFCV_Block", "TFCV Flow Control Valve Block",
-        B(165, 165, 92, 0, 230, 3045), "valves_red", "CONFIRMED (Component) / ESTIMATED (Dims)", "engineering",
+        (B(165, 165, 68, 0, 230, 3032)
+        .fuse(Part.makeCylinder(34, 62, V(-44, 230, 3066)))
+        .fuse(Part.makeCylinder(34, 62, V(44, 230, 3066)))
+        .fuse(B(196, 196, 18, 0, 230, 3006))), "valves_red", "CONFIRMED (Component) / ESTIMATED (Dims)", "engineering",
         "Throttleable Flow Control Valve modulating thrust from 800 N down to 360 N.", explode=(0, 220, 480))
 
     # =========================================================================
@@ -666,11 +694,23 @@ def build_all():
         "Stand-off brackets mounting all solar panels off the gold MLI blankets.", explode=(0, 0, 680))
 
     add("06_Vikram_Power_Avionics", "VIK_16_Avionics_OBC", "Vikram Avionics (OBC, LIRAP, TECE, RF)",
-        Part.makeCompound([B(215, 310, 205, -575, 45, Z_VIK_BOT + 280), B(215, 310, 205, 575, 45, Z_VIK_BOT + 280)]),
+        Part.makeCompound([
+        (B(205, 300, 195, sx * 575, 45, Z_VIK_BOT + 280)
+         .fuse(B(236, 336, 18, sx * 575, 45, Z_VIK_BOT + 188))
+         .fuse(Part.makeCompound([B(226, 14, 178, sx * 575, -75 + k * 60, Z_VIK_BOT + 282) for k in range(5)]))
+         .fuse(Part.makeCylinder(22, 34, V(sx * 575, 45, Z_VIK_BOT + 378))))
+        for sx in (-1, 1)
+    ]),
         "avionics_blue", "CONFIRMED (Systems) / ESTIMATED (Packaging)", "study",
         "Dual-redundant OBC, LIRAP laser gyro package, TECE throttle control, and X/S-band transponders.", explode=(0, 0, 660))
     add("06_Vikram_Power_Avionics", "VIK_17_LiIon_Batteries", "Vikram Li-ion Battery Modules (×2)",
-        Part.makeCompound([B(205, 290, 185, sx * 575, -420, Z_VIK_BOT + 240) for sx in (-1, 1)]),
+        Part.makeCompound([
+        (B(198, 280, 175, sx * 575, -420, Z_VIK_BOT + 240)
+         .fuse(B(224, 308, 18, sx * 575, -420, Z_VIK_BOT + 158))
+         .fuse(Part.makeCompound([B(206, 56, 160, sx * 575, -504 + k * 84, Z_VIK_BOT + 242) for k in range(3)]))
+         .fuse(Part.makeCylinder(16, 26, V(sx * 575, -350, Z_VIK_BOT + 328))))
+        for sx in (-1, 1)
+    ]),
         "battery_green", "CONFIRMED (Type) / ESTIMATED (Packaging)", "study",
         "Space-grade Lithium-ion batteries powering descent & surface ops.", explode=(0, -240, 620))
     rw_b, rw_r = [], []
@@ -814,8 +854,11 @@ def build_all():
         "Three angled parabolic dishes flanking the central dome for direct-to-Earth telemetry.", explode=(-180, 180, 1520))
 
     # LDV, LASA, KaRA, LHDAC, LHVC + Star Sensors
-    ldv = B(245, 225, 250).fuse(B(195, 26, 195, 0, 118, 0))
-    ldv.rotate(V(0,0,0), V(1,0,0), -22); ldv.rotate(V(0,0,0), V(0,0,1), 45); ldv.translate(V(-770, 770, Z_VIK_BOT + 955))
+    ldv = B(162, 148, 142).fuse(Part.makeCone(72, 54, 46, V(0, 74, 0), V(0, 1, 0)))
+    for ox_l, oz_l in [(-32, 18), (32, 18), (0, -24)]:
+        ldv = ldv.fuse(Part.makeCylinder(15, 24, V(ox_l, 114, oz_l), V(0, 1, 0)))
+    ldv = ldv.fuse(B(188, 22, 166, 0, -68, 0))
+    ldv.rotate(V(0,0,0), V(1,0,0), -24); ldv.rotate(V(0,0,0), V(0,0,1), 45); ldv.translate(V(-725, 725, Z_VIK_BOT + 945))
     add("08_Vikram_Sensors_Payloads", "SENS_04_LDV", "Laser Doppler Velocimeter (LDV)",
         ldv, "ceramic_white", "CONFIRMED (New Ch-3 sensor, ISRO) / ESTIMATED (Dims)", "study",
         "3-beam laser sensor measuring real-time 3-axis velocity relative to lunar terrain during descent.", explode=(-780, 780, 920))
@@ -823,8 +866,9 @@ def build_all():
     add("08_Vikram_Sensors_Payloads", "SENS_05_LASA", "Laser Altimeter (LASA)",
         lasa.fuse(Part.makeCylinder(40, 48, V(-855, 855, Z_VIK_BOT + 190))), "gold_mli", "CONFIRMED (ISRO) / ESTIMATED (Dims)", "study",
         "Downward laser altimeter measuring precise height above the Moon during terminal descent.", explode=(-780, 780, 460), tex_role="gold_mli")
-    kara = B(280, 240, 260).fuse(B(235, 32, 220, 0, 128, 0))
-    kara.rotate(V(0,0,0), V(1,0,0), -20); kara.rotate(V(0,0,0), V(0,0,1), -45); kara.translate(V(780, 780, Z_VIK_BOT + 935))
+    kara = B(182, 152, 158).fuse(Part.makeCone(84, 58, 54, V(0, 76, 0), V(0, 1, 0)))
+    kara = kara.fuse(Part.makeCylinder(24, 28, V(0, 118, 0), V(0, 1, 0))).fuse(B(206, 22, 182, 0, -68, 0))
+    kara.rotate(V(0,0,0), V(1,0,0), -22); kara.rotate(V(0,0,0), V(0,0,1), -45); kara.translate(V(735, 735, Z_VIK_BOT + 925))
     add("08_Vikram_Sensors_Payloads", "SENS_06_KaRA", "Ka-Band Radar Altimeter (KaRA)",
         kara, "ceramic_white", "CONFIRMED (ISRO) / ESTIMATED (Dims)", "study",
         "Ka-band radar altimeter measuring slant range and altitude from orbit through braking.", explode=(780, 780, 920))
@@ -923,7 +967,12 @@ def build_all():
         "Six-wheeled 26 kg robotic rover housing twin 1 MP stereo NavCams, APXS, and LIBS spectrometers.",
         {"Dimensions": "917 × 750 × 397 mm", "Mass": "26 kg"}, (0, -980, 560), tex_role="gold_mli")
     add("09_Ramp_Pragyan_Rover", "PRAG_02_Solar_Panel_50W", "Pragyan 50 W Deployable Solar Panel",
-        B(505, 650, 18, cx_r, cy_r + 15, bz_t + 26), "solar_gaas", "CONFIRMED (50 W, ISRO)", "general",
+        (B(490, 634, 14, cx_r, cy_r + 15, bz_t + 26)
+        .fuse(B(508, 22, 22, cx_r, cy_r + 15 - 316, bz_t + 26))
+        .fuse(B(508, 22, 22, cx_r, cy_r + 15 + 316, bz_t + 26))
+        .fuse(B(22, 652, 22, cx_r - 246, cy_r + 15, bz_t + 26))
+        .fuse(B(22, 652, 22, cx_r + 246, cy_r + 15, bz_t + 26))
+        .fuse(B(496, 18, 12, cx_r, cy_r + 15, bz_t + 16))), "solar_gaas", "CONFIRMED (50 W, ISRO)", "general",
         "Single-wing 50 W GaAs solar panel hinging upright after egress to catch low South Polar sunlight.",
         {"Power": "50 W peak"}, (0, -980, 840), tex_role="solar_gaas")
     rb_parts, wh_parts = [], []

@@ -232,6 +232,123 @@ def patch_and_build():
     assert old_lra in src, "old_lra not found"
     src = src.replace(old_lra, new_lra)
 
+    # 10b. DE-MATCHBOX FLAT BOXES (preserve exact outer dimensions, IDs & colors!)
+    #  - PM_29_Solar_Wing_758W: perimeter bezel frame + 3 rear stiffener cross-ribs!
+    old_pm29 = 'pm_sp_frame = B(32, 1650, 1380, -PM_HW - 240, 0, 1280)'
+    new_pm29 = '''pm_sp_frame = B(24, 1620, 1350, -PM_HW - 240, 0, 1280)
+    for rz_sp in (615, 1280, 1945):
+        pm_sp_frame = pm_sp_frame.fuse(B(36, 1650, 32, -PM_HW - 238, 0, rz_sp))
+    for ry_sp in (-810, -270, 270, 810):
+        pm_sp_frame = pm_sp_frame.fuse(B(36, 30, 1380, -PM_HW - 238, ry_sp, 1280))'''
+    assert old_pm29 in src, "old_pm29 not found"
+    src = src.replace(old_pm29, new_pm29)
+
+    #  - PM_25..28_MLI_Wall_*: add subtle framed blanket edge seam trims & vertical quilted ribs!
+    old_pmskin = 'for sid, slbl, sshp, sev in pm_skins:'
+    new_pmskin = '''pm_skins_framed = []
+    for sid, slbl, sshp, sev in pm_skins:
+        if sid in ("PM_25_MLI_Wall_PY", "PM_26_MLI_Wall_NY"):
+            yy = PM_HW + 10 if "PY" in sid else -PM_HW - 10
+            sshp = sshp.fuse(B(PM_W + 10, 32, 34, 0, yy, 560)).fuse(B(PM_W + 10, 32, 34, 0, yy, 1560))
+            sshp = sshp.fuse(B(34, 32, 1020, -PM_HW, yy, 1060)).fuse(B(34, 32, 1020, PM_HW, yy, 1060))
+        else:
+            xx = PM_HW + 10 if "PX" in sid else -PM_HW - 10
+            sshp = sshp.fuse(B(32, PM_W + 10, 34, xx, 0, 560)).fuse(B(32, PM_W + 10, 34, xx, 0, 1560))
+            sshp = sshp.fuse(B(32, 34, 1020, xx, -PM_HW, 1060)).fuse(B(32, 34, 1020, xx, PM_HW, 1060))
+        pm_skins_framed.append((sid, slbl, sshp, sev))
+    for sid, slbl, sshp, sev in pm_skins_framed:'''
+    assert old_pmskin in src, "old_pmskin not found"
+    src = src.replace(old_pmskin, new_pmskin)
+
+    #  - PM_15_SHAPE_Electronics: mounting flange + heatsink cooling fins + side connector bosses!
+    old_shape = 'B(220, 145, 118, -430, -PM_HW - 90, 1340)'
+    new_shape = '''(B(220, 145, 118, -430, -PM_HW - 90, 1340)
+        .fuse(B(248, 20, 142, -430, -PM_HW - 26, 1340))
+        .fuse(Part.makeCompound([B(12, 152, 108, -510 + k * 32, -PM_HW - 94, 1340) for k in range(6)]))
+        .fuse(Part.makeCylinder(18, 30, V(-540, -PM_HW - 90, 1340), V(-1, 0, 0))))'''
+    assert old_shape in src, "old_shape not found"
+    src = src.replace(old_shape, new_shape)
+
+    #  - PM_20_Avionics_Rack & PM_20b_LiIon_Battery: flanged mounts + finned heatsinks + connectors!
+    old_pmav = 'B(380, 120, 260, 0, PM_HW - 110, 840)'
+    new_pmav = '''(B(380, 120, 260, 0, PM_HW - 110, 840)
+        .fuse(B(424, 18, 286, 0, PM_HW - 56, 840))
+        .fuse(Part.makeCompound([B(14, 138, 236, -155 + k * 52, PM_HW - 118, 840) for k in range(7)]))
+        .fuse(Part.makeCylinder(20, 28, V(-120, PM_HW - 170, 920), V(0, -1, 0)))
+        .fuse(Part.makeCylinder(20, 28, V(120, PM_HW - 170, 920), V(0, -1, 0))))'''
+    assert old_pmav in src, "old_pmav not found"
+    src = src.replace(old_pmav, new_pmav)
+
+    old_pmbat = 'B(340, 120, 220, 0, -PM_HW + 110, 840)'
+    new_pmbat = '''(B(340, 120, 220, 0, -PM_HW + 110, 840)
+        .fuse(B(376, 18, 244, 0, -PM_HW + 56, 840))
+        .fuse(Part.makeCompound([B(54, 128, 198, -110 + k * 74, -PM_HW + 114, 840) for k in range(4)]))
+        .fuse(Part.makeCylinder(18, 24, V(0, -PM_HW + 170, 910), V(0, 1, 0))))'''
+    assert old_pmbat in src, "old_pmbat not found"
+    src = src.replace(old_pmbat, new_pmbat)
+
+    #  - VIK_15_TFCV_Block: cylindrical valve solenoids & flange manifold!
+    old_tfcv = 'B(165, 165, 92, 0, 230, 3045)'
+    new_tfcv = '''(B(165, 165, 68, 0, 230, 3032)
+        .fuse(Part.makeCylinder(34, 62, V(-44, 230, 3066)))
+        .fuse(Part.makeCylinder(34, 62, V(44, 230, 3066)))
+        .fuse(B(196, 196, 18, 0, 230, 3006)))'''
+    assert old_tfcv in src, "old_tfcv not found"
+    src = src.replace(old_tfcv, new_tfcv)
+
+    #  - VIK_16_Avionics_OBC & VIK_17_LiIon_Batteries: heatsink fins, mounting ears, bus plugs!
+    old_vikav = 'Part.makeCompound([B(215, 310, 205, -575, 45, Z_VIK_BOT + 280), B(215, 310, 205, 575, 45, Z_VIK_BOT + 280)])'
+    new_vikav = '''Part.makeCompound([
+        (B(205, 300, 195, sx * 575, 45, Z_VIK_BOT + 280)
+         .fuse(B(236, 336, 18, sx * 575, 45, Z_VIK_BOT + 188))
+         .fuse(Part.makeCompound([B(226, 14, 178, sx * 575, -75 + k * 60, Z_VIK_BOT + 282) for k in range(5)]))
+         .fuse(Part.makeCylinder(22, 34, V(sx * 575, 45, Z_VIK_BOT + 378))))
+        for sx in (-1, 1)
+    ])'''
+    assert old_vikav in src, "old_vikav not found"
+    src = src.replace(old_vikav, new_vikav)
+
+    old_vikbat = 'Part.makeCompound([B(205, 290, 185, sx * 575, -420, Z_VIK_BOT + 240) for sx in (-1, 1)])'
+    new_vikbat = '''Part.makeCompound([
+        (B(198, 280, 175, sx * 575, -420, Z_VIK_BOT + 240)
+         .fuse(B(224, 308, 18, sx * 575, -420, Z_VIK_BOT + 158))
+         .fuse(Part.makeCompound([B(206, 56, 160, sx * 575, -504 + k * 84, Z_VIK_BOT + 242) for k in range(3)]))
+         .fuse(Part.makeCylinder(16, 26, V(sx * 575, -350, Z_VIK_BOT + 328))))
+        for sx in (-1, 1)
+    ])'''
+    assert old_vikbat in src, "old_vikbat not found"
+    src = src.replace(old_vikbat, new_vikbat)
+
+    #  - SENS_04_LDV & SENS_06_KaRA: replace giant 40 cm white Lego cubes w/ compact sculpted pods!
+    old_ldv = '''    ldv = B(245, 225, 250).fuse(B(195, 26, 195, 0, 118, 0))
+    ldv.rotate(V(0,0,0), V(1,0,0), -22); ldv.rotate(V(0,0,0), V(0,0,1), 45); ldv.translate(V(-770, 770, Z_VIK_BOT + 955))'''
+    new_ldv = '''    ldv = B(162, 148, 142).fuse(Part.makeCone(72, 54, 46, V(0, 74, 0), V(0, 1, 0)))
+    for ox_l, oz_l in [(-32, 18), (32, 18), (0, -24)]:
+        ldv = ldv.fuse(Part.makeCylinder(15, 24, V(ox_l, 114, oz_l), V(0, 1, 0)))
+    ldv = ldv.fuse(B(188, 22, 166, 0, -68, 0))
+    ldv.rotate(V(0,0,0), V(1,0,0), -24); ldv.rotate(V(0,0,0), V(0,0,1), 45); ldv.translate(V(-725, 725, Z_VIK_BOT + 945))'''
+    assert old_ldv in src, "old_ldv not found"
+    src = src.replace(old_ldv, new_ldv)
+
+    old_kara = '''    kara = B(280, 240, 260).fuse(B(235, 32, 220, 0, 128, 0))
+    kara.rotate(V(0,0,0), V(1,0,0), -20); kara.rotate(V(0,0,0), V(0,0,1), -45); kara.translate(V(780, 780, Z_VIK_BOT + 935))'''
+    new_kara = '''    kara = B(182, 152, 158).fuse(Part.makeCone(84, 58, 54, V(0, 76, 0), V(0, 1, 0)))
+    kara = kara.fuse(Part.makeCylinder(24, 28, V(0, 118, 0), V(0, 1, 0))).fuse(B(206, 22, 182, 0, -68, 0))
+    kara.rotate(V(0,0,0), V(1,0,0), -22); kara.rotate(V(0,0,0), V(0,0,1), -45); kara.translate(V(735, 735, Z_VIK_BOT + 925))'''
+    assert old_kara in src, "old_kara not found"
+    src = src.replace(old_kara, new_kara)
+
+    #  - PRAG_02_Solar_Panel_50W: slim aluminum perimeter bezel + rear cross-rib!
+    old_prsp = 'B(505, 650, 18, cx_r, cy_r + 15, bz_t + 26)'
+    new_prsp = '''(B(490, 634, 14, cx_r, cy_r + 15, bz_t + 26)
+        .fuse(B(508, 22, 22, cx_r, cy_r + 15 - 316, bz_t + 26))
+        .fuse(B(508, 22, 22, cx_r, cy_r + 15 + 316, bz_t + 26))
+        .fuse(B(22, 652, 22, cx_r - 246, cy_r + 15, bz_t + 26))
+        .fuse(B(22, 652, 22, cx_r + 246, cy_r + 15, bz_t + 26))
+        .fuse(B(496, 18, 12, cx_r, cy_r + 15, bz_t + 16)))'''
+    assert old_prsp in src, "old_prsp not found"
+    src = src.replace(old_prsp, new_prsp)
+
     src = src.replace("STAGE 3 COMPLETE:", "STAGE 4 v2 CAD COMPLETE:")
 
     final_py = os.path.join(ROOT, "cad", "scripts", "_run_stage4_final.py")

@@ -234,9 +234,9 @@
       "08_Vikram_Sensors_Payloads": 13,
       "09_Ramp_Pragyan_Rover": 6
     },
-    "brep_stl_triangles": 707252,
-    "web_glb_triangles": 122112,
-    "web_glb_mb": 6.79,
+    "brep_stl_triangles": 715782,
+    "web_glb_triangles": 125682,
+    "web_glb_mb": 6.98,
     "files": {
       "freecad_native": "cad/freecad/Chandrayaan3_Final.FCStd",
       "step_solid": "cad/step/Chandrayaan3_Final.step",
@@ -1423,20 +1423,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -920.0,
-        918.0,
-        550.0,
-        920.0,
-        942.0,
-        1570.0
+        -937.0,
+        914.0,
+        543.0,
+        937.0,
+        946.0,
+        1577.0
       ],
       "dims_mm": [
-        1840.0,
-        24.0,
-        1020.0
+        1874.0,
+        32.0,
+        1034.0
       ],
-      "volume_litres": 36.71,
-      "triangles_brep_stl": 32,
+      "volume_litres": 39.96,
+      "triangles_brep_stl": 128,
       "triangles_web_glb": null,
       "color_hex": "#efba21",
       "color_key": "gold_mli",
@@ -1461,20 +1461,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -920.0,
-        -942.0,
-        550.0,
-        920.0,
-        -918.0,
-        1570.0
+        -937.0,
+        -946.0,
+        543.0,
+        937.0,
+        -914.0,
+        1577.0
       ],
       "dims_mm": [
-        1840.0,
-        24.0,
-        1020.0
+        1874.0,
+        32.0,
+        1034.0
       ],
-      "volume_litres": 45.043,
-      "triangles_brep_stl": 12,
+      "volume_litres": 48.039,
+      "triangles_brep_stl": 108,
       "triangles_web_glb": null,
       "color_hex": "#efba21",
       "color_key": "gold_mli",
@@ -1499,20 +1499,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        918.0,
-        -920.0,
-        550.0,
-        942.0,
-        920.0,
-        1570.0
+        914.0,
+        -937.0,
+        543.0,
+        946.0,
+        937.0,
+        1577.0
       ],
       "dims_mm": [
-        24.0,
-        1840.0,
-        1020.0
+        32.0,
+        1874.0,
+        1034.0
       ],
-      "volume_litres": 45.043,
-      "triangles_brep_stl": 12,
+      "volume_litres": 48.039,
+      "triangles_brep_stl": 108,
       "triangles_web_glb": null,
       "color_hex": "#efba21",
       "color_key": "gold_mli",
@@ -1537,20 +1537,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -942.0,
-        -920.0,
-        550.0,
-        -918.0,
-        920.0,
-        1570.0
+        -946.0,
+        -937.0,
+        543.0,
+        -914.0,
+        937.0,
+        1577.0
       ],
       "dims_mm": [
-        24.0,
-        1840.0,
-        1020.0
+        32.0,
+        1874.0,
+        1034.0
       ],
-      "volume_litres": 45.043,
-      "triangles_brep_stl": 12,
+      "volume_litres": 48.039,
+      "triangles_brep_stl": 108,
       "triangles_web_glb": null,
       "color_hex": "#efba21",
       "color_key": "gold_mli",
@@ -1581,17 +1581,17 @@
         -1176.0,
         -825.0,
         590.0,
-        -1144.0,
+        -1140.0,
         825.0,
         1970.0
       ],
       "dims_mm": [
-        32.0,
+        36.0,
         1650.0,
         1380.0
       ],
-      "volume_litres": 72.864,
-      "triangles_brep_stl": 12,
+      "volume_litres": 57.737,
+      "triangles_brep_stl": 348,
       "triangles_web_glb": null,
       "color_hex": "#211c38",
       "color_key": "solar_pm",
@@ -1890,20 +1890,20 @@
         "Range": "1.0–1.7 µm NIR"
       },
       "bbox_mm": [
-        -540.0,
-        -1082.5,
-        1281.0,
-        -320.0,
-        -937.5,
-        1399.0
+        -570.0,
+        -1090.0,
+        1269.0,
+        -306.0,
+        -936.0,
+        1411.0
       ],
       "dims_mm": [
-        220.0,
-        145.0,
-        118.0
+        264.0,
+        154.0,
+        142.0
       ],
-      "volume_litres": 3.764,
-      "triangles_brep_stl": 12,
+      "volume_litres": 4.077,
+      "triangles_brep_stl": 448,
       "triangles_web_glb": null,
       "color_hex": "#238e38",
       "color_key": "shape_green",
@@ -2080,20 +2080,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -190.0,
-        750.0,
-        710.0,
-        190.0,
-        870.0,
-        970.0
+        -212.0,
+        722.0,
+        697.0,
+        212.0,
+        873.0,
+        983.0
       ],
       "dims_mm": [
-        380.0,
-        120.0,
-        260.0
+        424.0,
+        151.0,
+        286.0
       ],
-      "volume_litres": 11.856,
-      "triangles_brep_stl": 12,
+      "volume_litres": 13.011,
+      "triangles_brep_stl": 872,
       "triangles_web_glb": null,
       "color_hex": "#285b9e",
       "color_key": "avionics_blue",
@@ -2118,20 +2118,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -170.0,
-        -870.0,
-        730.0,
-        170.0,
-        -750.0,
-        950.0
+        -188.0,
+        -873.0,
+        718.0,
+        188.0,
+        -726.0,
+        962.0
       ],
       "dims_mm": [
-        340.0,
-        120.0,
-        220.0
+        376.0,
+        147.0,
+        244.0
       ],
-      "volume_litres": 8.976,
-      "triangles_brep_stl": 12,
+      "volume_litres": 9.869,
+      "triangles_brep_stl": 428,
       "triangles_web_glb": null,
       "color_hex": "#267a4f",
       "color_key": "battery_green",
@@ -3561,20 +3561,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -82.5,
-        147.5,
-        2999.0,
-        82.5,
-        312.5,
-        3091.0
+        -98.0,
+        132.0,
+        2997.0,
+        98.0,
+        328.0,
+        3128.0
       ],
       "dims_mm": [
-        165.0,
-        165.0,
-        92.0
+        196.0,
+        196.0,
+        131.0
       ],
-      "volume_litres": 2.505,
-      "triangles_brep_stl": 12,
+      "volume_litres": 2.53,
+      "triangles_brep_stl": 1036,
       "triangles_web_glb": null,
       "color_hex": "#cc2d28",
       "color_key": "valves_red",
@@ -3753,20 +3753,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -682.5,
-        -110.0,
-        3097.5,
-        682.5,
-        200.0,
-        3302.5
+        -693.0,
+        -123.0,
+        3099.0,
+        693.0,
+        213.0,
+        3332.0
       ],
       "dims_mm": [
-        1365.0,
-        310.0,
-        205.0
+        1386.0,
+        336.0,
+        233.0
       ],
-      "volume_litres": 27.326,
-      "triangles_brep_stl": 24,
+      "volume_litres": 25.671,
+      "triangles_brep_stl": 1160,
       "triangles_web_glb": null,
       "color_hex": "#285b9e",
       "color_key": "avionics_blue",
@@ -3791,20 +3791,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -677.5,
-        -565.0,
-        3067.5,
-        677.5,
-        -275.0,
-        3252.5
+        -687.0,
+        -574.0,
+        3069.0,
+        687.0,
+        -266.0,
+        3274.0
       ],
       "dims_mm": [
-        1355.0,
-        290.0,
-        185.0
+        1374.0,
+        308.0,
+        205.0
       ],
-      "volume_litres": 21.996,
-      "triangles_brep_stl": 24,
+      "volume_litres": 20.738,
+      "triangles_brep_stl": 816,
       "triangles_web_glb": null,
       "color_hex": "#267a4f",
       "color_key": "battery_green",
@@ -5349,20 +5349,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        -963.5,
-        576.5,
-        3717.0,
-        -576.5,
-        963.5,
-        4033.0
+        -853.4,
+        583.6,
+        3766.9,
+        -583.6,
+        853.4,
+        3973.0
       ],
       "dims_mm": [
-        387.0,
-        387.0,
-        316.0
+        269.8,
+        269.8,
+        206.1
       ],
-      "volume_litres": 14.485,
-      "triangles_brep_stl": 28,
+      "volume_litres": 4.316,
+      "triangles_brep_stl": 1732,
       "triangles_web_glb": null,
       "color_hex": "#f2f2ea",
       "color_key": "ceramic_white",
@@ -5425,20 +5425,20 @@
       },
       "specs": {},
       "bbox_mm": [
-        569.8,
-        569.8,
-        3691.8,
-        990.2,
-        990.2,
-        4018.2
+        586.3,
+        586.3,
+        3738.6,
+        870.1,
+        870.1,
+        3959.0
       ],
       "dims_mm": [
-        420.4,
-        420.4,
-        326.4
+        283.8,
+        283.8,
+        220.4
       ],
-      "volume_litres": 18.713,
-      "triangles_brep_stl": 28,
+      "volume_litres": 5.543,
+      "triangles_brep_stl": 1342,
       "triangles_web_glb": null,
       "color_hex": "#f2f2ea",
       "color_key": "ceramic_white",
@@ -5863,20 +5863,20 @@
         "Power": "50 W peak"
       },
       "bbox_mm": [
-        -252.5,
-        -675.0,
-        3331.0,
-        252.5,
-        -25.0,
-        3349.0
+        -257.0,
+        -677.0,
+        3324.0,
+        257.0,
+        -23.0,
+        3351.0
       ],
       "dims_mm": [
-        505.0,
-        650.0,
-        18.0
+        514.0,
+        654.0,
+        27.0
       ],
-      "volume_litres": 5.909,
-      "triangles_brep_stl": 12,
+      "volume_litres": 5.18,
+      "triangles_brep_stl": 140,
       "triangles_web_glb": null,
       "color_hex": "#1c1454",
       "color_key": "solar_gaas",

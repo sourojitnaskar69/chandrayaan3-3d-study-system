@@ -115,11 +115,11 @@
 | 15 | `PM_07_Aux_COPV_Lower` | PM Side Pressurant Cylinder (Lower) | `02_Propulsion_Module` | `study` | ESTIMATED (from magenta cylinders in pm_main.jpg) | 21.568 | 9324 |
 | 16 | `PM_08_Aux_COPV_Upper` | PM Side Pressurant Cylinder (Upper) | `02_Propulsion_Module` | `study` | ESTIMATED (from magenta cylinders in pm_main.jpg) | 21.568 | 9324 |
 | 17 | `PM_24_Aux_COPV_Brackets` | PM Aux Tank Cradles & Strap Clamps | `02_Propulsion_Module` | `engineering` | ESTIMATED | 1.301 | 4080 |
-| 18 | `PM_25_MLI_Wall_PY` | PM +Y Gold MLI Thermal Wall (OSR Cutout) | `02_Propulsion_Module` | `general` | CONFIRMED (Visual) / ESTIMATED (Cutout mm) | 36.71 | 32 |
-| 19 | `PM_26_MLI_Wall_NY` | PM -Y Gold MLI Thermal Wall (SHAPE Face) | `02_Propulsion_Module` | `general` | CONFIRMED (Visual) / ESTIMATED (Cutout mm) | 45.043 | 12 |
-| 20 | `PM_27_MLI_Wall_PX` | PM +X Gold MLI Thermal Wall | `02_Propulsion_Module` | `general` | CONFIRMED (Visual) / ESTIMATED (Cutout mm) | 45.043 | 12 |
-| 21 | `PM_28_MLI_Wall_NX` | PM -X Gold MLI Thermal Wall (Solar Wing Side) | `02_Propulsion_Module` | `general` | CONFIRMED (Visual) / ESTIMATED (Cutout mm) | 45.043 | 12 |
-| 22 | `PM_29_Solar_Wing_758W` | PM 758 W Deployable Solar Panel Wing | `02_Propulsion_Module` | `general` | CONFIRMED (758 W, single wing) / ESTIMATED (Dims) | 72.864 | 12 |
+| 18 | `PM_25_MLI_Wall_PY` | PM +Y Gold MLI Thermal Wall (OSR Cutout) | `02_Propulsion_Module` | `general` | CONFIRMED (Visual) / ESTIMATED (Cutout mm) | 39.96 | 128 |
+| 19 | `PM_26_MLI_Wall_NY` | PM -Y Gold MLI Thermal Wall (SHAPE Face) | `02_Propulsion_Module` | `general` | CONFIRMED (Visual) / ESTIMATED (Cutout mm) | 48.039 | 108 |
+| 20 | `PM_27_MLI_Wall_PX` | PM +X Gold MLI Thermal Wall | `02_Propulsion_Module` | `general` | CONFIRMED (Visual) / ESTIMATED (Cutout mm) | 48.039 | 108 |
+| 21 | `PM_28_MLI_Wall_NX` | PM -X Gold MLI Thermal Wall (Solar Wing Side) | `02_Propulsion_Module` | `general` | CONFIRMED (Visual) / ESTIMATED (Cutout mm) | 48.039 | 108 |
+| 22 | `PM_29_Solar_Wing_758W` | PM 758 W Deployable Solar Panel Wing | `02_Propulsion_Module` | `general` | CONFIRMED (758 W, single wing) / ESTIMATED (Dims) | 57.737 | 348 |
 | 23 | `PM_30_Solar_Hinges_Frame` | PM Solar Wing Hinges & Frame Standoffs | `02_Propulsion_Module` | `engineering` | ESTIMATED | 2.954 | 720 |
 | 24 | `PM_09_Engine_440N_LAM` | PM 440 N LAM Main Engine Bell | `02_Propulsion_Module` | `general` | CONFIRMED (440 N, LPSC) / ESTIMATED (Dims) | 0.806 | 8604 |
 | 25 | `PM_10_LAM_Heatshield` | PM 440 N Ceramic Thermal Shield Cone | `02_Propulsion_Module` | `study` | ESTIMATED | 1.473 | 2268 |
@@ -127,13 +127,13 @@
 | 27 | `PM_12_Thrusters_22N_8x` | PM 8× 22 N AOCS Attitude Thrusters | `02_Propulsion_Module` | `study` | CONFIRMED (8×22 N, LPSC) / ESTIMATED (Dims) | 0.221 | 47568 |
 | 28 | `PM_13_Thrusters_22N_Heads` | PM 22 N Injector & Valve Bodies (8×) | `02_Propulsion_Module` | `engineering` | ESTIMATED | 0.189 | 2304 |
 | 29 | `PM_14_Propellant_Piping` | PM Stainless Propellant Feed Manifold | `02_Propulsion_Module` | `engineering` | ESTIMATED | 1.114 | 28600 |
-| 30 | `PM_15_SHAPE_Electronics` | SHAPE Payload — EODS Electronics Unit | `02_Propulsion_Module` | `general` | CONFIRMED (4.8 kg, ~25 W) / ESTIMATED (Dims) | 3.764 | 12 |
+| 30 | `PM_15_SHAPE_Electronics` | SHAPE Payload — EODS Electronics Unit | `02_Propulsion_Module` | `general` | CONFIRMED (4.8 kg, ~25 W) / ESTIMATED (Dims) | 4.077 | 448 |
 | 31 | `PM_16_SHAPE_Optics` | SHAPE Payload — EODS Optics Housing | `02_Propulsion_Module` | `study` | CONFIRMED (2.6° FOV) / ESTIMATED (Dims) | 3.159 | 516 |
 | 32 | `PM_17_SHAPE_Lens` | SHAPE NIR Optical Entrance Window | `02_Propulsion_Module` | `engineering` | ESTIMATED | 0.018 | 428 |
 | 33 | `PM_18_TTC_Antennas` | PM Twin-Tube S-Band TTC Antennas (×2) | `02_Propulsion_Module` | `study` | ESTIMATED | 5.72 | 1304 |
 | 34 | `PM_19_Star_Sensor` | PM Corner Micro Star Sensor | `02_Propulsion_Module` | `study` | ESTIMATED | 2.13 | 1238 |
-| 35 | `PM_20_Avionics_Rack` | PM OBC & AOCS Avionics Stack | `02_Propulsion_Module` | `study` | ESTIMATED | 11.856 | 12 |
-| 36 | `PM_20b_LiIon_Battery` | PM Li-ion Battery Bank | `02_Propulsion_Module` | `study` | ESTIMATED | 8.976 | 12 |
+| 35 | `PM_20_Avionics_Rack` | PM OBC & AOCS Avionics Stack | `02_Propulsion_Module` | `study` | ESTIMATED | 13.011 | 872 |
+| 36 | `PM_20b_LiIon_Battery` | PM Li-ion Battery Bank | `02_Propulsion_Module` | `study` | ESTIMATED | 9.869 | 428 |
 | 37 | `PM_21_OSR_Radiator` | PM L-Shaped Silver OSR Thermal Radiator | `02_Propulsion_Module` | `general` | CONFIRMED (Visual im_clean_02) / ESTIMATED (Dims) | 6.486 | 32 |
 | 38 | `PM_22a_Power_Harness_Red` | PM Red Power Bus Wiring Harness | `02_Propulsion_Module` | `engineering` | ESTIMATED | 0.297 | 6928 |
 | 39 | `PM_22b_Data_Harness_Blue` | PM Blue Telemetry/Data Bus Harness | `02_Propulsion_Module` | `engineering` | ESTIMATED | 0.486 | 6560 |
@@ -170,13 +170,13 @@
 | 70 | `VIK_12_Thrusters_58N_8x` | Vikram 8× 58 N Attitude Thrusters | `05_Vikram_Propulsion` | `study` | CONFIRMED (8×58 N, LPSC) / ESTIMATED (Dims) | 0.36 | 54224 |
 | 71 | `VIK_13_Thrusters_58N_Heads` | Vikram 58 N Valve Heads (8×) | `05_Vikram_Propulsion` | `engineering` | ESTIMATED | 0.308 | 2720 |
 | 72 | `VIK_14_Feed_Manifold` | Vikram SS-316L Feed Manifold & Pipes | `05_Vikram_Propulsion` | `engineering` | ESTIMATED | 2.685 | 22096 |
-| 73 | `VIK_15_TFCV_Block` | TFCV Flow Control Valve Block | `05_Vikram_Propulsion` | `engineering` | CONFIRMED (Component) / ESTIMATED (Dims) | 2.505 | 12 |
+| 73 | `VIK_15_TFCV_Block` | TFCV Flow Control Valve Block | `05_Vikram_Propulsion` | `engineering` | CONFIRMED (Component) / ESTIMATED (Dims) | 2.53 | 1036 |
 | 74 | `VIK_SP_PX` | Vikram +Pitch (+X) Solar Panel Wing | `06_Vikram_Power_Avionics` | `general` | CONFIRMED (738 W total, 3 wings) / ESTIMATED (Cutout mm) | 41.14 | 32 |
 | 75 | `VIK_SP_NX` | Vikram -Pitch (-X) Solar Panel Wing | `06_Vikram_Power_Avionics` | `general` | CONFIRMED (3 wings) / ESTIMATED (Dims) | 39.67 | 12 |
 | 76 | `VIK_SP_PY_Stepped` | Vikram +Yaw (+Y) Stepped/Notched Solar Wing | `06_Vikram_Power_Avionics` | `general` | CONFIRMED (Cutout pattern im_clean_02.jpg) / ESTIMATED (mm) | 32.32 | 56 |
 | 77 | `VIK_SP_Standoffs` | Solar Wing Aluminum Standoff Struts | `06_Vikram_Power_Avionics` | `engineering` | ESTIMATED | 0.52 | 2352 |
-| 78 | `VIK_16_Avionics_OBC` | Vikram Avionics (OBC, LIRAP, TECE, RF) | `06_Vikram_Power_Avionics` | `study` | CONFIRMED (Systems) / ESTIMATED (Packaging) | 27.326 | 24 |
-| 79 | `VIK_17_LiIon_Batteries` | Vikram Li-ion Battery Modules (×2) | `06_Vikram_Power_Avionics` | `study` | CONFIRMED (Type) / ESTIMATED (Packaging) | 21.996 | 24 |
+| 78 | `VIK_16_Avionics_OBC` | Vikram Avionics (OBC, LIRAP, TECE, RF) | `06_Vikram_Power_Avionics` | `study` | CONFIRMED (Systems) / ESTIMATED (Packaging) | 25.671 | 1160 |
+| 79 | `VIK_17_LiIon_Batteries` | Vikram Li-ion Battery Modules (×2) | `06_Vikram_Power_Avionics` | `study` | CONFIRMED (Type) / ESTIMATED (Packaging) | 20.738 | 816 |
 | 80 | `VIK_18_Reaction_Wheels` | Vikram 4× Pyramidal Reaction Wheels | `06_Vikram_Power_Avionics` | `study` | CONFIRMED (CAD label) / ESTIMATED (Dims) | 10.553 | 2000 |
 | 81 | `VIK_19_RW_Stators` | Reaction Wheel Copper Stators (4×) | `06_Vikram_Power_Avionics` | `engineering` | ESTIMATED | 1.481 | 4032 |
 | 82 | `VIK_20a_Harness_Power_Red` | Vikram Red Power Bus Harness | `06_Vikram_Power_Avionics` | `engineering` | ESTIMATED | 0.29 | 6560 |
@@ -217,9 +217,9 @@
 | 117 | `SENS_01_Tripod_Mast` | Top Tripod Mast & Elevated RF Platform | `08_Vikram_Sensors_Payloads` | `general` | CONFIRMED (Visual) / ESTIMATED (Dims) | 2.24 | 880 |
 | 118 | `SENS_02_Omni_Antennas_3x` | 3× White Cylindrical S-Band/TTC Radomes | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (Visual lm_clean_01) / ESTIMATED (Dims) | 0.95 | 1284 |
 | 119 | `SENS_03_MGA_Dishes_3x` | X/S-Band Medium-Gain Dish Antennas (×3) | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (Visual) / ESTIMATED (Dims) | 1.324 | 24834 |
-| 120 | `SENS_04_LDV` | Laser Doppler Velocimeter (LDV) | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (New Ch-3 sensor, ISRO) / ESTIMATED (Dims) | 14.485 | 28 |
+| 120 | `SENS_04_LDV` | Laser Doppler Velocimeter (LDV) | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (New Ch-3 sensor, ISRO) / ESTIMATED (Dims) | 4.316 | 1732 |
 | 121 | `SENS_05_LASA` | Laser Altimeter (LASA) | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (ISRO) / ESTIMATED (Dims) | 6.435 | 284 |
-| 122 | `SENS_06_KaRA` | Ka-Band Radar Altimeter (KaRA) | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (ISRO) / ESTIMATED (Dims) | 18.713 | 28 |
+| 122 | `SENS_06_KaRA` | Ka-Band Radar Altimeter (KaRA) | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (ISRO) / ESTIMATED (Dims) | 5.543 | 1342 |
 | 123 | `SENS_07_LHDAC_Cameras` | LHDAC Hazard Avoidance & LI Cameras | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (ISRO) / ESTIMATED (Dims) | 4.641 | 1036 |
 | 124 | `SENS_08_LHVC_Star_Sensors` | LHVC Mast, LPDC & Dual Star Sensors | `08_Vikram_Sensors_Payloads` | `study` | CONFIRMED (ISRO) / ESTIMATED (Dims) | 9.759 | 3476 |
 | 125 | `PAY_01_RAMBHA_LP` | RAMBHA-LP Langmuir Probe & 1 m Boom | `08_Vikram_Sensors_Payloads` | `general` | CONFIRMED (Ø50 mm, 1 m boom, SPL/ISRO) | 1.135 | 8150 |
@@ -230,7 +230,7 @@
 | 130 | `RAMP_01_Seg1_Inner` | Rover Ramp Segment 1 (Cutout Bridge Deck) | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (Visual rover_views.jpg) / ESTIMATED (mm) | 16.834 | 100 |
 | 131 | `RAMP_02_Seg2_Outer_Door` | Rover Ramp Segment 2 (Outer India/ISRO Door) | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (Visual lm_clean_01.jpg) / ESTIMATED (mm) | 25.438 | 80 |
 | 132 | `PRAG_01_Chassis_Payloads` | Pragyan Rover Chassis, NavCams, APXS & LIBS | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (917×750×397 mm, 26 kg, ISRO) | 90.393 | 566 |
-| 133 | `PRAG_02_Solar_Panel_50W` | Pragyan 50 W Deployable Solar Panel | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (50 W, ISRO) | 5.909 | 12 |
+| 133 | `PRAG_02_Solar_Panel_50W` | Pragyan 50 W Deployable Solar Panel | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (50 W, ISRO) | 5.18 | 140 |
 | 134 | `PRAG_03_Rocker_Bogie` | Pragyan Rocker-Bogie Suspension Linkage | `09_Ramp_Pragyan_Rover` | `study` | CONFIRMED (Type, ISRO) / ESTIMATED (Dims) | 0.966 | 33452 |
 | 135 | `PRAG_04_Wheels_6x` | Pragyan 6× Spoked Gold Titanium Wheels | `09_Ramp_Pragyan_Rover` | `general` | CONFIRMED (6 wheels, ISRO) / ESTIMATED (Ø180 mm) | 3.542 | 12504 |
 

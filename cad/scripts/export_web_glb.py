@@ -108,6 +108,166 @@ def smart_crease_normals(v: np.ndarray, f: np.ndarray, crease_deg: float = 38.0)
     return np.vstack(out_v_parts), np.vstack(out_n_parts), new_idx.reshape(-1, 3)
 
 
+def compute_deep_explode(pd: dict) -> list[float]:
+    """
+    True museum-grade multi-tier radial + vertical explosion (Y-up meters at 100% Study).
+    Zero frozen 0.00 m parts; every wall, tank, engine head, leg stage, harness & bolt
+    separates cleanly into concentric rings while camera zoom & part scales stay fixed!
+    """
+    pid = pd["id"]
+    grp = pd["group"]
+    bb = pd["bbox_mm"]
+    cx = 0.5 * (bb[0] + bb[3]) * 0.001
+    cy = 0.5 * (bb[2] + bb[5]) * 0.001   # Y-up
+    cz = -0.5 * (bb[1] + bb[4]) * 0.001  # -FC_Y -> +Z
+
+    # Explicit hero / concentric tier overrides (guaranteed zero overlap!)
+    exact = {
+        # 01 LVA Adapter — drops cleanly below PM
+        "LVA_01_Lower_White_Ring":     [0.0, -2.55, 0.0],
+        "LVA_05_Lower_Bolts_24x":      [0.0, -2.95, 0.0],
+        "LVA_02_Copper_Barrel":        [0.0, -1.95, 0.0],
+        "LVA_03_Stiffening_Ribs_18x":  [0.0, -1.95, 0.0],
+        "LVA_07_Umbilical_Harness":    [1.35, -1.85, 0.95],
+        "LVA_04_Upper_Clampband_Ring": [0.0, -1.35, 0.0],
+        "LVA_06_Upper_Bolts_24x":      [0.0, -1.10, 0.0],
+
+        # 02 Propulsion Module — core splits vertically, internals wide, walls far out!
+        "PM_01_Bottom_Deck":           [0.0, -0.95, 0.0],
+        "PM_02_Top_Deck":              [0.0,  0.35, 0.0],
+        "PM_03_Corner_Longerons":      [0.0, -0.35, 0.0],
+        "PM_04_Central_Thrust_Cylinder":[0.0, -0.15, 0.0],
+        "PM_05_Tank_780L_MMH":         [-1.55, -0.25, 0.0],
+        "PM_06_Tank_780L_MON3":        [ 1.55, -0.25, 0.0],
+        "PM_23_Tank_Saddle_Mounts":    [0.0, -0.62, 0.0],
+        "PM_07_Aux_COPV_Lower":        [-2.35, -0.45, 0.95],
+        "PM_08_Aux_COPV_Upper":        [-2.35, -0.05, 0.95],
+        "PM_24_Aux_COPV_Brackets":     [-2.05, -0.25, 0.85],
+        "PM_25_MLI_Wall_PY":           [0.0, -0.25, -2.55],
+        "PM_26_MLI_Wall_NY":           [0.0, -0.25,  2.55],
+        "PM_27_MLI_Wall_PX":           [ 2.55, -0.25, 0.0],
+        "PM_28_MLI_Wall_NX":           [-2.65, -0.25, 0.0],
+        "PM_29_Solar_Wing_758W":       [-3.65, -0.05, 0.0],
+        "PM_30_Solar_Hinges_Frame":    [-3.05, -0.10, 0.0],
+        "PM_09_Engine_440N_LAM":       [0.0, -2.25, 0.0],
+        "PM_10_LAM_Heatshield":        [0.0, -1.65, 0.0],
+        "PM_11_Thruster_Pods_4x":      [0.0, -1.25, 0.0],
+        "PM_12_Thrusters_22N_8x":      [0.0, -1.70, 0.0],
+        "PM_13_Thrusters_22N_Heads":   [0.0, -1.48, 0.0],
+        "PM_14_Propellant_Piping":     [0.0, -0.82, 0.0],
+        "PM_15_SHAPE_Electronics":     [-0.95, -0.05,  3.15],
+        "PM_16_SHAPE_Optics":          [-0.45, -0.05,  3.35],
+        "PM_17_SHAPE_Lens":            [-0.45, -0.05,  3.70],
+        "PM_18_TTC_Antennas":          [0.0,  0.15,  2.95],
+        "PM_19_Star_Sensor":           [2.95, -0.35,  1.25],
+        "PM_20_Avionics_Rack":         [0.0, -0.25, -1.45],
+        "PM_20b_LiIon_Battery":        [0.0, -0.25,  1.45],
+        "PM_21_OSR_Radiator":          [0.0, -0.15, -3.15],
+        "PM_22a_Power_Harness_Red":    [-0.55, -0.40,  1.95],
+        "PM_22b_Data_Harness_Blue":    [0.55,  0.05, -2.05],
+        "PM_22c_Pyro_Harness_Orange":  [-1.65, -0.55,  1.85],
+
+        # 03 IMAC Interstage — crisp vertical spacing between PM & Vikram
+        "IMAC_04_Lower_Bolts_24x":       [0.0, 0.58, 0.0],
+        "IMAC_01_Lower_Cylinder":        [0.0, 0.85, 0.0],
+        "IMAC_03_Clampband":             [0.0, 1.15, 0.0],
+        "IMAC_02_Upper_Cone":            [0.0, 1.42, 0.0],
+        "IMAC_05_Vikram_White_Sep_Ring": [0.0, 1.78, 0.0],
+        "IMAC_06_Sep_Bolts_24x":         [0.0, 2.02, 0.0],
+
+        # 04 Vikram Structure & Gold MLI
+        "VIK_01_Bottom_Deck":          [0.0, 2.18, 0.0],
+        "VIK_03_Longerons":            [0.0, 2.75, 0.0],
+        "VIK_04_Rover_Bay":            [0.0, 2.65, 1.15],
+        "VIK_MLI_Wall_PX":             [ 2.55, 2.75, 0.0],
+        "VIK_MLI_Wall_PY":             [0.0, 2.75, -2.55],
+        "VIK_MLI_Wall_NX":             [-2.55, 2.75, 0.0],
+        "VIK_MLI_Cheek_NY_Left":       [-1.55, 2.70, 2.05],
+        "VIK_MLI_Cheek_NY_Right":      [ 1.55, 2.70, 2.05],
+        "VIK_MLI_Bay_Header":          [0.0, 3.25, 2.25],
+        "VIK_MLI_Chamfers_4x":         [0.0, 2.45, 0.0],
+        "VIK_02_Top_Deck":             [0.0, 3.55, 0.0],
+        "VIK_MLI_Central_Dome":        [0.0, 4.45, 0.0],
+
+        # 05 Vikram Propulsion — NO frozen heads!
+        "VIK_05_Tank_470L_MMH":        [0.0, 3.95, 0.0],
+        "VIK_06_Tank_470L_MON3":       [0.0, 2.85, -1.65],
+        "VIK_07_COPV_Helium_2x":       [0.0, 3.05, 0.85],
+        "VIK_08_Engine_800N_PX":       [ 1.35, 1.25, 0.0],
+        "VIK_08_Engine_800N_PX_Head":  [ 1.35, 1.65, 0.0],
+        "VIK_09_Engine_800N_NX":       [-1.35, 1.25, 0.0],
+        "VIK_09_Engine_800N_NX_Head":  [-1.35, 1.65, 0.0],
+        "VIK_10_Engine_800N_PY":       [0.0, 1.25, -1.35],
+        "VIK_10_Engine_800N_PY_Head":  [0.0, 1.65, -1.35],
+        "VIK_11_Engine_800N_NY":       [0.0, 1.25,  1.35],
+        "VIK_11_Engine_800N_NY_Head":  [0.0, 1.65,  1.35],
+        "VIK_12_Thrusters_58N_8x":     [0.0, 1.55, 0.0],
+        "VIK_13_Thrusters_58N_Heads":  [0.0, 1.82, 0.0],
+        "VIK_14_Feed_Manifold":        [0.0, 2.40, 0.0],
+        "VIK_15_TFCV_Block":           [0.0, 2.45, -0.78],
+
+        # 06 Vikram Power & Avionics — wide clear separation!
+        "VIK_SP_PX":                   [ 3.45, 2.75, 0.0],
+        "VIK_SP_NX":                   [-3.45, 2.75, 0.0],
+        "VIK_SP_PY_Stepped":           [0.0, 2.75, -3.45],
+        "VIK_SP_Standoffs":            [0.0, 2.75, 0.0],
+        "VIK_16_Avionics_OBC":         [0.0, 2.75, -0.35],
+        "VIK_17_LiIon_Batteries":      [0.0, 2.55,  0.65],
+        "VIK_18_Reaction_Wheels":      [0.0, 3.30, 0.0],
+        "VIK_19_RW_Stators":           [0.0, 3.46, 0.0],
+        "VIK_20a_Harness_Power_Red":   [-0.95, 2.85, 0.25],
+        "VIK_20b_Harness_Data_Blue":   [ 0.95, 2.85, 0.25],
+        "VIK_20c_Harness_Sensor_Yellow":[0.0, 2.90, -0.95],
+
+        # 08 Sensors & Payloads
+        "SENS_01_Tripod_Mast":         [ 0.45, 4.75,  0.85],
+        "SENS_02_Omni_Antennas_3x":    [ 0.45, 5.25,  0.85],
+        "SENS_03_MGA_Dishes_3x":       [-0.55, 4.25, -0.55],
+        "SENS_04_LDV":                 [-2.85, 3.05, -2.85],
+        "SENS_05_LASA":                [-2.65, 2.15, -2.65],
+        "SENS_06_KaRA":                [ 2.85, 3.05, -2.85],
+        "SENS_07_LHDAC_Cameras":       [ 0.0,  2.85,  2.85],
+        "SENS_08_LHVC_Star_Sensors":   [ 1.35, 3.95, -0.65],
+        "PAY_01_RAMBHA_LP":            [-3.15, 3.65,  0.85],
+        "PAY_02_ChaSTE":               [ 0.0,  2.45, -3.95],
+        "PAY_03_ILSA":                 [ 0.0,  2.85,  3.15],
+        "PAY_04_NASA_LRA":             [ 1.85, 4.15,  1.85],
+        "PAY_04b_LRA_Prisms_8x":       [ 1.85, 4.55,  1.85],
+
+        # 09 Ramp & Pragyan Rover — stepped forward along +Z
+        "RAMP_01_Seg1_Inner":          [0.0, 1.95, 2.15],
+        "RAMP_02_Seg2_Outer_Door":     [0.0, 2.55, 3.25],
+        "PRAG_04_Wheels_6x":           [0.0, 1.85, 3.65],
+        "PRAG_03_Rocker_Bogie":        [0.0, 2.25, 3.65],
+        "PRAG_01_Chassis_Payloads":    [0.0, 2.75, 3.65],
+        "PRAG_02_Solar_Panel_50W":     [0.0, 3.40, 3.65],
+    }
+    if pid in exact:
+        return exact[pid]
+
+    # Cascaded diagonal explosion for ALL 4 Landing Legs & Footpads!
+    if grp == "07_Vikram_Landing_Gear":
+        sx = -1.0 if cx < 0 else 1.0
+        sz = -1.0 if cz < 0 else 1.0
+        tier = {
+            "04_VBraces":       (1.35, 1.55),
+            "05_Clevis":        (1.65, 1.85),
+            "01_Upper_Strut":   (1.95, 1.95),
+            "02_Damper":        (2.35, 1.72),
+            "03_Coil_Spring":   (2.68, 1.58),
+            "02b_Chrome_Piston":(2.98, 1.44),
+            "02_Spider_Cap":    (3.32, 1.28),
+            "01_Drum":          (3.62, 1.02),
+        }
+        for k, (r, dy) in tier.items():
+            if k in pid:
+                return [round(sx * r, 3), round(dy, 3), round(sz * r, 3)]
+        return [round(sx * 2.2, 3), 1.6, round(sz * 2.2, 3)]
+
+    ex, ey, ez = pd["explode"]
+    return [round(ex * 0.0022, 4), round(ez * 0.0022, 4), round(-ey * 0.0022, 4)]
+
+
 def compute_uvs(v: np.ndarray, n: np.ndarray, tex_role: str, pid: str) -> np.ndarray:
     uv = np.zeros((len(v), 2), dtype=np.float32)
     if tex_role == "ramp_door":
@@ -320,7 +480,7 @@ def main():
             "volume_litres": pd["volume_litres"], "triangles": int(len(fs)),
             "archival_triangles": int(pd.get("triangles", len(fs))),
             "stl_file": f"cad/stl/{pd['id']}.stl",
-            "explode_yup": [round(pd["explode"][0] * S, 4), round(pd["explode"][2] * S, 4), round(-pd["explode"][1] * S, 4)],
+            "explode_yup": compute_deep_explode(pd),
             "center_yup": [round(0.5 * (bb[0] + bb[3]) * S, 4), round(0.5 * (bb[2] + bb[5]) * S, 4), round(-0.5 * (bb[1] + bb[4]) * S, 4)],
             "bbox_yup": [round(bb[0] * S, 4), round(bb[2] * S, 4), round(-bb[4] * S, 4), round(bb[3] * S, 4), round(bb[5] * S, 4), round(-bb[1] * S, 4)],
         })
