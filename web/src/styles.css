@@ -270,7 +270,30 @@ button.sm.primary:hover, button.primary:hover { filter: brightness(1.08); }
 }
 .sim-status.win { background: rgba(16, 185, 129, 0.22); border-color: var(--confirmed); color: #a7f3d0; }
 .sim-status.crash { background: rgba(239, 68, 68, 0.22); border-color: var(--danger); color: #fecaca; }
-.sim-controls label { font-size: 11.5px; display: block; margin-bottom: 3px; }
+button {
+  user-select: none; -webkit-user-select: none; -moz-user-select: none;
+  -webkit-touch-callout: none; -webkit-user-drag: none;
+  touch-action: manipulation;
+}
+.sim-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 40px; padding: 6px 4px;
+  touch-action: none !important;
+  user-select: none !important; -webkit-user-select: none !important;
+  -moz-user-select: none !important; -webkit-touch-callout: none !important;
+  -webkit-user-drag: none !important;
+}
+.sim-btn.pressed {
+  transform: scale(0.95); filter: brightness(1.22);
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.75) inset;
+}
+.btn-img {
+  display: block; height: 22px; width: auto; max-width: 100%;
+  pointer-events: none; user-select: none; -webkit-user-select: none;
+  -webkit-touch-callout: none; -webkit-user-drag: none;
+}
+
+.sim-controls label { font-size: 11.5px; display: block; margin-bottom: 3px; user-select: none; -webkit-user-select: none; }
 .sim-controls input[type="range"] { width: 100%; margin-bottom: 7px; accent-color: var(--accent); }
 .sim-note {
   margin-top: 8px; font-size: 10.5px; line-height: 1.4; color: #94a3b8;

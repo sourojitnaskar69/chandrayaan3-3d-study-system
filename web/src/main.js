@@ -1212,6 +1212,81 @@ if ($('animScrub')) {
   });
 }
 
+// Render game button text + icon into a crisp non-copyable PNG <img> (zero selectable text on mobile/tablet!)
+const _btnImgCache = new Map();
+function setImageButtonLabel(btn, text, color, icon) {
+  if (!btn) return;
+  btn.setAttribute('aria-label', text);
+  btn.setAttribute('title', text);
+  const key = `${text}|${color}|${icon}`;
+  let dataUrl = _btnImgCache.get(key);
+  if (!dataUrl) {
+    const dpr = 2;
+    const font = `700 ${13 * dpr}px "Segoe UI", system-ui, "Noto Sans Devanagari", "Noto Sans Bengali", sans-serif`;
+    const measure = document.createElement('canvas').getContext('2d');
+    measure.font = font;
+    const tw = Math.ceil(measure.measureText(text).width);
+    const iw = icon ? 18 * dpr : 0;
+    const padX = 6 * dpr;
+    const gap = icon ? 5 * dpr : 0;
+    const w = Math.max(40, tw + iw + gap + padX * 2);
+    const h = 24 * dpr;
+    const cv = document.createElement('canvas');
+    cv.width = w; cv.height = h;
+    const ctx = cv.getContext('2d');
+    ctx.font = font;
+    ctx.textBaseline = 'middle';
+    ctx.fillStyle = color;
+    const cy = h / 2 + 0.5;
+    let tx = padX;
+    if (icon === 'left') {
+      ctx.beginPath();
+      ctx.moveTo(padX, cy); ctx.lineTo(padX + 12 * dpr, cy - 6 * dpr); ctx.lineTo(padX + 12 * dpr, cy + 6 * dpr);
+      ctx.closePath(); ctx.fill();
+      tx = padX + iw + gap;
+    } else if (icon === 'flame') {
+      const fx = padX + 8 * dpr;
+      ctx.fillStyle = '#fb923c';
+      ctx.beginPath();
+      ctx.moveTo(fx, cy - 8 * dpr);
+      ctx.bezierCurveTo(fx + 7 * dpr, cy - 2 * dpr, fx + 7 * dpr, cy + 7 * dpr, fx, cy + 8 * dpr);
+      ctx.bezierCurveTo(fx - 7 * dpr, cy + 7 * dpr, fx - 7 * dpr, cy - 2 * dpr, fx, cy - 8 * dpr);
+      ctx.fill();
+      ctx.fillStyle = '#fef08a';
+      ctx.beginPath();
+      ctx.moveTo(fx, cy - 2 * dpr);
+      ctx.bezierCurveTo(fx + 3.5 * dpr, cy + 1 * dpr, fx + 3.5 * dpr, cy + 6 * dpr, fx, cy + 7 * dpr);
+      ctx.bezierCurveTo(fx - 3.5 * dpr, cy + 6 * dpr, fx - 3.5 * dpr, cy + 1 * dpr, fx, cy - 2 * dpr);
+      ctx.fill();
+      ctx.fillStyle = color;
+      tx = padX + iw + gap;
+    } else if (icon === 'reset') {
+      const rx = padX + 8 * dpr;
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 2.2 * dpr;
+      ctx.beginPath(); ctx.arc(rx, cy, 6 * dpr, -Math.PI * 0.25, Math.PI * 1.45); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(rx + 2 * dpr, cy - 8 * dpr); ctx.lineTo(rx + 6 * dpr, cy - 3 * dpr); ctx.lineTo(rx + 0.5 * dpr, cy - 2 * dpr); ctx.closePath(); ctx.fill();
+      tx = padX + iw + gap;
+    }
+    ctx.fillText(text, tx, cy);
+    if (icon === 'right') {
+      const rx = tx + tw + gap;
+      ctx.beginPath();
+      ctx.moveTo(rx + 12 * dpr, cy); ctx.lineTo(rx, cy - 6 * dpr); ctx.lineTo(rx, cy + 6 * dpr);
+      ctx.closePath(); ctx.fill();
+    }
+    dataUrl = cv.toDataURL('image/png');
+    _btnImgCache.set(key, dataUrl);
+  }
+  const img = document.createElement('img');
+  img.src = dataUrl;
+  img.alt = '';
+  img.className = 'btn-img';
+  img.draggable = false;
+  img.setAttribute('aria-hidden', 'true');
+  btn.replaceChildren(img);
+}
+
 // Language Switch (EN / हिन्दी / বাংলা)
 document.querySelectorAll('#langSwitch button').forEach((b) => {
   b.addEventListener('click', () => {
@@ -1261,10 +1336,10 @@ function updateLanguage() {
   $('animCaption').textContent = S.animCaptions[state.animClip];
   $('simTitle').textContent = S.simTitle;
   $('simSimplified').innerHTML = `<b>${S.simNotice.split(':')[0]}:</b> ${S.simNotice.split(':').slice(1).join(':')}`;
-  $('btnSimStart').textContent = S.simStart;
-  $('btnTiltL').textContent = `◄ ${S.simTiltL}`;
-  $('btnTiltR').textContent = `${S.simTiltR} ►`;
-  $('btnBurn').textContent = `🔥 ${S.simBurn}`;
+  setImageButtonLabel($('btnSimStart'), S.simStart, '#0b0f18', 'reset');
+  setImageButtonLabel($('btnTiltL'), S.simTiltL, '#e9eef8', 'left');
+  setImageButtonLabel($('btnTiltR'), S.simTiltR, '#e9eef8', 'right');
+  setImageButtonLabel($('btnBurn'), S.simBurn, '#e0f2fe', 'flame');
   $('chatInput').placeholder = S.chatPlaceholder;
   $('btnChatSend').textContent = S.chatSend;
   const ttabs = document.querySelectorAll('.tutor-tabs button');

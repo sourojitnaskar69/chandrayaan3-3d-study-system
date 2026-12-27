@@ -62,18 +62,53 @@ export class MoonLandingSim {
   }
 
   _bindEvents() {
+    const clearSel = () => {
+      try { window.getSelection?.()?.removeAllRanges?.(); } catch {}
+    };
+    const guardStatic = (el) => {
+      if (!el) return;
+      el.addEventListener('contextmenu', (e) => { e.preventDefault(); return false; });
+      el.addEventListener('selectstart', (e) => { e.preventDefault(); return false; });
+      el.addEventListener('dragstart', (e) => { e.preventDefault(); return false; });
+    };
     const hold = (el, key) => {
-      const on = (e) => { e.preventDefault(); this.keys[key] = true; };
-      const off = (e) => { e.preventDefault(); this.keys[key] = false; };
+      if (!el) return;
+      guardStatic(el);
+      const activeIds = new Set();
+      const sync = () => {
+        const down = activeIds.size > 0;
+        this.keys[key] = down;
+        el.classList.toggle('pressed', down);
+      };
+      const on = (e) => {
+        e.preventDefault();
+        clearSel();
+        if (e.pointerId !== undefined) {
+          activeIds.add(e.pointerId);
+          try { el.setPointerCapture(e.pointerId); } catch {}
+        } else {
+          activeIds.add(-1);
+        }
+        sync();
+      };
+      const off = (e) => {
+        if (e.pointerId !== undefined) activeIds.delete(e.pointerId);
+        else activeIds.clear();
+        sync();
+      };
       el.addEventListener('pointerdown', on);
-      window.addEventListener('pointerup', off);
-      el.addEventListener('pointerleave', off);
+      el.addEventListener('pointerup', off);
       el.addEventListener('pointercancel', off);
+      el.addEventListener('lostpointercapture', off);
+      el.addEventListener('touchstart', (e) => { e.preventDefault(); clearSel(); }, { passive: false });
+      el.addEventListener('touchmove', (e) => { e.preventDefault(); }, { passive: false });
     };
     hold(this.els.btnBurn, 'burn');
     hold(this.els.btnTiltL, 'left');
     hold(this.els.btnTiltR, 'right');
 
+    guardStatic(this.els.btnStart);
+    this.els.btnStart.addEventListener('touchstart', clearSel, { passive: true });
     this.els.throttle.addEventListener('input', () => {
       this.els.thrLbl.textContent = `${this.els.throttle.value}%`;
     });

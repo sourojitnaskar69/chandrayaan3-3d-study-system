@@ -127,12 +127,12 @@
             <label>Throttle (4× 360–800 N): <span id="simThrLbl">60%</span></label>
             <input type="range" id="simThrottle" min="0" max="100" value="60" />
             <div class="row-actions">
-              <button id="btnTiltL" class="sm">◄ Tilt Left</button>
-              <button id="btnBurn" class="sm active">🔥 Burn</button>
-              <button id="btnTiltR" class="sm">Tilt Right ►</button>
+              <button id="btnTiltL" type="button" class="sm sim-btn" draggable="false" aria-label="Tilt Left">◄ Tilt Left</button>
+              <button id="btnBurn" type="button" class="sm sim-btn active" draggable="false" aria-label="Burn">🔥 Burn</button>
+              <button id="btnTiltR" type="button" class="sm sim-btn" draggable="false" aria-label="Tilt Right">Tilt Right ►</button>
             </div>
             <div class="row-actions" style="margin-top:6px;">
-              <button id="btnSimStart" class="sm primary">Start / Reset</button>
+              <button id="btnSimStart" type="button" class="sm sim-btn primary" draggable="false" aria-label="Start / Reset">Start / Reset</button>
             </div>
           </div>
           <p class="sim-note" id="simSimplified">
