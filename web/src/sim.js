@@ -54,8 +54,11 @@ export class MoonLandingSim {
 
   setActive(flag) {
     this.active = flag;
-    if (!flag) this.running = false;
-    else {
+    if (!flag) {
+      this.running = false;
+      this.keys = { burn: false, left: false, right: false };
+      [this.els.btnBurn, this.els.btnTiltL, this.els.btnTiltR].forEach((el) => el?.classList?.remove?.('pressed'));
+    } else {
       this.draw();
       this._emit3D();
     }
@@ -112,12 +115,17 @@ export class MoonLandingSim {
     this.els.throttle.addEventListener('input', () => {
       this.els.thrLbl.textContent = `${this.els.throttle.value}%`;
     });
+    this.els.throttle.addEventListener('pointerup', () => this.els.throttle.blur?.());
+    this.els.throttle.addEventListener('change', () => this.els.throttle.blur?.());
     this.els.btnStart.addEventListener('click', () => this.start());
 
     window.addEventListener('keydown', (e) => {
       if (!this.active) return;
+      const ae = document.activeElement;
+      const isTextEntry = ae && (ae.tagName === 'TEXTAREA' || (ae.tagName === 'INPUT' && !['range', 'button', 'checkbox', 'radio'].includes((ae.type || '').toLowerCase())));
+      if (isTextEntry) return;
       if (['ArrowUp', 'ArrowLeft', 'ArrowRight', ' ', 'Space'].includes(e.key)) {
-        if (document.activeElement?.tagName !== 'INPUT') e.preventDefault();
+        e.preventDefault();
       }
       if (e.key === 'w' || e.key === 'W' || e.key === 'ArrowUp' || e.key === ' ') this.keys.burn = true;
       if (e.key === 'a' || e.key === 'A' || e.key === 'ArrowLeft') this.keys.left = true;
@@ -131,7 +139,8 @@ export class MoonLandingSim {
   }
 
   _computeThrust() {
-    const pct = Number(this.els.throttle.value);
+    const raw = Number(this.els.throttle.value);
+    const pct = Number.isFinite(raw) ? Math.max(0, Math.min(100, raw)) : 0;
     if (!this.keys.burn || this.fuel <= 0 || pct <= 0) {
       return { F: 0, eng: 0 };
     }
@@ -147,7 +156,7 @@ export class MoonLandingSim {
 
   step(dt) {
     if (!this.active) return;
-    const h = Math.min(dt, 0.05);
+    const h = Math.max(0, Math.min(Number.isFinite(dt) ? dt : 0, 0.05));
     if (this.running && this.outcome === 'flying') {
       // RCS Tilt (deg/s)
       if (this.keys.left) this.tilt = Math.max(-35, this.tilt - 38 * h);
@@ -170,6 +179,10 @@ export class MoonLandingSim {
       if (F > 0) {
         const mdot = F / (this.ISP * this.G0);
         this.fuel = Math.max(0, this.fuel - mdot * h);
+        if (this.fuel === 0) {
+          this.thrust = 0;
+          this.activeEngines = 0;
+        }
       }
 
       if (this.trail.length === 0 || Math.hypot(this.x - this.trail[this.trail.length - 1][0], this.y - this.trail[this.trail.length - 1][1]) > 2.2) {
@@ -182,7 +195,7 @@ export class MoonLandingSim {
         this.running = false;
         const speed = Math.hypot(this.vx, this.vy);
         const onPad = Math.abs(this.x - this.PAD_X) <= this.PAD_HALF;
-        const soft = Math.abs(this.vy) < 3.0 && Math.abs(this.vx) < 1.8 && Math.abs(this.tilt) < 10.5;
+        const soft = Math.abs(this.vy) < 3.0 && Math.abs(this.vx) < 1.5 && Math.abs(this.tilt) < 10.5;
         this.outcome = (soft && onPad) ? 'win' : (soft ? 'win_offpad' : 'crash');
         this._lastSpeed = speed;
         this.thrust = 0;
@@ -246,7 +259,7 @@ export class MoonLandingSim {
       ctx.fillRect((i * 73) % W, (i * 41) % (H - 34), (i % 3 === 0) ? 2 : 1, (i % 3 === 0) ? 2 : 1);
     }
 
-    // World -> canvas mapping (X: -85..85 m, Y: 0..135 m)
+    // World -> canvas mapping (X: -75..75 m, Y: 0..135 m)
     const groundY = H - 22;
     const toX = (wx) => W / 2 + wx * (W / 150);
     const toY = (wy) => groundY - wy * ((groundY - 14) / 135);

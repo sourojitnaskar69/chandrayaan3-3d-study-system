@@ -8,6 +8,10 @@ import { UI_STRINGS } from './i18n.js';
 import { getPartKnowledge, offlineTutorReply, QUIZ_BANK } from './data/knowledge.js';
 import { MoonLandingSim } from './sim.js';
 
+const DEFAULT_WORKER_ORIGIN = 'https://ch3-tutor-proxy.sourojit-ch3.workers.dev';
+const SESSION_KEY = 'ch3_auth_token_v1';
+const SESSION_EXP_KEY = 'ch3_auth_exp_v1';
+
 // ── State ─────────────────────────────────────────────────────────────────────
 const state = {
   lang: 'en',
@@ -29,7 +33,8 @@ const state = {
   quizIdx: 0,
   quizScore: 0,
   quizAnswered: false,
-  proxyUrl: localStorage.getItem('ch3_proxy_url') || '',
+  proxyUrl: localStorage.getItem('ch3_proxy_url') || `${DEFAULT_WORKER_ORIGIN}/api/tutor`,
+  authToken: sessionStorage.getItem(SESSION_KEY) || '',
 };
 
 const COMP_RANK = { general: 1, study: 2, engineering: 3 };
@@ -40,7 +45,7 @@ const GROUND_Y = 2.07; // Confirmed CAD ground plane Y in meters (Y-up)
 const RAMP_L1 = 0.900;                                         // RAMP_01_Seg1_Inner length (m)
 const RAMP_L2 = 1.100;                                         // RAMP_02_Seg2_Outer_Door length (m)
 const RAMP_H1 = new THREE.Vector3(0, 2.940, 0.840);            // Bay lip pin (hinge 1)
-const RAMP_SLOPE_RAD = Math.asin((RAMP_H1.y - GROUND_Y) / (RAMP_L1 + RAMP_L2)); // Exact 25.785° -> outer tip kisses Y=2.070!
+const RAMP_SLOPE_RAD = Math.asin((RAMP_H1.y - (GROUND_Y + 0.018 * 0.905)) / (RAMP_L1 + RAMP_L2)); // Exact 25.268° -> bottom outer tip kisses Y=2.070 with 0.00 mm penetration!
 
 let manifest = null;
 const partById = new Map();
@@ -827,6 +832,13 @@ canvas.addEventListener('pointerup', (e) => {
     selectPart(hit.object.userData.partId, true);
   }
 });
+canvas.addEventListener('pointercancel', () => {
+  if (draggingPartId) {
+    draggingPartId = null;
+    controls.enabled = true;
+    buildPartsTree();
+  }
+});
 
 // ── 2-Point Caliper Measurement (Drawing Mode) ────────────────────────────────
 function clearCaliper() {
@@ -868,6 +880,10 @@ function resetAnimPose() {
   rootGroup.position.set(0, 0, 0);
   rootGroup.rotation.set(0, 0, 0);
   plumeGroup.visible = false;
+  plumeGroup.children.forEach((c) => {
+    c.visible = true;
+    c.scale.set(1, 1, 1);
+  });
   dustRing.visible = false;
 }
 
@@ -930,7 +946,7 @@ function updateMissionAnimation(dt, forceTime = false) {
     plumeGroup.rotation.copy(rootGroup.rotation);
     const flick = 0.86 + Math.sin(state.animTime * 48) * 0.14;
     const throttle = (1 - 0.42 * frac) * flick;
-    plumeGroup.children.forEach((c) => { c.scale.set(1, throttle, 1); });
+    plumeGroup.children.forEach((c) => { c.visible = true; c.scale.set(1, throttle, 1); });
     // Soft expanding lunar dust ring right after touchdown
     if (cyc >= 6.4 && cyc < 9.0) {
       const df = (cyc - 6.4) / 2.6;
@@ -955,7 +971,8 @@ function updateMissionAnimation(dt, forceTime = false) {
     const pRoll2 = smoothstep(7.2, 9.8, cyc);   // Down collinear ramp (0 -> 2.000m)
     const pRoll3 = smoothstep(9.8, 11.4, cyc);  // Across lunar regolith past ramp tip
     const pPanel = smoothstep(10.6, 12.8, cyc); // 50 W solar panel lift
-    const pIlsa  = smoothstep(0.6, 3.8, cyc);   // ILSA lowers clear beside ramp (+X offset)
+    const pIlsaLat  = smoothstep(0.15, 1.35, cyc); // Slide clear sideways (+X) & outward (+Z) BEFORE door swings
+    const pIlsaDrop = smoothstep(1.35, 3.9, cyc);  // Lower vertically clear beside ramp onto GROUND_Y=2.070
     const pPay   = smoothstep(5.8, 9.6, cyc);   // ChaSTE & RAMBHA-LP deploy
 
     applyVisibilityAndTransforms();
@@ -972,34 +989,35 @@ function updateMissionAnimation(dt, forceTime = false) {
       rotateMeshAroundPivot(r1, bp, RAMP_H1, new THREE.Vector3(1, 0, 0), tipAng);
     }
 
-    // 2) RAMP_02_Seg2_Outer_Door: inner edge PINNED to RAMP_01's exact live front tip H2(t) — ZERO GAP at every frame!
+    // 2) RAMP_02_Seg2_Outer_Door: zero frame-0 drop, 0.00 mm seam gap from 37–100%, bottom tip kisses Y=2.070!
     const r2 = meshById.get('RAMP_02_Seg2_Outer_Door');
     if (r2) {
       const bp = basePos.get('RAMP_02_Seg2_Outer_Door').clone();
       const H0 = new THREE.Vector3(0, 2.965, 0.882); // RAMP_02 stowed bottom hinge edge
       const ang2 = pOpen * (Math.PI / 2) + tipAng;
       rotateMeshAroundPivot(r2, bp, H0, new THREE.Vector3(1, 0, 0), ang2);
-      // Exact live tip of RAMP_01 (matches H1 at pSlide=0 and H2=(0,2.5485,1.6504) at pSlide=1, pTip=1!)
       const gapClear = (1 - pSlide) * 0.042;
       const h2Y = RAMP_H1.y - (pSlide * RAMP_L1) * sinTip;
       const h2Z = RAMP_H1.z + (pSlide * RAMP_L1) * cosTip + gapClear;
-      // Align RAMP_02 top rolling surface flush to RAMP_01's rolling surface (0.000 mm step!)
-      r2.position.y += (h2Y - H0.y) - 0.006 * pOpen;
-      r2.position.z += (h2Z - H0.z);
+      const yBlend = pOpen;
+      const zBlend = Math.max(pOpen, pSlide, pTip);
+      r2.position.y += (h2Y - H0.y) * yBlend;
+      r2.position.z += (h2Z - H0.z) * zBlend;
     }
 
-    // 3) Pragyan Rover: exact wheel-surface contact through bay -> ramp -> flat lunar regolith!
+    // 3) Pragyan Rover: exact wheel-surface contact through bay -> ramp -> early leveling -> flat regolith!
     const pragIds = ['PRAG_01_Chassis_Payloads', 'PRAG_02_Solar_Panel_50W', 'PRAG_03_Rocker_Bogie', 'PRAG_04_Wheels_6x'];
     const sBay = pRoll1 * 0.475;                   // Wheel center Z: 0.365 -> 0.840 (exact H1 lip)
     const sRamp = pRoll2 * (RAMP_L1 + RAMP_L2);    // Distance down 2.000m collinear ramp
     const sFlat = pRoll3 * 0.90;                   // Distance past ramp tip onto flat Moon dust
     const dz = sBay + sRamp * Math.cos(RAMP_SLOPE_RAD) + sFlat;
-    const dy = -sRamp * Math.sin(RAMP_SLOPE_RAD) - 0.014 * smoothstep(0.0, 0.08, pRoll2);
-    const pitch = pRoll2 > 0
-      ? (pRoll3 > 0
-        ? RAMP_SLOPE_RAD * (1 - smoothstep(0.0, 0.25, pRoll3))
-        : RAMP_SLOPE_RAD * smoothstep(0.0, 0.12, pRoll2))
-      : 0;
+    const baseDy = -sRamp * Math.sin(RAMP_SLOPE_RAD) - 0.014 * smoothstep(0.0, 0.08, pRoll2);
+    const levelFrac = smoothstep(0.78, 1.0, pRoll2) * 0.72 + smoothstep(0.0, 0.16, pRoll3) * 0.28;
+    const pitch = pRoll2 > 0 ? RAMP_SLOPE_RAD * smoothstep(0.0, 0.12, pRoll2) * (1 - levelFrac) : 0;
+    const frontWheelY = (2.954 + baseDy) - 0.365 * Math.sin(pitch);
+    const rearWheelY  = (2.954 + baseDy) + 0.365 * Math.sin(pitch);
+    const minWheelY = Math.min(2.954 + baseDy, frontWheelY, rearWheelY);
+    const dy = baseDy + Math.max(0, GROUND_Y - minWheelY); // Zero underground wheel penetration!
 
     pragIds.forEach((id) => {
       const m = meshById.get(id);
@@ -1024,20 +1042,20 @@ function updateMissionAnimation(dt, forceTime = false) {
       }
     });
 
-    // 4) ILSA lowers cleanly BESIDE the ramp (+X=0.62 m clear of ramp doors!) onto exact GROUND_Y=2.070
+    // 4) ILSA clears sideways (+X=0.62 m, +Z=0.18 m) BEFORE lowering onto exact GROUND_Y=2.070 (no ramp clip!)
     const ilsa = meshById.get('PAY_03_ILSA');
     if (ilsa) {
-      ilsa.position.x = basePos.get('PAY_03_ILSA').x + pIlsa * 0.62;
-      ilsa.position.y = basePos.get('PAY_03_ILSA').y - pIlsa * 1.390;
-      ilsa.position.z = basePos.get('PAY_03_ILSA').z + pIlsa * 0.18;
+      ilsa.position.x = basePos.get('PAY_03_ILSA').x + pIlsaLat * 0.62;
+      ilsa.position.y = basePos.get('PAY_03_ILSA').y - pIlsaDrop * 1.390;
+      ilsa.position.z = basePos.get('PAY_03_ILSA').z + pIlsaLat * 0.18;
     }
     // 5) ChaSTE probe tip descends to Y=1.970 (10 cm into regolith, matching ISRO spec!)
     const chaste = meshById.get('PAY_02_ChaSTE');
     if (chaste) chaste.position.y = basePos.get('PAY_02_ChaSTE').y - pPay * 0.905;
-    // 6) RAMBHA-LP Langmuir boom swings outward from its bracket corner
+    // 6) RAMBHA-LP Langmuir boom swings UPWARD (+X right-hand rule) clear of top deck & -X wall!
     const rambha = meshById.get('PAY_01_RAMBHA_LP');
     if (rambha) {
-      rotateMeshAroundPivot(rambha, basePos.get('PAY_01_RAMBHA_LP'), new THREE.Vector3(-0.77, 4.04, 0.60), new THREE.Vector3(1, 0, 0), -pPay * 1.15);
+      rotateMeshAroundPivot(rambha, basePos.get('PAY_01_RAMBHA_LP'), new THREE.Vector3(-0.77, 4.04, 0.60), new THREE.Vector3(1, 0, 0), pPay * 1.15);
     }
     return;
   }
@@ -1057,9 +1075,17 @@ const sim = new MoonLandingSim(
   () => UI_STRINGS[state.lang],
   (st) => {
     if (state.tab !== 'sim') return;
-    // Mirror live 2D simulator state directly onto the real 3D Vikram lander!
-    rootGroup.position.set(st.x * 0.08, st.y * 0.06, 0);
-    rootGroup.rotation.set(0, 0, -(st.tilt * Math.PI) / 180);
+    // Mirror live 2D simulator state onto 3D Vikram lander pivoted at footpad plane (Y = GROUND_Y), zero ground clip!
+    const rad = -(st.tilt * Math.PI) / 180;
+    const px = st.x * 0.08;
+    const py = st.y * 0.06;
+    const footClear = Math.max(0, 1.28 * Math.abs(Math.sin(rad)) - py);
+    rootGroup.rotation.set(0, 0, rad);
+    rootGroup.position.set(
+      px + GROUND_Y * Math.sin(rad),
+      py + footClear + GROUND_Y * (1 - Math.cos(rad)),
+      0
+    );
     plumeGroup.visible = st.activeEngines > 0;
     plumeGroup.position.copy(rootGroup.position);
     plumeGroup.rotation.copy(rootGroup.rotation);
@@ -1079,6 +1105,7 @@ function switchTab(tabName) {
   $('tutorPanel').style.display = tabName === 'tutor' ? 'block' : 'none';
   $('modebar').style.display = tabName === 'explore' ? 'flex' : 'none';
   sim.setActive(tabName === 'sim');
+  requestAnimationFrame(onResize);
 
   if (tabName === 'animate') {
     state.animTime = 0;
@@ -1244,6 +1271,7 @@ $('btnAnimReset').addEventListener('click', () => {
 if ($('animScrub')) {
   $('animScrub').addEventListener('pointerdown', () => { window.__scrubActive = true; });
   window.addEventListener('pointerup', () => { window.__scrubActive = false; });
+  window.addEventListener('pointercancel', () => { window.__scrubActive = false; });
   $('animScrub').addEventListener('input', (e) => {
     const dur = CLIP_DUR[state.animClip] || 10.0;
     state.animTime = (Number(e.target.value) / 100) * dur;
@@ -1273,7 +1301,7 @@ function setImageButtonLabel(btn, text, color, icon) {
     const padX = 6 * dpr;
     const gap = icon ? 5 * dpr : 0;
     const w = Math.max(40, tw + iw + gap + padX * 2);
-    const h = 24 * dpr;
+    const h = 28 * dpr;
     const cv = document.createElement('canvas');
     cv.width = w; cv.height = h;
     const ctx = cv.getContext('2d');
@@ -1385,6 +1413,8 @@ function updateLanguage() {
   setImageButtonLabel($('btnBurn'), S.simBurn, '#e0f2fe', 'flame');
   $('chatInput').placeholder = S.chatPlaceholder;
   $('btnChatSend').textContent = S.chatSend;
+  if (welcomeMsgEl) welcomeMsgEl.textContent = S.chatWelcome;
+  document.querySelectorAll('#langSwitch button').forEach((x) => x.classList.toggle('active', x.dataset.lang === state.lang));
   const ttabs = document.querySelectorAll('.tutor-tabs button');
   if (ttabs.length === 2) {
     ttabs[0].textContent = S.tutorChatTab;
@@ -1400,9 +1430,23 @@ function updateLanguage() {
 // ── AI Tutor & Quiz Wiring ────────────────────────────────────────────────────
 $('proxyUrl').value = state.proxyUrl;
 $('btnSaveProxy').addEventListener('click', () => {
-  state.proxyUrl = $('proxyUrl').value.trim();
+  const raw = $('proxyUrl').value.trim();
+  if (raw) {
+    try {
+      const parsed = new URL(raw);
+      const isLocal = parsed.hostname === 'localhost' || parsed.hostname === '127.0.0.1';
+      if (parsed.protocol !== 'https:' && !isLocal) {
+        addChat('bot', 'Proxy URL must use HTTPS (except localhost). Not saved.');
+        return;
+      }
+    } catch {
+      addChat('bot', 'Invalid proxy URL format. Not saved.');
+      return;
+    }
+  }
+  state.proxyUrl = raw;
   localStorage.setItem('ch3_proxy_url', state.proxyUrl);
-  addChat('bot', state.proxyUrl ? `Proxy saved: ${state.proxyUrl}` : 'Proxy cleared — using offline verified FAQ mode.');
+  addChat('bot', state.proxyUrl ? `Proxy saved: ${state.proxyUrl}` : 'Proxy cleared — using built-in secured Cloudflare Worker.');
 });
 
 function addChat(role, text) {
@@ -1411,8 +1455,9 @@ function addChat(role, text) {
   el.textContent = text;
   $('chatLog').appendChild(el);
   $('chatLog').scrollTop = $('chatLog').scrollHeight;
+  return el;
 }
-addChat('bot', UI_STRINGS.en.chatWelcome);
+const welcomeMsgEl = addChat('bot', UI_STRINGS[state.lang].chatWelcome);
 
 async function askTutor() {
   const q = $('chatInput').value.trim();
@@ -1420,27 +1465,53 @@ async function askTutor() {
   $('chatInput').value = '';
   addChat('user', q);
   const pd = state.selectedId ? partById.get(state.selectedId) : null;
-  if (!state.proxyUrl) {
-    addChat('bot', offlineTutorReply(q, state.lang, pd));
-    return;
-  }
+  const endpoint = state.proxyUrl || `${DEFAULT_WORKER_ORIGIN}/api/tutor`;
+  let sendBearer = false;
+  try { sendBearer = new URL(endpoint).origin === DEFAULT_WORKER_ORIGIN; } catch { sendBearer = false; }
+  const sendBtn = $('btnChatSend');
+  sendBtn.disabled = true;
+  const thinkingEl = document.createElement('div');
+  thinkingEl.className = 'chat-msg bot';
+  thinkingEl.textContent = state.lang === 'hi' ? 'सोच रहा हूँ…' : (state.lang === 'bn' ? 'ভাবছি…' : 'Thinking…');
+  $('chatLog').appendChild(thinkingEl);
+  $('chatLog').scrollTop = $('chatLog').scrollHeight;
   try {
-    const resp = await fetch(state.proxyUrl, {
+    const resp = await fetch(endpoint, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: {
+        'Content-Type': 'application/json',
+        ...(sendBearer && state.authToken ? { Authorization: `Bearer ${state.authToken}` } : {}),
+      },
       body: JSON.stringify({
         question: q, lang: state.lang, mode: state.complexity,
         selectedPart: pd ? `${pd.label} (${pd.id}, ${pd.accuracy})` : '',
       }),
     });
     const data = await resp.json();
+    thinkingEl.remove();
+    if (resp.status === 401) {
+      sessionStorage.removeItem(SESSION_KEY);
+      sessionStorage.removeItem(SESSION_EXP_KEY);
+      state.authToken = '';
+      showAuthGate(state.lang === 'hi' ? 'सत्र समाप्त हो गया — कृपया फिर से पासवर्ड डालें।' : (state.lang === 'bn' ? 'সেশন শেষ হয়েছে — আবার পাসওয়ার্ড দিন।' : 'Session expired — please re-enter the password.'));
+      return;
+    }
     addChat('bot', data.answer || data.error || 'Empty proxy response.');
-  } catch (err) {
-    addChat('bot', `Proxy unreachable (${err.message}). Fallback:\n${offlineTutorReply(q, state.lang, pd)}`);
+  } catch {
+    thinkingEl.remove();
+    addChat('bot', `Live AI Tutor unreachable right now. Verified offline answer:\n${offlineTutorReply(q, state.lang, pd)}`);
+  } finally {
+    sendBtn.disabled = false;
   }
 }
 $('btnChatSend').addEventListener('click', askTutor);
 $('chatInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') askTutor(); });
+document.querySelectorAll('#quickPrompts .qp-chip').forEach((chip) => {
+  chip.addEventListener('click', () => {
+    $('chatInput').value = chip.dataset.q || '';
+    askTutor();
+  });
+});
 
 document.querySelectorAll('.tutor-tabs button').forEach((b) => {
   b.addEventListener('click', () => {
@@ -1521,6 +1592,101 @@ function animate() {
   }
 }
 
-onResize();
-loadAssembly();
-animate();
+// ── Full-Site Server-Verified Password Gate (ZERO plaintext password in frontend!) ──
+const AUTH_TEXT = {
+  en: { title: 'Protected Classroom Study System', sub: 'Enter the classroom password to unlock the 3D Vikram, Pragyan & Propulsion Module simulator and AI Tutor.', ph: 'Enter password', btn: 'Unlock Website', bad: 'Incorrect password. Please try again.', err: 'Unable to reach auth server. Check internet connection.' },
+  hi: { title: 'पासवर्ड सुरक्षित अध्ययन प्रणाली', sub: '3D विक्रम, प्रज्ञान व प्रोपल्शन मॉड्यूल सिम्युलेटर और AI ट्यूटर खोलने के लिए पासवर्ड दर्ज करें।', ph: 'पासवर्ड लिखें', btn: 'वेबसाइट खोलें', bad: 'गलत पासवर्ड। कृपया फिर से प्रयास करें।', err: 'सत्यापन सर्वर से संपर्क नहीं हो पा रहा।' },
+  bn: { title: 'পাসওয়ার্ড সুরক্ষিত অধ্যয়ন ব্যবস্থা', sub: '3D বিক্রম, প্রজ্ঞান ও প্রপালশন মডিউল সিমুলেটর ও AI টিউটর খুলতে পাসওয়ার্ড দিন।', ph: 'পাসওয়ার্ড দিন', btn: 'ওয়েবসাইট খুলুন', bad: 'ভুল পাসওয়ার্ড। আবার চেষ্টা করুন।', err: 'সার্ভারের সাথে সংযোগ করা যাচ্ছে না।' },
+};
+let appBooted = false;
+function bootAppOnce() {
+  if (appBooted) {
+    $('app').style.visibility = 'visible';
+    $('authGate').style.display = 'none';
+    updateLanguage();
+    if (state.tab === 'sim') sim.setActive(true);
+    requestAnimationFrame(onResize);
+    return;
+  }
+  appBooted = true;
+  $('app').style.visibility = 'visible';
+  $('authGate').style.display = 'none';
+  onResize();
+  loadAssembly();
+  animate();
+}
+function showAuthGate(msg = '') {
+  sim.setActive(false);
+  applyAuthLang(state.lang);
+  $('authGate').style.display = 'flex';
+  $('app').style.visibility = 'hidden';
+  $('authError').textContent = msg;
+  setTimeout(() => $('authPassword')?.focus(), 80);
+}
+function applyAuthLang(l) {
+  state.lang = l;
+  const t = AUTH_TEXT[l] || AUTH_TEXT.en;
+  $('authTitle').textContent = t.title;
+  $('authSub').textContent = t.sub;
+  $('authPassword').placeholder = t.ph;
+  $('btnUnlock').textContent = t.btn;
+  document.querySelectorAll('.auth-langs button').forEach((b) => b.classList.toggle('active', b.dataset.alang === l));
+  document.querySelectorAll('#langSwitch button').forEach((x) => x.classList.toggle('active', x.dataset.lang === l));
+}
+document.querySelectorAll('.auth-langs button').forEach((b) => {
+  b.addEventListener('click', () => applyAuthLang(b.dataset.alang));
+});
+$('btnTogglePw').addEventListener('click', () => {
+  const inp = $('authPassword');
+  const show = inp.type === 'password';
+  inp.type = show ? 'text' : 'password';
+  $('btnTogglePw').setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+});
+$('btnLockSite').addEventListener('click', () => {
+  sessionStorage.removeItem(SESSION_KEY);
+  sessionStorage.removeItem(SESSION_EXP_KEY);
+  state.authToken = '';
+  $('authPassword').value = '';
+  showAuthGate();
+});
+$('authForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const pw = $('authPassword').value;
+  if (!pw) return;
+  const btn = $('btnUnlock');
+  btn.disabled = true;
+  $('authError').textContent = '';
+  try {
+    const resp = await fetch(`${DEFAULT_WORKER_ORIGIN}/api/auth`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ password: pw }),
+    });
+    const data = await resp.json();
+    if (!resp.ok || !data.ok || !data.token) {
+      $('authError').textContent = data.error || AUTH_TEXT[state.lang].bad;
+      btn.disabled = false;
+      return;
+    }
+    state.authToken = data.token;
+    sessionStorage.setItem(SESSION_KEY, data.token);
+    sessionStorage.setItem(SESSION_EXP_KEY, String(data.expiresAt || (Date.now() + 86400000)));
+    $('authPassword').value = '';
+    btn.disabled = false;
+    bootAppOnce();
+  } catch {
+    $('authError').textContent = AUTH_TEXT[state.lang].err;
+    btn.disabled = false;
+  }
+});
+
+// Check existing valid 24h session token on load
+const savedExp = Number(sessionStorage.getItem(SESSION_EXP_KEY) || 0);
+if (state.authToken && savedExp > Date.now()) {
+  bootAppOnce();
+} else {
+  sessionStorage.removeItem(SESSION_KEY);
+  sessionStorage.removeItem(SESSION_EXP_KEY);
+  state.authToken = '';
+  showAuthGate();
+}

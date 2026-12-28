@@ -69,9 +69,9 @@ export function getPartKnowledge(part, lang = "en") {
         bn: "বিক্রমের শক-শোষণকারী পায়ের অংশ। সাইকেলের সাসপেনশন ও কুশনযুক্ত জুতোর মতো অবতরণের ধাক্কা সামলায়!"
       },
       eng: {
-        en: "Multi-element landing gear assembly: MLI-wrapped upper primary strut, olive hydraulic damper body, chrome telescoping piston rod, concentric helical coil spring w/ seats, A-frame V-braces, clevis lock nuts & crushable honeycomb footpad (overall dims ESTIMATED from ISRO photos).",
-        hi: "लैंडिंग गियर: MLI ऊपरी स्ट्रट, हाइड्रोलिक डैम्पर, क्रोम पिस्टन, हेलिकल कॉइल स्प्रिंग, V-ब्रेस, क्लीविस नट और क्रशेबल हनीकॉम्ब फुटपैड (सटीक माप अनुमानित)।",
-        bn: "ল্যান্ডিং গিয়ার: MLI আপার স্ট্রাট, হাইড্রোলিক ড্যাম্পার, ক্রোম পিস্টন, হেলিকাল কয়েল স্প্রিং, V-ব্রেস, ক্লিভিস নাট ও ক্র্যাশেবল হানিকম্ব ফুটপ্যাড (মাপ আনুমানিক)।"
+        en: "Multi-element landing gear assembly: MLI-wrapped upper primary strut, dark gunmetal-olive hydraulic damper barrel, chrome telescoping piston rod, A-frame V-braces, clevis lock nuts & closed crushable honeycomb footpad (overall dims ESTIMATED from ISRO photos).",
+        hi: "लैंडिंग गियर: MLI ऊपरी स्ट्रट, हाइड्रोलिक डैम्पर बैरल, क्रोम पिस्टन, V-ब्रेस, क्लीविस नट और बंद क्रशेबल हनीकॉम्ब फुटपैड (सटीक माप अनुमानित)।",
+        bn: "ল্যান্ডিং গিয়ার: MLI আপার স্ট্রাট, হাইড্রোলিক ড্যাম্পার ব্যারেল, ক্রোম পিস্টন, V-ব্রেস, ক্লিভিস নাট ও বদ্ধ ক্র্যাশেবল হানিকম্ব ফুটপ্যাড (মাপ আনুমানিক)।"
       }
     },
     {
@@ -200,14 +200,14 @@ export function getPartKnowledge(part, lang = "en") {
     {
       match: /PAY_04_NASA_LRA/,
       simple: {
-        en: "A tiny mirror button gifted by NASA that bounces laser beams back from orbiting satellites so scientists always know exactly where Vikram is resting!",
-        hi: "NASA द्वारा दिया गया छोटा शीशा-बटन जो ऑर्बिटर की लेज़र किरण वापस लौटाकर विक्रम की सटीक स्थिति बताता है!",
-        bn: "NASA-র দেওয়া ছোট্ট আয়না-বোতাম যা অরবিটারের লেজার রশ্মি ফিরিয়ে বিক্রমের সঠিক অবস্থান জানায়!"
+        en: "A tiny mirror button gifted by NASA, mounted on Vikram's top deck corner, that bounces laser beams back from orbiting satellites so scientists always know exactly where Vikram is resting!",
+        hi: "विक्रम के ऊपरी डेक के कोने पर लगा NASA द्वारा दिया गया छोटा शीशा-बटन, जो ऑर्बिटर की लेज़र किरण वापस लौटाकर विक्रम की सटीक स्थिति बताता है!",
+        bn: "বিক্রমের উপরের ডেকের কোণে বসানো NASA-র দেওয়া ছোট্ট আয়না-বোতাম, যা অরবিটারের লেজার রশ্মি ফিরিয়ে বিক্রমের সঠিক অবস্থান জানায়!"
       },
       eng: {
-        en: "NASA Laser Retroreflector Array (CONFIRMED): Ø51.1 × 16.5 mm gold-anodized hemisphere housing 8 glass corner-cube prisms for passive lunar laser ranging.",
-        hi: "NASA LRA (पुष्ट): Ø51.1 × 16.5 mm, 8 कॉर्नर-क्यूब प्रिज्म के साथ पैसिव लेज़र रेंजिंग के लिए।",
-        bn: "NASA LRA (নিশ্চিত): Ø51.1 × 16.5 mm, ৮টি কর্নার-কিউব প্রিজমসহ প্যাসিভ লেজার রেঞ্জিংয়ের জন্য।"
+        en: "NASA Laser Retroreflector Array (CONFIRMED): Ø51.1 × 16.5 mm (~20 g, Ø60 mm flange) gold-anodized dome on Vikram's top deck corner housing 8 × Ø12.7 mm quartz corner-cube prisms for passive lunar laser ranging.",
+        hi: "NASA LRA (पुष्ट): विक्रम के ऊपरी डेक कोने पर Ø51.1 × 16.5 mm (~20 g), 8 × Ø12.7 mm क्वार्ट्ज कॉर्नर-क्यूब प्रिज्म के साथ पैसिव लेज़र रेंजिंग के लिए।",
+        bn: "NASA LRA (নিশ্চিত): বিক্রমের উপরের ডেকের কোণে Ø51.1 × 16.5 mm (~20 g), ৮ × Ø12.7 mm কোয়ার্টজ কর্নার-কিউব প্রিজমসহ প্যাসিভ লেজার রেঞ্জিংয়ের জন্য।"
       }
     }
   ];
@@ -220,15 +220,39 @@ export function getPartKnowledge(part, lang = "en") {
     };
   }
 
+  const fbSimple = {
+    en: part.description || `Subsystem part belonging to ${g}.`,
+    hi: part.description ? `${part.description} (उप-प्रणाली: ${g})` : `${g} उप-प्रणाली का हिस्सा।`,
+    bn: part.description ? `${part.description} (সাবসিস্টেম: ${g})` : `${g} সাবসিস্টেমের অংশ।`,
+  };
+  const fbEng = {
+    en: `${part.description || "CAD sub-assembly component."} [${part.accuracy} — see FreeCAD B-Rep specs & bounding box below.]`,
+    hi: `${part.description || "CAD उप-घटक।"} [${part.accuracy} — नीचे FreeCAD B-Rep विवरण और बाउंडिंग बॉक्स देखें।]`,
+    bn: `${part.description || "CAD সাব-অ্যাসেম্বলি অংশ।"} [${part.accuracy} — নিচে FreeCAD B-Rep বিবরণ ও বাউন্ডিং বক্স দেখুন।]`,
+  };
   return {
-    simple: part.description || `Subsystem part belonging to ${g}.`,
-    eng: `${part.description || "CAD sub-assembly component."} [${part.accuracy} — see FreeCAD B-Rep specs & bounding box below.]`,
+    simple: fbSimple[lang] || fbSimple.en,
+    eng: fbEng[lang] || fbEng.en,
   };
 }
 
 export function offlineTutorReply(question, lang = "en", selectedPart = null) {
   const q = question.toLowerCase();
   const partCtx = selectedPart ? ` (Selected part: ${selectedPart.label} [${selectedPart.accuracy}])` : "";
+  if (q.includes("lra") || q.includes("retroreflector") || q.includes("nasa") || q.includes("mirror") || q.includes("लेज़र") || q.includes("লেজার")) {
+    return {
+      en: `NASA's Laser Retroreflector Array (LRA, CONFIRMED) sits on Vikram's top deck corner: Ø51.1 × 16.5 mm (~20 g, Ø60 mm flange) containing 8 × Ø12.7 mm quartz corner-cube prisms that passively bounce orbiter laser beams back to pinpoint Vikram's location.`,
+      hi: `NASA का LRA (पुष्ट) विक्रम के ऊपरी डेक कोने पर लगा है: Ø51.1 × 16.5 mm (~20 g) जिसमें 8 क्वार्ट्ज प्रिज्म ऑर्बिटर की लेज़र किरण वापस लौटाकर सटीक स्थान बताते हैं।`,
+      bn: `NASA-র LRA (নিশ্চিত) বিক্রমের উপরের ডেকের কোণে আছে: Ø51.1 × 16.5 mm (~20 g), এতে ৮টি কোয়ার্টজ প্রিজম আছে যা অরবিটারের লেজার ফিরিয়ে সঠিক অবস্থান জানায়।`
+    }[lang] || "";
+  }
+  if (q.includes("leg") || q.includes("footpad") || q.includes("honeycomb") || q.includes("damper") || q.includes("suspension") || q.includes("पैर") || q.includes("हनीकॉम्ब") || q.includes("পা") || q.includes("হানিকম্ব")) {
+    return {
+      en: `Vikram uses 4 shock-absorbing landing legs with dark gunmetal-olive hydraulic damper barrels, chrome telescoping pistons, A-frame V-braces, and closed burnished amber-bronze crushable honeycomb footpads (visual config CONFIRMED; exact internal dimensions ESTIMATED from ISRO photos).`,
+      hi: `विक्रम में 4 झटका-सहन करने वाले पैर हैं जिनमें हाइड्रोलिक डैम्पर, क्रोम पिस्टन, V-ब्रेस और बंद क्रशेबल हनीकॉम्ब फुटपैड लगे हैं (संरचना पुष्ट; सटीक माप अनुमानित)।`,
+      bn: `বিক্রমে ৪টি শক-শোষণকারী পা আছে, যাতে হাইড্রোলিক ড্যাম্পার, ক্রোম পিস্টন, V-ব্রেস ও বদ্ধ ক্র্যাশেবল হানিকম্ব ফুটপ্যাড আছে (কাঠামো নিশ্চিত; সঠিক মাপ আনুমানিক)।`
+    }[lang] || "";
+  }
   if (q.includes("engine") || q.includes("800") || q.includes("thrust") || q.includes("इंजन") || q.includes("ইঞ্জিন")) {
     return {
       en: `Vikram uses 4 × 800 N LPSC throttleable bipropellant engines (MMH + MON-3), throttling continuously down to 360 N (CONFIRMED). It also has 8 × 58 N attitude thrusters. The Propulsion Module carries 1 × 440 N LAM + 8 × 22 N thrusters.${partCtx}`,
@@ -236,7 +260,7 @@ export function offlineTutorReply(question, lang = "en", selectedPart = null) {
       bn: `বিক্রমে ৪ × ৮০০ N LPSC থ্রটলযোগ্য ইঞ্জিন (৩৬০–৮০০ N, নিশ্চিত) এবং ৮ × ৫৮ N থ্রাস্টার আছে। প্রপালশন মডিউলে ১ × ৪৪০ N LAM ও ৮ × ২২ N থ্রাস্টার আছে।${partCtx}`
     }[lang] || "";
   }
-  if (q.includes("chaste") || q.includes("temp") || q.includes("soil")) {
+  if (q.includes("chaste") || q.includes("temp") || q.includes("soil") || q.includes("तापमान") || q.includes("তাপমাত্রা") || q.includes("মাটি")) {
     return {
       en: `ChaSTE (Chandra's Surface Thermophysical Experiment, CONFIRMED) pushes a probe ~10 cm into the Moon's regolith with 10 RTD temperature sensors and a heater to measure thermal conductivity.`,
       hi: `ChaSTE (पुष्ट) चाँद की मिट्टी में ~10 सेमी गहराई तक 10 RTD सेंसर से तापमान और तापीय चालकता मापता है।`,
@@ -257,7 +281,7 @@ export function offlineTutorReply(question, lang = "en", selectedPart = null) {
       bn: `নিশ্চিত তথ্য: প্রপালশন মডিউল ২,১৪৮ কেজি (২ × ৭৮০ L ট্যাংক)। বিক্রম + প্রজ্ঞান ১,৭৪৯.৮৬ কেজি (২ × ৪৭০ L ট্যাংক)। ভেতরের নকশা আনুমানিক।`
     }[lang] || "";
   }
-  if (q.includes("gold") || q.includes("mli") || q.includes("foil")) {
+  if (q.includes("gold") || q.includes("mli") || q.includes("foil") || q.includes("गोल्ड") || q.includes("सुनहरी") || q.includes("पन्नी") || q.includes("সোনালী") || q.includes("গোল্ড") || q.includes("ফয়েল")) {
     return {
       en: `The shiny crinkled gold blanket is Multi-Layer Insulation (Kapton/aluminized Mylar). In vacuum there's no air to block heat, so MLI reflects sunlight and traps internal warmth during brutal Moon nights (+120°C to −180°C)!`,
       hi: `सुनहरी पन्नी MLI (Kapton/Mylar) है। यह भीषण सौर गर्मी को परावर्तित करती है और ठंडी चंद्र रातों में अंदर की गर्मी बचाती है।`,
@@ -265,9 +289,9 @@ export function offlineTutorReply(question, lang = "en", selectedPart = null) {
     }[lang] || "";
   }
   return {
-    en: `Offline Tutor (set a Cloudflare/Vercel proxy URL below for live Gemini answers!)${partCtx}:\n• Ask about: "engines", "tanks", "Pragyan", "ChaSTE", or "gold foil".\n• Every part badge shows CONFIRMED (ISRO/LPSC/NASA) vs ESTIMATED (photogrammetry CAD).`,
-    hi: `ऑफलाइन ट्यूटर (लाइव AI के लिए नीचे प्रॉक्सी URL डालें)${partCtx}:\n• पूछें: "engines", "tanks", "Pragyan", "ChaSTE", या "gold foil"।`,
-    bn: `অফলাইন টিউটর (লাইভ AI-এর জন্য নিচে প্রক্সি URL দিন)${partCtx}:\n• জিজ্ঞেস করুন: "engines", "tanks", "Pragyan", "ChaSTE", বা "gold foil"।`
+    en: `Offline Tutor (set a Cloudflare/Vercel proxy URL below for live Gemini answers!)${partCtx}:\n• Ask about: "engines", "tanks", "Pragyan", "ChaSTE", "NASA LRA", "landing legs", or "gold foil".\n• Every part badge shows CONFIRMED (ISRO/LPSC/NASA) vs ESTIMATED (photogrammetry CAD).`,
+    hi: `ऑफलाइन ट्यूटर (लाइव AI के लिए नीचे प्रॉक्सी URL डालें)${partCtx}:\n• पूछें: "engines", "tanks", "Pragyan", "ChaSTE", "NASA LRA", "landing legs", या "gold foil"।`,
+    bn: `অফলাইন টিউটর (লাইভ AI-এর জন্য নিচে প্রক্সি URL দিন)${partCtx}:\n• জিজ্ঞেস করুন: "engines", "tanks", "Pragyan", "ChaSTE", "NASA LRA", "landing legs", বা "gold foil"।`
   }[lang] || "";
 }
 

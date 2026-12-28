@@ -6,7 +6,29 @@
   <title>Chandrayaan-3 3D Study System — Vikram, Pragyan &amp; Propulsion Module</title>
 </head>
 <body>
-  <div id="app">
+  <!-- Full-Site Password Gate (verified server-side against encrypted Cloudflare Worker secret; zero secrets in frontend!) -->
+  <div id="authGate" class="auth-gate" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <div class="auth-card">
+      <div class="auth-badge">ISRO · CHANDRAYAAN-3</div>
+      <h2 id="authTitle">Protected Classroom Study System</h2>
+      <p id="authSub">Enter the classroom password to unlock the 3D Vikram, Pragyan &amp; Propulsion Module simulator and AI Tutor.</p>
+      <form id="authForm" autocomplete="off">
+        <div class="auth-input-wrap">
+          <input id="authPassword" type="password" placeholder="Enter password" autocomplete="current-password" required />
+          <button id="btnTogglePw" type="button" class="pw-eye" aria-label="Show password">👁</button>
+        </div>
+        <button id="btnUnlock" type="submit" class="primary auth-submit">Unlock Website</button>
+      </form>
+      <div id="authError" class="auth-error" role="alert"></div>
+      <div class="auth-langs">
+        <button type="button" data-alang="en" class="active">EN</button>
+        <button type="button" data-alang="hi">हिन्दी</button>
+        <button type="button" data-alang="bn">বাংলা</button>
+      </div>
+      <p class="auth-foot">Unlocks the classroom UI and server-protected AI Tutor API (strictly Chandrayaan-3 / ISRO / lunar science). API key &amp; password stay encrypted server-side — static GitHub Pages 3D files are gated by UI lock only.</p>
+    </div>
+  </div>
+  <div id="app" style="visibility:hidden;">
     <header class="topbar">
       <div class="brand">
         <span class="badge">ISRO · CHANDRAYAAN-3</span>
@@ -21,6 +43,7 @@
           <button data-lang="hi">हिन्दी</button>
           <button data-lang="bn">বাংলা</button>
         </div>
+        <button id="btnLockSite" class="icon-btn" title="Lock Website" aria-label="Lock Website">🔒</button>
         <button id="btnMenuLeft" class="icon-btn mobile-only" aria-label="Parts">☰</button>
         <button id="btnMenuRight" class="icon-btn mobile-only" aria-label="Inspector">ℹ</button>
       </div>
@@ -148,15 +171,22 @@
           </div>
           <div id="tutorChatPane">
             <div class="chat-log" id="chatLog"></div>
+            <div class="quick-prompts" id="quickPrompts">
+              <button type="button" class="qp-chip" data-q="Why do Vikram's 800 N engines throttle down to 360 N?">800→360 N?</button>
+              <button type="button" class="qp-chip" data-q="How does ChaSTE measure Moon soil temperature?">ChaSTE</button>
+              <button type="button" class="qp-chip" data-q="Why is Chandrayaan-3 wrapped in crinkled gold foil?">Gold MLI</button>
+              <button type="button" class="qp-chip" data-q="Explain Pragyan rover specs and payloads.">Pragyan</button>
+            </div>
             <div class="chat-input-row">
-              <input id="chatInput" type="text" placeholder="Ask about Vikram, ChaSTE, 800N engines, Pragyan…" />
+              <input id="chatInput" type="text" maxlength="600" placeholder="Ask about Vikram, ChaSTE, 800N engines, Pragyan…" />
               <button id="btnChatSend" class="sm primary">Ask</button>
             </div>
+            <p class="tiny" style="color:#93c5fd;margin-top:5px;">Topic lock active: Chandrayaan-3, ISRO, Vikram, Pragyan, PM &amp; Moon physics only. Server-side API key protected.</p>
             <details class="proxy-cfg">
-              <summary>Serverless Proxy Settings (no API key in frontend!)</summary>
-              <input id="proxyUrl" type="url" placeholder="https://your-worker.workers.dev/api/tutor" />
+              <summary>Advanced: Custom Serverless Proxy URL</summary>
+              <input id="proxyUrl" type="url" placeholder="https://ch3-tutor-proxy.sourojit-ch3.workers.dev/api/tutor" />
               <button id="btnSaveProxy" class="sm" style="margin-top:4px;">Save Proxy URL</button>
-              <p class="tiny">Deploy <code>proxy/cloudflare-worker.js</code> or <code>proxy/api/tutor.js</code> with <code>GEMINI_API_KEY</code> stored in server env vars only.</p>
+              <p class="tiny">Leave default to use the built-in secured Cloudflare Worker proxy. Zero API keys are stored in the browser or GitHub.</p>
             </details>
           </div>
           <div id="tutorQuizPane" style="display:none;"></div>
