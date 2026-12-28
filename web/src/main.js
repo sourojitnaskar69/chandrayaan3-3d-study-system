@@ -557,16 +557,18 @@ function buildPartsTree() {
   if (!manifest) return;
   const container = $('partsTree');
   const q = state.searchQuery.trim().toLowerCase();
+  const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
   const S = UI_STRINGS[state.lang];
   container.innerHTML = '';
 
   const groups = Object.keys(manifest.groups);
   groups.forEach((gkey) => {
-    const items = manifest.parts.filter((p) =>
-      p.group === gkey &&
-      COMP_RANK[p.complexity] <= COMP_RANK[state.complexity] &&
-      (!q || p.label.toLowerCase().includes(q) || p.id.toLowerCase().includes(q) || (p.description || '').toLowerCase().includes(q))
-    );
+    const items = manifest.parts.filter((p) => {
+      if (p.group !== gkey || COMP_RANK[p.complexity] > COMP_RANK[state.complexity]) return false;
+      if (!tokens.length) return true;
+      const hay = `${p.label} ${p.id} ${p.description || ''}`.toLowerCase();
+      return tokens.every((tok) => hay.includes(tok));
+    });
     if (items.length === 0) return;
 
     const hdr = document.createElement('div');
@@ -655,8 +657,12 @@ function renderInspector(pd) {
   }
 
   const kb = getPartKnowledge(pd, state.lang);
-  const accCls = pd.accuracy === 'CONFIRMED' ? 'confirmed' : 'estimated';
-  const accTxt = pd.accuracy === 'CONFIRMED' ? S.confirmed : S.estimated;
+  const accRaw = String(pd.accuracy || '');
+  const accUp = accRaw.toUpperCase();
+  const isConf = accUp.startsWith('CONFIRMED');
+  const isMixed = isConf && accUp.includes('ESTIMATED');
+  const accCls = isConf ? 'confirmed' : 'estimated';
+  const accTxt = isMixed ? `${S.confirmed} + EST.` : (isConf ? S.confirmed : S.estimated);
   const gName = S.groups[pd.group] || pd.group;
   const isHidden = state.hiddenIds.has(pd.id);
   const isPulled = state.pulledOffsets.has(pd.id);
